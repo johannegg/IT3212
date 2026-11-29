@@ -1,0 +1,18 @@
+ID | Category | Setting | Agent | Train seed | Episode | Eval seed | Points | Decisions | Agent success | Same model at seed | Other model at seed | Reason
+E01 | Typical success | B | ppo | 6 | 96 | 500000096 | 20451 | 3676 | 93% | 100% | 33% | closest to median of 2805 episodes (20281 points, 3710 decisions); agents with success rate 93%-96% eligible
+E02 | Typical success | B | ppo | 0 | 63 | 500000063 | 19961 | 3722 | 96% | 93% | 20% | closest to median of 2805 episodes (20281 points, 3710 decisions); agents with success rate 93%-96% eligible
+E03 | Typical success | B | q | 14 | 75 | 500000075 | 7860 | 1299 | 16% | 40% | 93% | closest to median of 604 episodes (7880 points, 1303.5 decisions); agents with success rate 13%-24% eligible
+E04 | Typical failure | B | ppo | 6 | 70 | 500000070 | 5720 | 1242 | 93% | 87% | 7% | closest to median of 174 episodes (5750 points, 1241.5 decisions); agents with success rate 93%-96% eligible
+E05 | Typical failure | B | q | 0 | 20 | 500000020 | 4810 | 1032 | 22% | 20% | 87% | closest to median of 2328 episodes (4790 points, 1037 decisions); agents with success rate 13%-24% eligible
+E06 | Typical failure | B | q | 12 | 50 | 500000050 | 4810 | 1043 | 24% | 0% | 93% | closest to median of 2328 episodes (4790 points, 1037 decisions); agents with success rate 13%-24% eligible
+E07 | Surprising success | B | q | 11 | 2 | 500000002 | 9640 | 1168 | 36% | 27% | 100% | random draw from top 10% by score (60 of 604 episodes); success in 20.1% of Q-learning games on B
+E08 | Surprising success | D | q | 4 | 129 | 500000129 | 9450 | 916 | 11% | 20% | 73% | random draw from top 10% by score (32 of 324 episodes); success in 10.8% of Q-learning games on D
+E09 | Surprising failure | B | ppo | 5 | 81 | 500000081 | 6460 | 772 | 92% | 87% | 20% | random draw from earliest 10% by decisions (17 of 174 episodes); failure in 6.5% of PPO games on B
+E10 | Surprising failure | D | ppo | 1 | 8 | 500000008 | 2290 | 414 | 84% | 80% | 13% | random draw from earliest 10% by decisions (57 of 566 episodes); failure in 20.7% of PPO games on D
+
+PPO failures within 200 points of the success threshold (6952):
+  Setting B: 21 of 195 failures (10.8%)
+  Setting D: 56 of 622 failures (9.0%)
+Threshold case (not selected as a failure): B/ppo seed 0, episode 132, 6950 points.
+
+Wrote records/part4/selection.csv, records/part4/selection_distribution.png and records/part4/selection_scatter.png
