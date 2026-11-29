@@ -1,0 +1,19 @@
+{
+ "setting": "B",
+ "mode": "greedy",
+ "episodes": 200,
+ "x": 6952,
+ "minutes": 15.045735124746958,
+ "score": 13108.895,
+ "return_mean": 14476.895,
+ "score_sd_games": 5970.140825305129,
+ "success": 0.855,
+ "failure": 0.145,
+ "timeout": 2.7755575615628914e-17,
+ "reach_2311": 1.0,
+ "reach_6952": 0.855,
+ "reach_15693": 0.33,
+ "len_success": 2796.970760233918,
+ "len_failure": 1054.7931034482758,
+ "ghosts": 18.605
+}
