@@ -1,0 +1,11 @@
+id,category,setting,agent,training_seed,episode,trace_rows,decisions_in_selection,trace_points,score_in_selection,points_before_first_decision,lives_lost_at,turns_requested,turns_missed,missed_rate,missed_rate_A_all,missed_rate_B_all,matches_selection
+E01,Typical success,B,ppo,6,96,3676,3676,20431,20451.0,20.0,96|1206|2908|3675,605,64,0.106,0.076,0.1,True
+E02,Typical success,B,ppo,0,63,3722,3722,19931,19961.0,30.0,2276|2430|3234|3721,556,55,0.099,0.076,0.1,True
+E03,Typical success,B,q,14,75,1299,1299,7840,7860.0,20.0,379|841|1298,284,22,0.077,0.079,0.093,True
+E04,Typical failure,B,ppo,6,70,1242,1242,5680,5720.0,40.0,105|877|1241,238,34,0.143,0.076,0.1,True
+E05,Typical failure,B,q,0,20,1032,1032,4800,4810.0,10.0,406|933|1031,187,29,0.155,0.079,0.093,True
+E06,Typical failure,B,q,12,50,1043,1043,4790,4810.0,20.0,574|761|1042,198,19,0.096,0.079,0.093,True
+E07,Surprising success,B,q,11,2,1168,1168,9620,9640.0,20.0,775|905|1167,219,19,0.087,0.079,0.093,True
+E08,Surprising success,D,q,4,129,916,916,9440,9450.0,10.0,572|748|915,172,16,0.093,0.079,0.093,True
+E09,Surprising failure,B,ppo,5,81,772,772,6430,6460.0,30.0,277|416|771,129,12,0.093,0.076,0.1,True
+E10,Surprising failure,D,ppo,1,8,414,414,2260,2290.0,30.0,85|208|413,73,5,0.068,0.076,0.1,True

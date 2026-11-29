@@ -1,0 +1,415 @@
+t,action,moves,heading,heading_after,open,danger_UP,danger_RIGHT,danger_LEFT,danger_DOWN,dot,power,blue,fruit,value_type,value_UP,value_RIGHT,value_LEFT,value_DOWN,certainty,score,lives,dots_left,maze,x,y,nearest_danger_px,dangerous_ghosts,edible_ghosts,points,lost,flags
+0,LEFT,LEFT,RIGHT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,none,probability,0.0006,0.3583,0.6406,0.0006,0.6406,30.0,3,147,4,69,98,36,4,0,0,0,moved towards a power pellet
+1,LEFT,LEFT,LEFT,LEFT,UP|RIGHT|LEFT,1,0,0,0,UP,LEFT,none,none,probability,0.0072,0.0008,0.9918,0.0002,0.992,30.0,3,147,4,66,98,37,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+2,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,none,probability,0.0,0.0,0.9999,0.0,1.0,30.0,3,147,4,63,98,38,4,0,0,0,moved towards a power pellet
+3,DOWN,DOWN,LEFT,DOWN,RIGHT|DOWN,0,0,0,0,DOWN,DOWN,none,none,probability,0.0,0.0,0.0,0.9999,0.9999,40.0,3,147,4,60,98,42,4,0,10,0,moved towards a power pellet
+4,DOWN,DOWN,DOWN,DOWN,RIGHT|DOWN,0,0,0,0,DOWN,DOWN,none,none,probability,0.0,0.0109,0.0,0.989,0.9891,40.0,3,146,4,58,100,48,4,0,0,0,moved towards a power pellet
+5,DOWN,DOWN,DOWN,DOWN,RIGHT|DOWN,0,0,0,0,DOWN,DOWN,none,none,probability,0.0,0.0109,0.0,0.989,0.9891,50.0,3,146,4,58,103,52,4,0,10,0,moved towards a power pellet
+6,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,none,none,probability,0.0,0.0,0.0,0.9999,1.0,50.0,3,145,4,58,106,57,4,0,0,0,moved towards a power pellet
+7,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,none,none,probability,0.0,0.0,0.0,0.9999,1.0,50.0,3,145,4,58,109,63,4,0,0,0,moved towards a power pellet
+8,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,none,none,probability,0.0,0.0,0.0,0.9999,1.0,50.0,3,145,4,58,112,68,4,0,0,0,moved towards a power pellet
+9,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,none,none,probability,0.0,0.0,0.0,0.9999,1.0,60.0,3,145,4,58,116,74,4,0,10,0,moved towards a power pellet
+10,DOWN,DOWN,DOWN,DOWN,UP|LEFT|DOWN,0,0,0,0,DOWN,LEFT,none,none,probability,0.0001,0.0001,0.4231,0.5767,0.5768,60.0,3,144,4,58,120,80,4,0,0,0,uncertain decision
+11,DOWN,DOWN,DOWN,DOWN,UP|LEFT|DOWN,0,0,0,0,DOWN,LEFT,none,none,probability,0.0001,0.0001,0.4231,0.5767,0.5768,60.0,3,144,4,58,123,86,4,0,0,0,uncertain decision
+12,DOWN,DOWN,DOWN,DOWN,UP|LEFT|DOWN,0,0,0,0,DOWN,LEFT,none,none,probability,0.0001,0.0001,0.4231,0.5767,0.5768,70.0,3,144,4,58,126,87,4,0,10,0,uncertain decision
+13,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,UP,none,none,probability,0.0034,0.0001,0.0001,0.9964,0.9966,70.0,3,143,4,58,130,90,4,0,0,0,
+14,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,UP,none,none,probability,0.0034,0.0001,0.0001,0.9964,0.9966,70.0,3,143,4,58,133,90,4,0,0,0,
+15,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,UP,none,none,probability,0.0034,0.0001,0.0001,0.9964,0.9966,70.0,3,143,4,58,136,91,4,0,0,0,
+16,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,UP,none,none,probability,0.0034,0.0001,0.0001,0.9964,0.9966,80.0,3,143,4,58,140,92,4,0,10,0,
+17,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,none,none,probability,0.0,0.0,0.0,0.9999,1.0,80.0,3,142,4,58,144,94,4,0,0,0,moved towards a power pellet
+18,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,none,none,probability,0.0,0.0,0.0,0.9999,1.0,80.0,3,142,4,58,147,94,4,0,0,0,moved towards a power pellet
+19,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,none,none,probability,0.0,0.0,0.0,0.9999,1.0,90.0,3,142,4,58,150,95,4,0,10,0,moved towards a power pellet
+20,RIGHT,RIGHT,DOWN,DOWN,UP|RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,none,none,probability,0.0001,0.5846,0.4152,0.0,0.5846,90.0,3,141,4,58,154,100,4,0,0,0,uncertain decision; turn delayed
+21,RIGHT,RIGHT,DOWN,RIGHT,UP|RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,none,none,probability,0.0001,0.5846,0.4152,0.0,0.5846,90.0,3,141,4,58,157,104,4,0,0,0,uncertain decision
+22,RIGHT,RIGHT,RIGHT,RIGHT,UP|RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,none,none,probability,0.0551,0.9416,0.0032,0.0001,0.9417,90.0,3,141,4,59,158,107,4,0,0,0,
+23,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,none,none,probability,0.0001,0.9964,0.0034,0.0001,0.9966,100.0,3,141,4,62,158,101,4,0,10,0,
+24,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,none,none,probability,0.0001,0.9964,0.0034,0.0001,0.9966,100.0,3,140,4,65,158,95,4,0,0,0,
+25,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,none,none,probability,0.0001,0.9964,0.0034,0.0001,0.9966,100.0,3,140,4,67,158,96,4,0,0,0,
+26,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,none,none,probability,0.0001,0.9964,0.0034,0.0001,0.9966,110.0,3,140,4,69,158,97,4,0,10,0,
+27,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,none,none,probability,0.0001,0.9964,0.0034,0.0001,0.9966,110.0,3,139,4,72,158,98,4,0,0,0,
+28,UP,UP,RIGHT,UP,UP|LEFT,0,0,0,0,UP,LEFT,none,none,probability,0.9966,0.0001,0.0033,0.0001,0.9966,110.0,3,139,4,74,158,99,4,0,0,0,
+29,UP,UP,UP,UP,UP|LEFT,0,0,0,0,UP,LEFT,none,none,probability,0.5768,0.0001,0.4232,0.0,0.5768,110.0,3,139,4,74,155,98,4,0,0,0,uncertain decision
+30,RIGHT,RIGHT,UP,UP,RIGHT|DOWN,0,0,0,0,RIGHT,DOWN,none,none,probability,0.0001,0.9966,0.0001,0.0033,0.9966,110.0,3,139,4,74,151,97,4,0,0,0,turn delayed
+31,RIGHT,RIGHT,UP,RIGHT,RIGHT|DOWN,0,0,0,0,RIGHT,DOWN,none,none,probability,0.0001,0.9966,0.0001,0.0033,0.9966,120.0,3,139,4,74,147,97,4,0,10,0,
+32,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|DOWN,0,0,0,0,RIGHT,DOWN,none,none,probability,0.0001,0.5768,0.0,0.4232,0.5768,120.0,3,138,4,76,146,94,4,0,0,0,uncertain decision
+33,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,none,none,probability,0.0001,0.9964,0.0034,0.0001,0.9966,130.0,3,138,4,78,146,90,4,0,10,0,
+34,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,none,none,probability,0.0001,0.9964,0.0034,0.0001,0.9966,130.0,3,137,4,80,146,84,4,0,0,0,
+35,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,none,none,probability,0.0001,0.9964,0.0034,0.0001,0.9966,130.0,3,137,4,82,146,79,4,0,0,0,
+36,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,none,none,probability,0.0001,0.9964,0.0034,0.0001,0.9966,130.0,3,137,4,84,146,77,4,0,0,0,
+37,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,none,none,probability,0.0001,0.9964,0.0034,0.0001,0.9966,130.0,3,137,4,87,146,78,4,0,0,0,
+38,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,none,none,probability,0.0,0.9999,0.0,0.0,1.0,140.0,3,137,4,90,146,77,4,0,10,0,moved towards a power pellet
+39,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,none,none,probability,0.0,0.9999,0.0,0.0,1.0,140.0,3,136,4,93,146,77,4,0,0,0,moved towards a power pellet
+40,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,none,none,probability,0.0,0.9999,0.0,0.0,1.0,140.0,3,136,4,95,146,75,4,0,0,0,moved towards a power pellet
+41,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,none,none,probability,0.0,0.9999,0.0,0.0,1.0,150.0,3,136,4,97,146,74,4,0,10,0,moved towards a power pellet
+42,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,none,none,probability,0.0,0.9999,0.0,0.0,1.0,150.0,3,135,4,100,146,73,4,0,0,0,moved towards a power pellet
+43,DOWN,DOWN,RIGHT,DOWN,LEFT|DOWN,0,0,0,0,DOWN,DOWN,none,none,probability,0.0,0.0,0.0,0.9999,0.9999,150.0,3,135,4,102,146,76,4,0,0,0,moved towards a power pellet
+44,DOWN,DOWN,DOWN,DOWN,LEFT|DOWN,0,0,0,0,DOWN,DOWN,none,none,probability,0.0,0.0,0.0109,0.989,0.9891,150.0,3,135,4,102,149,83,4,0,0,0,moved towards a power pellet
+45,RIGHT,RIGHT,DOWN,DOWN,UP|RIGHT,0,0,0,0,RIGHT,RIGHT,none,none,probability,0.0,0.9999,0.0,0.0,0.9999,160.0,3,135,4,102,153,89,4,0,10,0,turn delayed; moved towards a power pellet
+46,RIGHT,RIGHT,DOWN,RIGHT,UP|RIGHT,0,0,0,0,RIGHT,RIGHT,none,none,probability,0.0,0.9999,0.0,0.0,0.9999,160.0,3,134,4,102,157,97,4,0,0,0,moved towards a power pellet
+47,RIGHT,RIGHT,RIGHT,RIGHT,UP|RIGHT,0,0,0,0,RIGHT,RIGHT,none,none,probability,0.0109,0.989,0.0,0.0,0.9891,160.0,3,134,4,103,158,102,4,0,0,0,moved towards a power pellet
+48,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,none,none,probability,0.0,0.9999,0.0,0.0,1.0,170.0,3,134,4,105,158,108,4,0,10,0,moved towards a power pellet
+49,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,none,none,probability,0.0,0.9999,0.0,0.0,1.0,170.0,3,133,4,108,158,109,4,0,0,0,moved towards a power pellet
+50,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,none,none,probability,0.0,0.9999,0.0,0.0,1.0,170.0,3,133,4,110,158,107,4,0,0,0,moved towards a power pellet
+51,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,none,none,probability,0.0,0.9999,0.0,0.0,1.0,170.0,3,133,4,112,158,105,4,0,0,0,moved towards a power pellet
+52,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,none,none,probability,0.0,0.9999,0.0,0.0,1.0,180.0,3,133,4,115,158,105,4,0,10,0,moved towards a power pellet
+53,UP,UP,RIGHT,UP,UP|RIGHT|LEFT,0,0,0,0,UP,RIGHT,none,none,probability,0.6247,0.3752,0.0001,0.0001,0.6247,180.0,3,132,4,118,158,106,4,0,0,0,
+54,UP,UP,UP,UP,UP|RIGHT|LEFT,0,0,0,0,UP,RIGHT,none,none,probability,0.558,0.4094,0.0327,0.0,0.558,180.0,3,132,4,118,155,100,4,0,0,0,uncertain decision
+55,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,DOWN,none,none,probability,0.9964,0.0001,0.0001,0.0034,0.9966,180.0,3,132,4,118,152,93,4,0,0,0,
+56,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,DOWN,none,none,probability,0.9964,0.0001,0.0001,0.0034,0.9966,190.0,3,132,4,118,148,86,4,0,10,0,
+57,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,DOWN,none,none,probability,0.9964,0.0001,0.0001,0.0034,0.9966,190.0,3,131,4,118,144,79,4,0,0,0,
+58,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,DOWN,none,none,probability,0.9964,0.0001,0.0001,0.0034,0.9966,190.0,3,131,4,118,141,73,4,0,0,0,
+59,UP,UP,UP,UP,UP|DOWN,1,0,0,0,UP,UP,none,none,probability,0.9889,0.0017,0.0017,0.0077,0.9923,200.0,3,131,4,118,138,66,4,0,10,0,moved in a direction marked dangerous (1); moved towards a power pellet
+60,UP,UP,UP,UP,UP|DOWN,1,0,0,0,UP,UP,none,none,probability,0.9889,0.0017,0.0017,0.0077,0.9923,200.0,3,130,4,118,134,59,4,0,0,0,moved in a direction marked dangerous (1); moved towards a power pellet
+61,UP,UP,UP,UP,UP|DOWN,1,0,0,0,UP,UP,none,none,probability,0.9889,0.0017,0.0017,0.0077,0.9923,200.0,3,130,4,118,131,54,4,0,0,0,moved in a direction marked dangerous (1); moved towards a power pellet
+62,RIGHT,RIGHT,UP,UP,UP|RIGHT|DOWN,1,0,0,0,UP,RIGHT,none,none,probability,0.0076,0.9915,0.0002,0.0007,0.9915,200.0,3,130,4,118,128,48,4,0,0,0,"danger registered elsewhere, none in the direction taken; turn delayed; moved towards a power pellet"
+63,RIGHT,RIGHT,UP,RIGHT,UP|RIGHT|DOWN,2,0,0,0,UP,RIGHT,none,none,probability,0.0,0.9991,0.0002,0.0007,0.9991,210.0,3,130,4,118,124,40,4,0,10,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+64,RIGHT,RIGHT,RIGHT,RIGHT,UP|RIGHT|DOWN,2,0,0,0,UP,RIGHT,none,none,probability,0.0,0.8925,0.0,0.1075,0.8925,210.0,3,129,4,119,122,36,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+65,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,1,0,RIGHT,RIGHT,none,none,probability,0.0,0.9999,0.0,0.0,1.0,210.0,3,129,4,121,122,35,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+66,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,1,0,RIGHT,RIGHT,none,none,probability,0.0,0.9999,0.0,0.0,1.0,220.0,3,129,4,123,122,37,4,0,10,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+67,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,1,0,RIGHT,RIGHT,none,none,probability,0.0,0.9999,0.0,0.0,1.0,220.0,3,128,4,126,122,37,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+68,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,1,0,RIGHT,RIGHT,none,none,probability,0.0,0.9999,0.0,0.0,1.0,220.0,3,128,4,128,122,37,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+69,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,1,0,RIGHT,RIGHT,none,none,probability,0.0,0.9999,0.0,0.0,1.0,230.0,3,128,4,130,122,38,4,0,10,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+70,UP,UP,RIGHT,UP,UP|RIGHT|LEFT,0,0,1,0,UP,RIGHT,none,none,probability,0.656,0.344,0.0,0.0001,0.656,230.0,3,127,4,133,122,39,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+71,UP,UP,UP,UP,UP|RIGHT|LEFT,0,0,1,0,UP,RIGHT,none,none,probability,0.6133,0.3867,0.0001,0.0,0.6133,230.0,3,127,4,134,120,34,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+72,UP,UP,UP,UP,UP|RIGHT|LEFT,0,0,2,0,UP,RIGHT,none,none,probability,0.6133,0.3867,0.0,0.0,0.6133,230.0,3,127,4,134,117,28,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+73,UP,UP,UP,UP,UP|DOWN,1,0,0,1,UP,DOWN,none,none,probability,0.958,0.0198,0.0198,0.0025,0.9975,240.0,3,127,4,134,113,21,4,0,10,0,moved in a direction marked dangerous (1)
+74,UP,UP,UP,UP,UP|DOWN,1,0,0,1,UP,DOWN,none,none,probability,0.958,0.0198,0.0198,0.0025,0.9975,240.0,3,126,4,134,109,18,4,0,0,0,moved in a direction marked dangerous (1)
+75,UP,UP,UP,UP,UP|DOWN,1,0,0,1,UP,DOWN,none,none,probability,0.958,0.0198,0.0198,0.0025,0.9975,240.0,3,126,4,134,106,25,4,0,0,0,moved in a direction marked dangerous (1)
+76,UP,UP,UP,UP,UP|DOWN,1,0,0,1,UP,DOWN,none,none,probability,0.958,0.0198,0.0198,0.0025,0.9975,240.0,3,126,4,134,103,31,4,0,0,0,moved in a direction marked dangerous (1)
+77,UP,UP,UP,UP,UP|DOWN,1,0,0,1,UP,DOWN,none,none,probability,0.958,0.0198,0.0198,0.0025,0.9975,250.0,3,126,4,134,99,37,4,0,10,0,moved in a direction marked dangerous (1)
+78,UP,UP,UP,UP,UP|DOWN,1,0,0,1,UP,DOWN,none,none,probability,0.958,0.0198,0.0198,0.0025,0.9975,250.0,3,125,4,134,95,42,4,0,0,0,moved in a direction marked dangerous (1)
+79,RIGHT,UP,UP,UP,UP|DOWN,2,0,0,1,UP,DOWN,none,none,probability,0.0809,0.4325,0.4325,0.0542,0.9458,250.0,3,125,4,134,92,40,4,0,0,0,"chose a wall, so she keeps going UP; moved in a direction marked dangerous (2)"
+80,RIGHT,UP,UP,UP,UP|DOWN,2,0,0,1,UP,DOWN,none,none,probability,0.0809,0.4325,0.4325,0.0542,0.9458,260.0,3,125,4,134,89,33,4,0,10,0,"chose a wall, so she keeps going UP; moved in a direction marked dangerous (2)"
+81,RIGHT,UP,UP,UP,UP|DOWN,2,0,0,1,UP,DOWN,none,none,probability,0.0809,0.4325,0.4325,0.0542,0.9458,260.0,3,124,4,134,85,25,4,0,0,0,"before life lost at t=85; chose a wall, so she keeps going UP; moved in a direction marked dangerous (2)"
+82,RIGHT,UP,UP,UP,UP|DOWN,2,0,0,1,UP,DOWN,none,none,probability,0.0809,0.4325,0.4325,0.0542,0.9458,260.0,3,124,4,134,82,18,4,0,0,0,"before life lost at t=85; chose a wall, so she keeps going UP; moved in a direction marked dangerous (2)"
+83,LEFT,LEFT,UP,UP,UP|LEFT|DOWN,2,0,0,1,UP,UP,none,none,probability,0.0025,0.0015,0.996,0.0,0.996,260.0,3,124,4,134,79,12,4,0,0,0,"before life lost at t=85; danger registered elsewhere, none in the direction taken; turn delayed"
+84,LEFT,LEFT,UP,LEFT,UP|LEFT|DOWN,1,0,0,1,UP,UP,none,none,probability,0.4562,0.0008,0.543,0.0,0.543,270.0,3,124,4,134,75,4,4,0,10,0,"before life lost at t=85; danger registered elsewhere, none in the direction taken; uncertain decision"
+85,LEFT,LEFT,LEFT,LEFT,UP|LEFT|DOWN,1,0,0,1,UP,UP,none,none,probability,0.4229,0.0,0.5763,0.0008,0.5763,270.0,3,123,4,133,74,4,4,0,0,1,"before life lost at t=85; life lost in this decision; danger registered elsewhere, none in the direction taken; uncertain decision"
+86,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,none,none,probability,0.0001,0.0124,0.9873,0.0001,0.9876,270.0,2,123,4,88,98,18,4,0,0,0,dangerous ghost 18 px away but no danger registered; moved towards a power pellet
+87,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,none,none,probability,0.0001,0.0124,0.9873,0.0001,0.9876,270.0,2,123,4,85,98,24,4,0,0,0,dangerous ghost 24 px away but no danger registered; moved towards a power pellet
+88,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,none,none,probability,0.0001,0.0124,0.9873,0.0001,0.9876,270.0,2,123,4,82,98,29,4,0,0,0,moved towards a power pellet
+89,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,none,none,probability,0.0001,0.0124,0.9873,0.0001,0.9876,270.0,2,123,4,79,98,35,4,0,0,0,moved towards a power pellet
+90,DOWN,DOWN,LEFT,DOWN,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,LEFT,none,none,probability,0.0,0.0001,0.2905,0.7093,0.7093,270.0,2,123,4,76,98,40,4,0,0,0,
+91,DOWN,DOWN,DOWN,DOWN,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,LEFT,none,none,probability,0.0,0.0282,0.3544,0.6173,0.6173,270.0,2,123,4,74,100,47,4,0,0,0,
+92,DOWN,DOWN,DOWN,DOWN,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,LEFT,none,none,probability,0.0,0.0282,0.3544,0.6173,0.6173,280.0,2,123,4,74,104,53,4,0,10,0,
+93,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,UP,none,none,probability,0.0026,0.0001,0.0001,0.9972,0.9974,280.0,2,122,4,74,108,59,4,0,0,0,
+94,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,UP,none,none,probability,0.0026,0.0001,0.0001,0.9972,0.9974,280.0,2,122,4,74,111,60,4,0,0,0,
+95,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,UP,none,none,probability,0.0026,0.0001,0.0001,0.9972,0.9974,290.0,2,122,4,74,114,60,4,0,10,0,
+96,RIGHT,RIGHT,DOWN,DOWN,UP|RIGHT,0,0,0,0,RIGHT,UP,none,none,probability,0.0024,0.9975,0.0001,0.0001,0.9975,290.0,2,121,4,74,118,61,4,0,0,0,turn delayed
+97,RIGHT,RIGHT,DOWN,RIGHT,UP|RIGHT,0,0,0,0,RIGHT,UP,none,none,probability,0.0024,0.9975,0.0001,0.0001,0.9975,290.0,2,121,4,74,121,62,4,0,0,0,
+98,RIGHT,RIGHT,RIGHT,RIGHT,UP|RIGHT,0,0,0,0,RIGHT,UP,none,none,probability,0.3647,0.6352,0.0,0.0,0.6353,290.0,2,121,4,75,122,60,4,0,0,0,
+99,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,none,none,probability,0.0001,0.9972,0.0026,0.0001,0.9974,300.0,2,121,4,78,122,55,4,0,10,0,
+100,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,none,none,probability,0.0001,0.9972,0.0026,0.0001,0.9974,300.0,2,120,4,81,122,49,4,0,0,0,
+101,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,none,none,probability,0.0001,0.9972,0.0026,0.0001,0.9974,300.0,2,120,4,83,122,47,4,0,0,0,
+102,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,none,none,probability,0.0001,0.9972,0.0026,0.0001,0.9974,300.0,2,120,4,85,122,48,4,0,0,0,
+103,LEFT,LEFT,RIGHT,LEFT,RIGHT|LEFT,0,1,0,0,RIGHT,LEFT,none,none,probability,0.0095,0.3704,0.6106,0.0095,0.6106,300.0,2,120,4,88,122,47,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+104,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,RIGHT,LEFT,none,none,probability,0.0002,0.0001,0.9995,0.0002,0.9999,300.0,2,120,4,85,122,43,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+105,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,RIGHT,LEFT,none,none,probability,0.0002,0.0001,0.9995,0.0002,0.9999,300.0,2,120,4,82,122,46,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+106,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,RIGHT,LEFT,none,none,probability,0.0002,0.0001,0.9995,0.0002,0.9999,300.0,2,120,4,79,122,51,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+107,UP,UP,LEFT,UP,UP|RIGHT,1,1,0,0,RIGHT,UP,none,none,probability,0.8341,0.0213,0.0812,0.0634,0.8341,300.0,2,120,4,76,122,56,4,0,0,0,moved in a direction marked dangerous (1); moved towards a power pellet
+108,RIGHT,RIGHT,UP,UP,UP|RIGHT,1,1,0,0,RIGHT,UP,none,none,probability,0.2885,0.691,0.0196,0.0009,0.691,300.0,2,120,4,74,120,59,4,0,0,0,moved in a direction marked dangerous (1); missed junction: turn not carried out and the way is gone (possibly sticky)
+109,UP,UP,UP,UP,UP|DOWN,1,0,0,0,UP,UP,none,none,probability,0.9832,0.0021,0.0021,0.0127,0.9873,300.0,2,120,4,74,116,57,4,0,0,0,moved in a direction marked dangerous (1); moved towards a power pellet
+110,UP,UP,UP,UP,UP|DOWN,1,0,0,0,UP,UP,none,none,probability,0.9832,0.0021,0.0021,0.0127,0.9873,300.0,2,120,4,74,112,54,4,0,0,0,moved in a direction marked dangerous (1); moved towards a power pellet
+111,UP,UP,UP,UP,UP|DOWN,1,0,0,0,UP,UP,none,none,probability,0.9832,0.0021,0.0021,0.0127,0.9873,300.0,2,120,4,74,108,52,4,0,0,0,moved in a direction marked dangerous (1); moved towards a power pellet
+112,RIGHT,RIGHT,UP,UP,RIGHT|LEFT|DOWN,0,1,1,0,RIGHT,LEFT,none,none,probability,0.0229,0.6315,0.2352,0.1104,0.6315,300.0,2,120,4,74,104,45,4,0,0,0,moved in a direction marked dangerous (1); turn delayed
+113,RIGHT,RIGHT,UP,RIGHT,RIGHT|LEFT|DOWN,0,1,1,0,RIGHT,LEFT,none,none,probability,0.0229,0.6315,0.2352,0.1104,0.6315,300.0,2,120,4,74,100,45,4,0,0,0,moved in a direction marked dangerous (1)
+114,DOWN,DOWN,RIGHT,RIGHT,RIGHT|LEFT|DOWN,0,1,1,0,RIGHT,LEFT,none,none,probability,0.0015,0.0602,0.0003,0.938,0.938,300.0,2,120,4,75,98,40,4,0,0,0,"danger registered elsewhere, none in the direction taken; missed junction: turn not carried out and the way is gone (possibly sticky)"
+115,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,1,1,0,RIGHT,LEFT,none,none,probability,0.0243,0.9468,0.0046,0.0243,0.9954,300.0,2,120,4,78,98,34,4,0,0,0,moved in a direction marked dangerous (1)
+116,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,1,1,0,RIGHT,LEFT,none,none,probability,0.0243,0.9468,0.0046,0.0243,0.9954,300.0,2,120,4,81,98,29,4,0,0,0,moved in a direction marked dangerous (1)
+117,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,1,1,0,RIGHT,LEFT,none,none,probability,0.0243,0.9468,0.0046,0.0243,0.9954,300.0,2,120,4,84,98,27,4,0,0,0,moved in a direction marked dangerous (1)
+118,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,1,1,0,RIGHT,LEFT,none,none,probability,0.0243,0.9468,0.0046,0.0243,0.9954,300.0,2,120,4,87,98,29,4,0,0,0,moved in a direction marked dangerous (1)
+119,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,1,1,0,RIGHT,RIGHT,none,none,probability,0.0021,0.9958,0.0001,0.0021,0.9999,310.0,2,120,4,90,98,29,4,0,10,0,moved in a direction marked dangerous (1); moved towards a power pellet
+120,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,1,1,0,RIGHT,RIGHT,none,none,probability,0.0021,0.9958,0.0001,0.0021,0.9999,310.0,2,119,4,93,98,30,4,0,0,0,moved in a direction marked dangerous (1); moved towards a power pellet
+121,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,1,1,0,RIGHT,RIGHT,none,none,probability,0.0021,0.9958,0.0001,0.0021,0.9999,310.0,2,119,4,95,98,29,4,0,0,0,moved in a direction marked dangerous (1); moved towards a power pellet
+122,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,1,1,0,RIGHT,RIGHT,none,none,probability,0.0021,0.9958,0.0001,0.0021,0.9999,320.0,2,119,4,97,98,29,4,0,10,0,moved in a direction marked dangerous (1); moved towards a power pellet
+123,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,1,1,0,RIGHT,RIGHT,none,none,probability,0.0021,0.9958,0.0001,0.0021,0.9999,320.0,2,118,4,100,98,29,4,0,0,0,moved in a direction marked dangerous (1); moved towards a power pellet
+124,DOWN,DOWN,RIGHT,DOWN,RIGHT|LEFT|DOWN,0,1,1,0,DOWN,RIGHT,none,none,probability,0.0001,0.0012,0.0,0.9987,0.9987,320.0,2,118,4,102,98,29,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+125,DOWN,DOWN,DOWN,DOWN,RIGHT|LEFT|DOWN,0,1,1,0,DOWN,RIGHT,none,none,probability,0.0,0.0012,0.0001,0.9987,0.9987,320.0,2,118,4,102,101,29,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+126,DOWN,DOWN,DOWN,DOWN,UP|DOWN,1,0,0,0,DOWN,UP,none,none,probability,0.0,0.0001,0.0001,0.9998,1.0,330.0,2,118,4,102,105,34,4,0,10,0,"danger registered elsewhere, none in the direction taken"
+127,DOWN,DOWN,DOWN,DOWN,UP|DOWN,1,0,0,0,DOWN,UP,none,none,probability,0.0,0.0001,0.0001,0.9998,1.0,330.0,2,117,4,102,109,41,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+128,DOWN,DOWN,DOWN,DOWN,UP|DOWN,1,0,0,0,DOWN,UP,none,none,probability,0.0,0.0001,0.0001,0.9998,1.0,330.0,2,117,4,102,112,42,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+129,DOWN,DOWN,DOWN,DOWN,UP|DOWN,1,0,0,0,DOWN,UP,none,none,probability,0.0,0.0001,0.0001,0.9998,1.0,340.0,2,117,4,102,115,44,4,0,10,0,"danger registered elsewhere, none in the direction taken"
+130,LEFT,LEFT,DOWN,DOWN,UP|LEFT,1,0,1,0,LEFT,UP,none,none,probability,0.005,0.0265,0.9346,0.0339,0.9346,340.0,2,116,4,102,119,51,4,0,0,0,moved in a direction marked dangerous (1); turn delayed
+131,LEFT,LEFT,DOWN,LEFT,UP|LEFT,1,0,1,0,LEFT,UP,none,none,probability,0.005,0.0265,0.9346,0.0339,0.9346,340.0,2,116,4,102,122,57,4,0,0,0,moved in a direction marked dangerous (1)
+132,RIGHT,RIGHT,LEFT,RIGHT,RIGHT|LEFT,0,0,1,0,LEFT,RIGHT,none,none,probability,0.0095,0.6106,0.3704,0.0095,0.6106,340.0,2,116,4,100,122,59,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+133,UP,UP,RIGHT,UP,UP|LEFT,1,0,1,0,LEFT,UP,none,none,probability,0.8341,0.0812,0.0213,0.0634,0.8341,340.0,2,116,4,102,122,64,4,0,0,0,moved in a direction marked dangerous (1); moved towards a power pellet
+134,LEFT,LEFT,UP,UP,UP|LEFT,1,0,1,0,LEFT,UP,none,none,probability,0.2885,0.0196,0.691,0.0009,0.691,340.0,2,116,4,102,118,62,4,0,0,0,moved in a direction marked dangerous (1); missed junction: turn not carried out and the way is gone (possibly sticky)
+135,UP,UP,UP,UP,UP|DOWN,1,0,0,0,UP,UP,none,none,probability,0.9832,0.0021,0.0021,0.0127,0.9873,340.0,2,116,4,102,114,58,4,0,0,0,moved in a direction marked dangerous (1); moved towards a power pellet
+136,UP,UP,UP,UP,UP|DOWN,1,0,0,0,UP,UP,none,none,probability,0.9832,0.0021,0.0021,0.0127,0.9873,340.0,2,116,4,102,110,51,4,0,0,0,moved in a direction marked dangerous (1); moved towards a power pellet
+137,UP,UP,UP,UP,UP|DOWN,1,0,0,0,UP,UP,none,none,probability,0.9832,0.0021,0.0021,0.0127,0.9873,340.0,2,116,4,102,106,44,4,0,0,0,moved in a direction marked dangerous (1); moved towards a power pellet
+138,RIGHT,RIGHT,UP,UP,RIGHT|LEFT|DOWN,0,0,1,0,RIGHT,RIGHT,none,none,probability,0.0,0.9998,0.0,0.0001,0.9998,340.0,2,116,4,102,102,48,4,0,0,0,"danger registered elsewhere, none in the direction taken; turn delayed; moved towards a power pellet"
+139,RIGHT,RIGHT,UP,RIGHT,RIGHT|LEFT|DOWN,0,0,1,0,RIGHT,RIGHT,none,none,probability,0.0,0.9998,0.0,0.0001,0.9998,340.0,2,116,4,102,98,40,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+140,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,1,0,RIGHT,RIGHT,none,none,probability,0.0,1.0,0.0,0.0,1.0,350.0,2,116,4,105,98,40,4,0,10,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+141,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,none,none,probability,0.0,0.9999,0.0,0.0,1.0,350.0,2,115,4,108,98,39,4,0,0,0,moved towards a power pellet
+142,RIGHT,RIGHT,RIGHT,RIGHT,UP|RIGHT|LEFT,1,0,0,0,UP,RIGHT,none,none,probability,0.0072,0.9914,0.0013,0.0002,0.9916,350.0,2,115,4,110,98,39,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+143,RIGHT,RIGHT,RIGHT,RIGHT,UP|RIGHT|LEFT,1,0,0,0,UP,RIGHT,none,none,probability,0.0072,0.9914,0.0013,0.0002,0.9916,350.0,2,115,4,112,98,37,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+144,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,1,0,RIGHT,RIGHT,none,none,probability,0.0,1.0,0.0,0.0,1.0,360.0,2,115,4,115,98,41,4,0,10,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+145,DOWN,DOWN,RIGHT,DOWN,LEFT|DOWN,0,0,1,0,DOWN,DOWN,none,none,probability,0.0,0.0,0.0,1.0,1.0,360.0,2,114,4,118,98,48,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+146,DOWN,DOWN,DOWN,DOWN,LEFT|DOWN,0,0,1,0,DOWN,DOWN,none,none,probability,0.0,0.0,0.0,1.0,1.0,360.0,2,114,4,118,100,53,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+147,DOWN,DOWN,DOWN,DOWN,LEFT|DOWN,0,0,1,0,DOWN,DOWN,none,none,probability,0.0,0.0,0.0,1.0,1.0,370.0,2,114,4,118,103,60,4,0,10,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+148,DOWN,DOWN,DOWN,DOWN,UP|DOWN,1,0,0,1,UP,DOWN,none,none,probability,0.0196,0.0585,0.0585,0.8633,0.9804,370.0,2,113,4,118,107,67,4,0,0,0,moved in a direction marked dangerous (1); moved towards a power pellet
+149,DOWN,DOWN,DOWN,DOWN,UP|DOWN,1,0,0,1,UP,DOWN,none,none,probability,0.0196,0.0585,0.0585,0.8633,0.9804,370.0,2,113,4,118,110,64,4,0,0,0,moved in a direction marked dangerous (1); moved towards a power pellet
+150,DOWN,DOWN,DOWN,DOWN,UP|DOWN,1,0,0,1,UP,DOWN,none,none,probability,0.0196,0.0585,0.0585,0.8633,0.9804,370.0,2,113,4,118,113,59,4,0,0,0,moved in a direction marked dangerous (1); moved towards a power pellet
+151,DOWN,DOWN,DOWN,DOWN,UP|RIGHT|DOWN,0,1,0,0,RIGHT,RIGHT,none,none,probability,0.0054,0.4468,0.0009,0.547,0.5478,370.0,2,113,4,118,117,51,4,0,0,0,"danger registered elsewhere, none in the direction taken; uncertain decision"
+152,DOWN,DOWN,DOWN,DOWN,UP|RIGHT|DOWN,0,1,0,0,RIGHT,RIGHT,none,none,probability,0.0054,0.4468,0.0009,0.547,0.5478,370.0,2,113,4,118,121,44,4,0,0,0,"danger registered elsewhere, none in the direction taken; uncertain decision"
+153,DOWN,DOWN,DOWN,DOWN,UP|RIGHT|DOWN,0,1,0,0,RIGHT,RIGHT,none,none,probability,0.0054,0.4468,0.0009,0.547,0.5478,370.0,2,113,4,118,125,42,4,0,0,0,"danger registered elsewhere, none in the direction taken; uncertain decision"
+154,DOWN,DOWN,DOWN,DOWN,UP|DOWN,1,0,0,0,DOWN,UP,none,none,probability,0.0,0.0001,0.0001,0.9998,1.0,370.0,2,113,4,118,129,43,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+155,DOWN,DOWN,DOWN,DOWN,UP|DOWN,1,0,0,0,DOWN,UP,none,none,probability,0.0,0.0001,0.0001,0.9998,1.0,370.0,2,113,4,118,133,44,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+156,DOWN,DOWN,DOWN,DOWN,UP|DOWN,1,0,0,0,DOWN,UP,none,none,probability,0.0,0.0001,0.0001,0.9998,1.0,370.0,2,113,4,118,137,46,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+157,DOWN,DOWN,DOWN,DOWN,UP|DOWN,1,0,0,0,DOWN,DOWN,none,none,probability,0.0,0.0,0.0,1.0,1.0,370.0,2,113,4,118,141,47,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+158,DOWN,DOWN,DOWN,DOWN,UP|DOWN,1,0,0,0,DOWN,DOWN,none,none,probability,0.0,0.0,0.0,1.0,1.0,370.0,2,113,4,118,145,49,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+159,DOWN,DOWN,DOWN,DOWN,UP|DOWN,1,0,0,0,DOWN,DOWN,none,none,probability,0.0,0.0,0.0,1.0,1.0,370.0,2,113,4,118,149,50,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+160,RIGHT,RIGHT,DOWN,DOWN,UP|RIGHT|LEFT,1,0,0,0,RIGHT,RIGHT,none,none,probability,0.0,0.9889,0.0111,0.0,0.9889,370.0,2,113,4,118,153,52,4,0,0,0,"danger registered elsewhere, none in the direction taken; turn delayed; moved towards a power pellet"
+161,RIGHT,RIGHT,DOWN,RIGHT,UP|RIGHT|LEFT,1,0,0,0,RIGHT,RIGHT,none,none,probability,0.0,0.9889,0.0111,0.0,0.9889,370.0,2,113,4,118,157,53,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+162,RIGHT,RIGHT,RIGHT,RIGHT,UP|RIGHT|LEFT,1,0,0,0,RIGHT,RIGHT,none,none,probability,0.0,0.9998,0.0001,0.0,0.9998,370.0,2,113,4,120,158,49,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+163,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,1,0,RIGHT,RIGHT,none,none,probability,0.0,1.0,0.0,0.0,1.0,380.0,2,113,4,123,158,43,4,0,10,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+164,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,1,0,RIGHT,RIGHT,none,none,probability,0.0,1.0,0.0,0.0,1.0,380.0,2,112,4,126,158,38,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+165,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,1,0,RIGHT,RIGHT,none,none,probability,0.0,1.0,0.0,0.0,1.0,380.0,2,112,4,128,158,39,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+166,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,1,0,RIGHT,RIGHT,none,none,probability,0.0,1.0,0.0,0.0,1.0,390.0,2,112,4,130,158,43,4,0,10,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+167,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,1,0,RIGHT,RIGHT,none,none,probability,0.0,1.0,0.0,0.0,1.0,390.0,2,111,4,133,158,49,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+168,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,1,0,RIGHT,RIGHT,none,none,probability,0.0,1.0,0.0,0.0,1.0,390.0,2,111,4,135,158,53,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+169,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,1,0,RIGHT,RIGHT,none,none,probability,0.0,1.0,0.0,0.0,1.0,400.0,2,111,4,137,158,51,4,0,10,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+170,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,1,0,RIGHT,RIGHT,none,none,probability,0.0,1.0,0.0,0.0,1.0,400.0,2,110,4,140,158,50,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+171,UP,UP,RIGHT,UP,UP|RIGHT|LEFT,0,0,1,0,UP,RIGHT,none,none,probability,0.7149,0.285,0.0,0.0001,0.7149,400.0,2,110,4,142,158,48,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+172,UP,UP,UP,UP,UP|RIGHT|LEFT,0,0,1,0,UP,RIGHT,none,none,probability,0.6603,0.3397,0.0001,0.0,0.6603,400.0,2,110,4,142,155,42,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+173,UP,UP,UP,UP,UP|DOWN,0,0,0,1,UP,DOWN,none,none,probability,0.9998,0.0001,0.0001,0.0,1.0,400.0,2,110,4,142,151,34,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+174,UP,UP,UP,UP,UP|DOWN,0,0,0,1,UP,DOWN,none,none,probability,0.9998,0.0001,0.0001,0.0,1.0,410.0,2,110,4,142,147,28,4,0,10,0,"danger registered elsewhere, none in the direction taken"
+175,UP,UP,UP,UP,UP|DOWN,0,0,0,1,UP,DOWN,none,none,probability,0.9998,0.0001,0.0001,0.0,1.0,410.0,2,109,4,142,143,28,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+176,UP,UP,UP,UP,UP|DOWN,1,0,0,1,UP,UP,none,none,probability,0.9958,0.0021,0.0021,0.0001,0.9999,410.0,2,109,4,142,140,34,4,0,0,0,moved in a direction marked dangerous (1); moved towards a power pellet
+177,UP,UP,UP,UP,UP|DOWN,1,0,0,1,UP,UP,none,none,probability,0.9958,0.0021,0.0021,0.0001,0.9999,420.0,2,109,4,142,137,41,4,0,10,0,moved in a direction marked dangerous (1); moved towards a power pellet
+178,UP,UP,UP,UP,UP|DOWN,1,0,0,1,UP,UP,none,none,probability,0.9958,0.0021,0.0021,0.0001,0.9999,420.0,2,108,4,142,133,49,4,0,0,0,moved in a direction marked dangerous (1); moved towards a power pellet
+179,UP,UP,UP,UP,UP|DOWN,1,0,0,1,UP,UP,none,none,probability,0.9958,0.0021,0.0021,0.0001,0.9999,420.0,2,108,4,142,130,49,4,0,0,0,moved in a direction marked dangerous (1); moved towards a power pellet
+180,RIGHT,RIGHT,UP,UP,RIGHT|LEFT|DOWN,0,0,1,1,RIGHT,RIGHT,none,none,probability,0.0,1.0,0.0,0.0,1.0,420.0,2,108,4,142,127,50,4,0,0,0,"danger registered elsewhere, none in the direction taken; turn delayed; moved towards a power pellet"
+181,RIGHT,RIGHT,UP,RIGHT,RIGHT|LEFT|DOWN,0,0,1,1,RIGHT,RIGHT,none,none,probability,0.0,1.0,0.0,0.0,1.0,430.0,2,108,4,142,123,47,4,0,10,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+182,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT|DOWN,0,0,1,1,RIGHT,RIGHT,none,none,probability,0.0,1.0,0.0,0.0,1.0,430.0,2,107,4,144,122,46,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+183,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,1,0,RIGHT,RIGHT,none,none,probability,0.0,1.0,0.0,0.0,1.0,440.0,2,107,4,146,122,44,4,0,10,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+184,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,1,0,RIGHT,RIGHT,none,none,probability,0.0,1.0,0.0,0.0,1.0,440.0,2,106,4,148,122,43,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+185,UP,UP,RIGHT,UP,UP|RIGHT|LEFT,0,0,1,0,UP,RIGHT,none,none,probability,0.7149,0.285,0.0,0.0001,0.7149,440.0,2,106,4,150,122,42,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+186,UP,UP,UP,UP,UP|RIGHT|LEFT,0,0,1,0,UP,RIGHT,none,none,probability,0.6603,0.3397,0.0001,0.0,0.6603,440.0,2,106,4,150,119,36,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+187,UP,UP,UP,UP,UP|DOWN,0,0,0,1,UP,DOWN,none,none,probability,0.9998,0.0001,0.0001,0.0,1.0,440.0,2,106,4,150,115,36,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+188,UP,UP,UP,UP,UP|DOWN,0,0,0,1,UP,DOWN,none,none,probability,0.9998,0.0001,0.0001,0.0,1.0,450.0,2,106,4,150,111,43,4,0,10,0,"danger registered elsewhere, none in the direction taken"
+189,UP,UP,UP,UP,UP|DOWN,0,0,0,1,UP,DOWN,none,none,probability,0.9998,0.0001,0.0001,0.0,1.0,450.0,2,105,4,150,107,44,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+190,RIGHT,RIGHT,UP,UP,RIGHT|DOWN,0,0,0,1,RIGHT,DOWN,none,none,probability,0.0001,0.9998,0.0001,0.0,0.9998,450.0,2,105,4,150,104,46,4,0,0,0,"danger registered elsewhere, none in the direction taken; turn delayed"
+191,RIGHT,RIGHT,UP,RIGHT,RIGHT|DOWN,0,0,0,1,RIGHT,DOWN,none,none,probability,0.0001,0.9998,0.0001,0.0,0.9998,460.0,2,105,4,150,101,46,4,0,10,0,"danger registered elsewhere, none in the direction taken"
+192,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|DOWN,0,1,0,1,RIGHT,DOWN,none,none,probability,0.0188,0.7329,0.0009,0.2474,0.7526,460.0,2,104,4,151,98,48,4,0,0,0,moved in a direction marked dangerous (1)
+193,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,1,1,0,RIGHT,LEFT,none,none,probability,0.0243,0.9468,0.0046,0.0243,0.9954,460.0,2,104,4,153,98,47,4,0,0,0,moved in a direction marked dangerous (1)
+194,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,1,1,0,RIGHT,LEFT,none,none,probability,0.0243,0.9468,0.0046,0.0243,0.9954,470.0,2,104,4,155,98,47,4,0,10,0,moved in a direction marked dangerous (1)
+195,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,1,1,0,RIGHT,LEFT,none,none,probability,0.0243,0.9468,0.0046,0.0243,0.9954,470.0,2,103,4,158,98,47,4,0,0,0,moved in a direction marked dangerous (1)
+196,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,1,1,0,RIGHT,LEFT,none,none,probability,0.0243,0.9468,0.0046,0.0243,0.9954,470.0,2,103,4,160,98,47,4,0,0,0,moved in a direction marked dangerous (1)
+197,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,1,1,0,RIGHT,LEFT,none,none,probability,0.0243,0.9468,0.0046,0.0243,0.9954,470.0,2,103,4,162,98,45,4,0,0,0,moved in a direction marked dangerous (1)
+198,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,1,1,0,RIGHT,LEFT,none,none,probability,0.0243,0.9468,0.0046,0.0243,0.9954,470.0,2,103,4,165,98,46,4,0,0,0,moved in a direction marked dangerous (1)
+199,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,1,1,0,RIGHT,LEFT,none,none,probability,0.0243,0.9468,0.0046,0.0243,0.9954,470.0,2,103,4,168,98,46,4,0,0,0,moved in a direction marked dangerous (1)
+200,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,1,1,0,RIGHT,RIGHT,none,none,probability,0.0021,0.9958,0.0001,0.0021,0.9999,470.0,2,103,4,171,98,47,4,0,0,0,moved in a direction marked dangerous (1); moved towards a power pellet
+201,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,1,1,0,RIGHT,RIGHT,none,none,probability,0.0021,0.9958,0.0001,0.0021,0.9999,480.0,2,103,4,14,98,31,4,0,10,0,moved in a direction marked dangerous (1); moved towards a power pellet
+202,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,2,1,0,RIGHT,RIGHT,none,none,probability,0.3104,0.3672,0.0119,0.3104,0.9881,480.0,2,102,4,17,98,25,4,0,0,0,moved in a direction marked dangerous (2); moved towards a power pellet
+203,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,2,1,0,RIGHT,RIGHT,none,none,probability,0.3104,0.3672,0.0119,0.3104,0.9881,480.0,2,102,4,19,98,20,4,0,0,0,moved in a direction marked dangerous (2); moved towards a power pellet
+204,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,2,1,0,RIGHT,RIGHT,none,none,probability,0.3104,0.3672,0.0119,0.3104,0.9881,490.0,2,102,4,21,98,17,4,0,10,0,before life lost at t=208; moved in a direction marked dangerous (2); moved towards a power pellet
+205,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,2,1,0,RIGHT,RIGHT,none,none,probability,0.3104,0.3672,0.0119,0.3104,0.9881,490.0,2,101,4,24,98,11,4,0,0,0,before life lost at t=208; moved in a direction marked dangerous (2); moved towards a power pellet
+206,RIGHT,stops,RIGHT,RIGHT,LEFT|DOWN,0,0,1,2,DOWN,DOWN,none,none,probability,0.2883,0.3694,0.0111,0.3313,0.6576,490.0,2,101,4,26,98,8,4,0,0,0,"before life lost at t=208; chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken"
+207,DOWN,DOWN,RIGHT,DOWN,LEFT|DOWN,0,0,1,0,DOWN,DOWN,none,none,probability,0.0,0.0,0.0,1.0,1.0,490.0,2,101,4,26,98,5,4,0,0,0,"before life lost at t=208; danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+208,DOWN,DOWN,DOWN,LEFT,LEFT|DOWN,0,0,1,0,DOWN,DOWN,none,none,probability,0.0,0.0,0.0,1.0,1.0,490.0,2,101,4,26,100,3,4,0,0,1,"before life lost at t=208; life lost in this decision; danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+209,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,none,probability,0.0,0.0,0.9999,0.0,1.0,490.0,1,101,4,88,98,18,4,0,0,0,dangerous ghost 18 px away but no danger registered; moved towards a power pellet
+210,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,none,probability,0.0,0.0,0.9999,0.0,1.0,490.0,1,101,4,85,98,24,4,0,0,0,dangerous ghost 24 px away but no danger registered; moved towards a power pellet
+211,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,none,probability,0.0,0.0,0.9999,0.0,1.0,490.0,1,101,4,82,98,29,4,0,0,0,moved towards a power pellet
+212,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,none,probability,0.0,0.0,0.9999,0.0,1.0,490.0,1,101,4,79,98,35,4,0,0,0,moved towards a power pellet
+213,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT|DOWN,0,0,0,0,LEFT,LEFT,none,none,probability,0.0,0.0,0.9898,0.0101,0.9899,490.0,1,101,4,76,98,40,4,0,0,0,moved towards a power pellet
+214,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT|DOWN,0,0,0,0,LEFT,LEFT,none,none,probability,0.0,0.0,0.9898,0.0101,0.9899,490.0,1,101,4,73,98,46,4,0,0,0,moved towards a power pellet
+215,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,none,probability,0.0,0.0,0.9999,0.0,1.0,490.0,1,101,4,70,98,50,4,0,0,0,moved towards a power pellet
+216,LEFT,LEFT,LEFT,LEFT,UP|RIGHT|LEFT,1,0,0,0,UP,LEFT,none,none,probability,0.0074,0.001,0.9914,0.0002,0.9916,490.0,1,101,4,67,98,56,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+217,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,none,none,probability,0.0002,0.0136,0.9861,0.0002,0.9864,490.0,1,101,4,64,98,57,4,0,0,0,moved towards a power pellet
+218,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,none,none,probability,0.0002,0.0136,0.9861,0.0002,0.9864,490.0,1,101,4,61,98,57,4,0,0,0,moved towards a power pellet
+219,DOWN,DOWN,LEFT,DOWN,RIGHT|DOWN,0,0,0,0,RIGHT,DOWN,none,none,probability,0.0001,0.0098,0.0001,0.99,0.99,490.0,1,101,4,58,98,58,4,0,0,0,moved towards a power pellet
+220,RIGHT,RIGHT,DOWN,DOWN,RIGHT|DOWN,0,0,0,0,RIGHT,DOWN,none,none,probability,0.0,0.6893,0.0001,0.3107,0.6893,490.0,1,101,4,58,102,60,4,0,0,0,missed junction: turn not carried out and the way is gone (possibly sticky)
+221,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,none,none,probability,0.0,0.0,0.0,0.9999,1.0,490.0,1,101,4,58,106,61,4,0,0,0,moved towards a power pellet
+222,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,none,none,probability,0.0,0.0,0.0,0.9999,1.0,490.0,1,101,4,58,110,63,4,0,0,0,moved towards a power pellet
+223,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,none,none,probability,0.0,0.0,0.0,0.9999,1.0,490.0,1,101,4,58,114,66,4,0,0,0,moved towards a power pellet
+224,LEFT,LEFT,DOWN,DOWN,UP|LEFT|DOWN,0,0,0,0,LEFT,LEFT,none,none,probability,0.0,0.0,0.9935,0.0064,0.9935,490.0,1,101,4,58,118,68,4,0,0,0,turn delayed; moved towards a power pellet
+225,LEFT,LEFT,DOWN,LEFT,UP|LEFT|DOWN,0,0,0,0,LEFT,LEFT,none,none,probability,0.0,0.0,0.9935,0.0064,0.9935,490.0,1,101,4,58,122,69,4,0,0,0,moved towards a power pellet
+226,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,none,probability,0.0,0.0,0.9999,0.0,1.0,490.0,1,101,4,55,122,70,4,0,0,0,moved towards a power pellet
+227,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,none,none,probability,0.0002,0.0136,0.9861,0.0002,0.9864,500.0,1,101,4,52,122,73,4,0,10,0,moved towards a power pellet
+228,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,none,probability,0.0,0.0001,0.9999,0.0,0.9999,500.0,1,100,4,49,122,78,4,0,0,0,moved towards a power pellet
+229,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,LEFT,probability,0.0,0.0,1.0,0.0,1.0,500.0,1,100,4,47,122,83,4,0,0,0,moved towards a power pellet
+230,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,LEFT,probability,0.0,0.0,1.0,0.0,1.0,510.0,1,100,4,45,122,87,4,0,10,0,moved towards a power pellet
+231,UP,UP,LEFT,LEFT,UP|RIGHT|LEFT,0,0,0,0,UP,LEFT,none,UP,probability,0.9402,0.0,0.0598,0.0,0.9402,510.0,1,99,4,42,122,91,4,0,0,0,missed junction: turn not carried out and the way is gone (possibly sticky)
+232,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,RIGHT,probability,0.0,0.0004,0.9995,0.0,0.9996,510.0,1,99,4,40,122,95,4,0,0,0,moved towards a power pellet
+233,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,RIGHT,probability,0.0,0.0004,0.9995,0.0,0.9996,520.0,1,99,4,38,122,100,4,0,10,0,moved towards a power pellet
+234,DOWN,DOWN,LEFT,DOWN,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,LEFT,none,RIGHT,probability,0.0,0.0016,0.2305,0.7679,0.7679,520.0,1,98,4,35,122,105,4,0,0,0,
+235,DOWN,DOWN,DOWN,DOWN,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,LEFT,none,RIGHT,probability,0.0,0.213,0.2873,0.4997,0.4998,520.0,1,98,4,34,124,108,4,0,0,0,uncertain decision
+236,DOWN,DOWN,DOWN,DOWN,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,LEFT,none,RIGHT,probability,0.0,0.213,0.2873,0.4997,0.4998,530.0,1,98,4,34,127,109,4,0,10,0,uncertain decision
+237,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,UP,none,UP,probability,0.0326,0.0001,0.0001,0.9672,0.9674,530.0,1,97,4,34,131,111,4,0,0,0,
+238,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,UP,none,UP,probability,0.0326,0.0001,0.0001,0.9672,0.9674,530.0,1,97,4,34,134,111,4,0,0,0,
+239,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,UP,none,UP,probability,0.0326,0.0001,0.0001,0.9672,0.9674,530.0,1,97,4,34,137,113,4,0,0,0,
+240,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,none,UP,probability,0.0004,0.0,0.0,0.9995,0.9996,540.0,1,97,4,34,141,114,4,0,10,0,moved towards a power pellet
+241,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,none,UP,probability,0.0004,0.0,0.0,0.9995,0.9996,540.0,1,96,4,34,145,115,4,0,0,0,moved towards a power pellet
+242,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,none,UP,probability,0.0004,0.0,0.0,0.9995,0.9996,540.0,1,96,4,34,148,115,4,0,0,0,moved towards a power pellet
+243,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,none,UP,probability,0.0004,0.0,0.0,0.9995,0.9996,550.0,1,96,4,34,151,115,4,0,10,0,moved towards a power pellet
+244,RIGHT,RIGHT,DOWN,DOWN,UP|RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,none,UP,probability,0.0014,0.6935,0.305,0.0,0.6935,550.0,1,95,4,34,155,116,4,0,0,0,turn delayed
+245,RIGHT,RIGHT,DOWN,RIGHT,UP|RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,none,UP,probability,0.0014,0.6935,0.305,0.0,0.6935,550.0,1,95,4,34,158,116,4,0,0,0,
+246,RIGHT,RIGHT,RIGHT,RIGHT,UP|RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,none,UP,probability,0.298,0.6993,0.0026,0.0001,0.6994,550.0,1,95,4,36,158,111,4,0,0,0,
+247,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,none,LEFT,probability,0.0001,0.9672,0.0326,0.0001,0.9674,560.0,1,95,4,39,158,107,4,0,10,0,
+248,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,none,LEFT,probability,0.0001,0.9672,0.0326,0.0001,0.9674,560.0,1,94,4,42,158,101,4,0,0,0,
+249,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,none,LEFT,probability,0.0001,0.9672,0.0326,0.0001,0.9674,560.0,1,94,4,44,158,96,4,0,0,0,
+250,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,none,LEFT,probability,0.0001,0.9672,0.0326,0.0001,0.9674,570.0,1,94,4,46,158,91,4,0,10,0,
+251,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,RIGHT,probability,0.0002,0.7262,0.2733,0.0002,0.7267,570.0,1,93,4,49,158,85,4,0,0,0,
+252,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,RIGHT,probability,0.0002,0.7262,0.2733,0.0002,0.7267,570.0,1,93,4,51,158,80,4,0,0,0,
+253,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,RIGHT,probability,0.0002,0.7262,0.2733,0.0002,0.7267,570.0,1,93,4,53,158,75,4,0,0,0,
+254,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,RIGHT,probability,0.0002,0.7262,0.2733,0.0002,0.7267,570.0,1,93,4,56,158,69,4,0,0,0,
+255,LEFT,LEFT,RIGHT,LEFT,UP|RIGHT|LEFT,1,0,0,0,LEFT,LEFT,none,UP,probability,0.0064,0.2334,0.7597,0.0005,0.7597,570.0,1,93,4,59,158,65,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+256,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,LEFT,none,RIGHT,probability,0.0,0.0,1.0,0.0,1.0,570.0,1,93,4,56,158,66,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+257,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,LEFT,none,RIGHT,probability,0.0,0.0,1.0,0.0,1.0,570.0,1,93,4,53,158,67,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+258,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,LEFT,none,RIGHT,probability,0.0,0.0,1.0,0.0,1.0,570.0,1,93,4,50,158,68,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+259,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,LEFT,probability,0.0,0.0,1.0,0.0,1.0,570.0,1,93,4,47,158,68,4,0,0,0,moved towards a power pellet
+260,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,LEFT,none,LEFT,probability,0.0,0.0,1.0,0.0,1.0,570.0,1,93,4,44,158,68,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+261,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,LEFT,none,LEFT,probability,0.0,0.0,1.0,0.0,1.0,570.0,1,93,4,41,158,68,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+262,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,LEFT,none,LEFT,probability,0.0,0.0,1.0,0.0,1.0,570.0,1,93,4,38,158,68,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+263,LEFT,LEFT,LEFT,LEFT,UP|RIGHT|LEFT,1,0,0,0,LEFT,LEFT,none,UP,probability,0.0003,0.0002,0.9995,0.0,0.9995,570.0,1,93,4,35,158,70,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+264,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,RIGHT,probability,0.0,0.0004,0.9995,0.0,0.9996,570.0,1,93,4,32,158,70,4,0,0,0,moved towards a power pellet
+265,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,LEFT,none,RIGHT,probability,0.0,0.0,1.0,0.0,1.0,580.0,1,93,4,29,158,70,4,0,10,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+266,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,LEFT,none,RIGHT,probability,0.0,0.0,1.0,0.0,1.0,580.0,1,92,4,26,158,70,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+267,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,RIGHT,probability,0.0,0.0004,0.9995,0.0,0.9996,580.0,1,92,4,24,158,69,4,0,0,0,moved towards a power pellet
+268,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,LEFT,none,RIGHT,probability,0.0,0.0,1.0,0.0,1.0,590.0,1,92,4,22,158,69,4,0,10,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+269,UP,UP,LEFT,UP,UP|RIGHT,1,0,0,0,UP,UP,none,UP,probability,0.9969,0.0024,0.0003,0.0003,0.9969,590.0,1,91,4,19,158,70,4,0,0,0,moved in a direction marked dangerous (1); moved towards a power pellet
+270,UP,UP,UP,UP,UP|RIGHT,1,1,0,0,UP,UP,none,UP,probability,0.9993,0.0004,0.0003,0.0,0.9996,590.0,1,91,4,18,156,67,4,0,0,0,moved in a direction marked dangerous (1); moved towards a power pellet
+271,UP,UP,UP,UP,UP|RIGHT,1,1,0,0,UP,UP,none,UP,probability,0.9993,0.0004,0.0003,0.0,0.9996,590.0,1,91,4,18,153,63,4,0,0,0,moved in a direction marked dangerous (1); moved towards a power pellet
+272,UP,UP,UP,UP,UP|DOWN,1,0,0,0,UP,UP,none,UP,probability,0.9967,0.0003,0.0003,0.0026,0.9974,590.0,1,91,4,18,149,57,4,0,0,0,moved in a direction marked dangerous (1); moved towards a power pellet
+273,UP,UP,UP,UP,UP|DOWN,1,0,0,0,UP,UP,none,UP,probability,0.9967,0.0003,0.0003,0.0026,0.9974,640.0,1,91,4,18,145,51,4,0,50,0,moved in a direction marked dangerous (1); moved towards a power pellet
+274,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,UP,UP,probability,1.0,0.0,0.0,0.0,1.0,640.0,1,91,4,18,141,-1,0,4,0,0,moved towards a power pellet; blue ghost near (UP)
+275,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,UP,UP,probability,1.0,0.0,0.0,0.0,1.0,650.0,1,91,4,18,137,-1,0,4,10,0,moved towards a power pellet; blue ghost near (UP)
+276,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,UP,UP,probability,1.0,0.0,0.0,0.0,1.0,650.0,1,90,4,18,133,-1,0,4,0,0,moved towards a power pellet; blue ghost near (UP)
+277,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,UP,UP,probability,1.0,0.0,0.0,0.0,1.0,650.0,1,90,4,18,130,-1,0,4,0,0,moved towards a power pellet; blue ghost near (UP)
+278,RIGHT,RIGHT,UP,UP,RIGHT|DOWN,0,0,0,0,RIGHT,RIGHT,RIGHT,RIGHT,probability,0.0,1.0,0.0,0.0,1.0,650.0,1,90,4,18,127,-1,0,4,0,0,turn delayed; moved towards a power pellet; blue ghost near (RIGHT)
+279,RIGHT,RIGHT,UP,RIGHT,RIGHT|DOWN,0,0,0,0,RIGHT,RIGHT,RIGHT,RIGHT,probability,0.0,1.0,0.0,0.0,1.0,660.0,1,90,4,18,123,-1,0,4,10,0,moved towards a power pellet; blue ghost near (RIGHT)
+280,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|DOWN,0,0,0,0,RIGHT,RIGHT,RIGHT,RIGHT,probability,0.0,1.0,0.0,0.0,1.0,660.0,1,89,4,20,122,-1,0,4,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+281,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,RIGHT,probability,0.0,1.0,0.0,0.0,1.0,670.0,1,89,4,22,122,-1,0,4,10,0,moved towards a power pellet; blue ghost near (RIGHT)
+282,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,RIGHT,probability,0.0,1.0,0.0,0.0,1.0,670.0,1,88,4,24,122,-1,0,4,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+283,RIGHT,RIGHT,RIGHT,RIGHT,UP|RIGHT|LEFT,0,0,0,0,UP,UP,RIGHT,RIGHT,probability,0.0017,0.9983,0.0,0.0,0.9983,670.0,1,88,4,26,122,-1,0,4,0,0,blue ghost near (RIGHT)
+284,RIGHT,RIGHT,RIGHT,RIGHT,UP|RIGHT|LEFT,0,0,0,0,UP,UP,RIGHT,RIGHT,probability,0.0017,0.9983,0.0,0.0,0.9983,670.0,1,88,4,28,122,-1,0,4,0,0,blue ghost near (RIGHT)
+285,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,RIGHT,RIGHT,probability,0.0,1.0,0.0,0.0,1.0,670.0,1,88,4,31,122,-1,0,4,0,0,blue ghost near (RIGHT)
+286,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT|DOWN,0,0,0,0,RIGHT,LEFT,RIGHT,RIGHT,probability,0.0,1.0,0.0,0.0,1.0,670.0,1,88,4,34,122,-1,0,4,0,0,blue ghost near (RIGHT)
+287,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,RIGHT,RIGHT,probability,0.0,1.0,0.0,0.0,1.0,670.0,1,88,4,37,122,-1,0,4,0,0,blue ghost near (RIGHT)
+288,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,RIGHT,RIGHT,probability,0.0,1.0,0.0,0.0,1.0,670.0,1,88,4,40,122,-1,0,4,0,0,blue ghost near (RIGHT)
+289,RIGHT,RIGHT,RIGHT,RIGHT,UP|RIGHT|LEFT,0,0,0,0,UP,UP,RIGHT,UP,probability,0.0411,0.9589,0.0,0.0,0.9589,670.0,1,88,4,43,122,-1,0,4,0,0,blue ghost near (RIGHT)
+290,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,RIGHT,LEFT,probability,0.0,0.9997,0.0003,0.0,0.9997,670.0,1,88,4,46,122,-1,0,4,0,0,blue ghost near (RIGHT)
+291,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,RIGHT,LEFT,probability,0.0,0.9997,0.0003,0.0,0.9997,670.0,1,88,4,49,122,-1,0,4,0,0,blue ghost near (RIGHT)
+292,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,RIGHT,LEFT,probability,0.0,0.9997,0.0003,0.0,0.9997,670.0,1,88,4,52,122,-1,0,4,0,0,blue ghost near (RIGHT)
+293,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,RIGHT,LEFT,probability,0.0,0.9997,0.0003,0.0,0.9997,670.0,1,88,4,55,122,-1,0,4,0,0,blue ghost near (RIGHT)
+294,DOWN,DOWN,RIGHT,DOWN,UP|LEFT|DOWN,0,0,0,0,LEFT,LEFT,DOWN,UP,probability,0.0001,0.0,0.0,0.9999,0.9999,670.0,1,88,4,58,122,-1,0,4,0,0,blue ghost near (DOWN)
+295,DOWN,DOWN,DOWN,DOWN,UP|LEFT|DOWN,0,0,0,0,LEFT,LEFT,DOWN,UP,probability,0.0,0.0,0.0044,0.9956,0.9956,670.0,1,88,4,58,126,-1,0,4,0,0,blue ghost near (DOWN)
+296,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,UP,UP,DOWN,UP,probability,0.0003,0.0,0.0,0.9997,0.9997,670.0,1,88,4,58,130,-1,0,4,0,0,blue ghost near (DOWN)
+297,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,UP,UP,DOWN,UP,probability,0.0003,0.0,0.0,0.9997,0.9997,670.0,1,88,4,58,134,-1,0,4,0,0,blue ghost near (DOWN)
+298,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,UP,UP,DOWN,UP,probability,0.0003,0.0,0.0,0.9997,0.9997,670.0,1,88,4,58,138,-1,0,4,0,0,blue ghost near (DOWN)
+299,UP,UP,DOWN,UP,UP|DOWN,0,0,0,0,UP,DOWN,UP,UP,probability,0.9999,0.0,0.0,0.0001,0.9999,670.0,1,88,4,58,142,-1,0,4,0,0,blue ghost near (UP)
+300,DOWN,DOWN,UP,DOWN,UP|DOWN,0,0,0,0,UP,DOWN,DOWN,UP,probability,0.0252,0.0,0.0,0.9748,0.9748,670.0,1,88,4,58,142,-1,0,4,0,0,moved towards a power pellet; blue ghost near (DOWN)
+301,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,UP,DOWN,DOWN,UP,probability,0.0,0.0,0.0,1.0,1.0,670.0,1,88,4,58,142,-1,0,4,0,0,moved towards a power pellet; blue ghost near (DOWN)
+302,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,UP,DOWN,DOWN,UP,probability,0.0,0.0,0.0,1.0,1.0,670.0,1,88,4,58,146,-1,0,4,0,0,moved towards a power pellet; blue ghost near (DOWN)
+303,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,UP,DOWN,DOWN,UP,probability,0.0,0.0,0.0,1.0,1.0,870.0,1,88,4,58,150,-1,0,4,200,0,big gain (+200 points); moved towards a power pellet; blue ghost near (DOWN)
+304,UP,UP,DOWN,UP,UP|RIGHT|LEFT,0,0,0,0,UP,RIGHT,UP,UP,probability,0.9998,0.0001,0.0,0.0,0.9998,870.0,1,88,4,58,154,-1,0,3,0,0,blue ghost near (UP)
+305,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,DOWN,UP,UP,probability,1.0,0.0,0.0,0.0,1.0,870.0,1,88,4,58,150,-1,0,3,0,0,blue ghost near (UP)
+306,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,DOWN,UP,UP,probability,1.0,0.0,0.0,0.0,1.0,870.0,1,88,4,58,146,-1,0,3,0,0,blue ghost near (UP)
+307,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,DOWN,UP,UP,probability,1.0,0.0,0.0,0.0,1.0,870.0,1,88,4,58,142,-1,0,3,0,0,blue ghost near (UP)
+308,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,UP,UP,probability,1.0,0.0,0.0,0.0,1.0,870.0,1,88,4,58,138,-1,0,3,0,0,moved towards a power pellet; blue ghost near (UP)
+309,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,UP,UP,probability,1.0,0.0,0.0,0.0,1.0,870.0,1,88,4,58,134,-1,0,3,0,0,moved towards a power pellet; blue ghost near (UP)
+310,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,UP,UP,probability,1.0,0.0,0.0,0.0,1.0,870.0,1,88,4,58,130,-1,0,3,0,0,moved towards a power pellet; blue ghost near (UP)
+311,UP,UP,UP,UP,UP|LEFT|DOWN,0,0,0,0,LEFT,LEFT,UP,UP,probability,0.9983,0.0,0.0017,0.0,0.9983,870.0,1,88,4,58,126,-1,0,3,0,0,blue ghost near (UP)
+312,UP,UP,UP,UP,UP|LEFT|DOWN,0,0,0,0,LEFT,LEFT,UP,UP,probability,0.9983,0.0,0.0017,0.0,0.9983,870.0,1,88,4,58,122,-1,0,3,0,0,blue ghost near (UP)
+313,UP,UP,UP,UP,UP|LEFT|DOWN,0,0,0,0,LEFT,LEFT,UP,UP,probability,0.9983,0.0,0.0017,0.0,0.9983,870.0,1,88,4,58,118,-1,0,3,0,0,blue ghost near (UP)
+314,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,UP,UP,probability,1.0,0.0,0.0,0.0,1.0,870.0,1,88,4,58,114,-1,0,3,0,0,moved towards a power pellet; blue ghost near (UP)
+315,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,UP,UP,probability,1.0,0.0,0.0,0.0,1.0,870.0,1,88,4,58,110,-1,0,3,0,0,moved towards a power pellet; blue ghost near (UP)
+316,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,UP,UP,probability,1.0,0.0,0.0,0.0,1.0,870.0,1,88,4,58,106,-1,0,3,0,0,moved towards a power pellet; blue ghost near (UP)
+317,RIGHT,RIGHT,UP,UP,RIGHT|DOWN,0,0,0,0,RIGHT,RIGHT,RIGHT,RIGHT,probability,0.0,1.0,0.0,0.0,1.0,870.0,1,88,4,58,102,-1,0,3,0,0,turn delayed; moved towards a power pellet; blue ghost near (RIGHT)
+318,RIGHT,RIGHT,UP,RIGHT,RIGHT|DOWN,0,0,0,0,RIGHT,RIGHT,RIGHT,RIGHT,probability,0.0,1.0,0.0,0.0,1.0,870.0,1,88,4,58,98,-1,0,3,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+319,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,RIGHT,probability,0.0,1.0,0.0,0.0,1.0,870.0,1,88,4,61,98,-1,0,3,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+320,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,RIGHT,probability,0.0,1.0,0.0,0.0,1.0,1270.0,1,88,4,64,98,-1,0,3,400,0,big gain (+400 points); moved towards a power pellet; blue ghost near (RIGHT)
+321,RIGHT,RIGHT,RIGHT,RIGHT,UP|RIGHT|LEFT,0,0,0,0,UP,UP,RIGHT,UP,probability,0.0411,0.9589,0.0,0.0,0.9589,1270.0,1,88,4,66,98,-1,0,2,0,0,blue ghost near (RIGHT)
+322,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,RIGHT,RIGHT,LEFT,probability,0.0,1.0,0.0,0.0,1.0,1270.0,1,88,4,69,98,-1,0,2,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+323,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,RIGHT,RIGHT,LEFT,probability,0.0,1.0,0.0,0.0,1.0,1270.0,1,88,4,72,98,-1,0,2,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+324,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT|DOWN,0,0,0,0,LEFT,RIGHT,RIGHT,LEFT,probability,0.0,1.0,0.0,0.0,1.0,1270.0,1,88,4,75,98,-1,0,2,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+325,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,RIGHT,RIGHT,LEFT,probability,0.0,1.0,0.0,0.0,1.0,1270.0,1,88,4,78,98,-1,0,2,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+326,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,RIGHT,RIGHT,LEFT,probability,0.0,1.0,0.0,0.0,1.0,1270.0,1,88,4,81,98,-1,0,2,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+327,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,RIGHT,RIGHT,LEFT,probability,0.0,1.0,0.0,0.0,1.0,1270.0,1,88,4,84,98,-1,0,2,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+328,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,RIGHT,RIGHT,LEFT,probability,0.0,1.0,0.0,0.0,1.0,1270.0,1,88,4,87,98,-1,0,2,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+329,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,LEFT,probability,0.0,1.0,0.0,0.0,1.0,1270.0,1,88,4,90,98,-1,0,2,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+330,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,LEFT,probability,0.0,1.0,0.0,0.0,1.0,1270.0,1,88,4,93,98,-1,0,2,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+331,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,LEFT,probability,0.0,1.0,0.0,0.0,1.0,1270.0,1,88,4,96,98,-1,0,2,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+332,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,LEFT,probability,0.0,1.0,0.0,0.0,1.0,1270.0,1,88,4,99,98,-1,0,2,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+333,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT|DOWN,0,0,0,0,RIGHT,RIGHT,RIGHT,LEFT,probability,0.0,1.0,0.0,0.0,1.0,1270.0,1,88,4,102,98,-1,0,2,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+334,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,RIGHT,probability,0.0,1.0,0.0,0.0,1.0,1270.0,1,88,4,105,98,-1,0,2,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+335,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,RIGHT,probability,0.0,1.0,0.0,0.0,1.0,1270.0,1,88,4,108,98,-1,0,2,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+336,RIGHT,RIGHT,RIGHT,RIGHT,UP|RIGHT|LEFT,0,0,0,0,UP,RIGHT,RIGHT,UP,probability,0.0016,0.9984,0.0,0.0,0.9984,1270.0,1,88,4,111,98,-1,0,2,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+337,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,RIGHT,RIGHT,LEFT,probability,0.0,1.0,0.0,0.0,1.0,1270.0,1,88,4,114,98,-1,0,2,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+338,DOWN,DOWN,RIGHT,DOWN,LEFT|DOWN,0,0,0,0,LEFT,DOWN,DOWN,LEFT,probability,0.0,0.0,0.0,1.0,1.0,1270.0,1,88,4,117,98,-1,0,2,0,0,moved towards a power pellet; blue ghost near (DOWN)
+339,DOWN,DOWN,DOWN,DOWN,LEFT|DOWN,0,0,0,0,LEFT,DOWN,DOWN,LEFT,probability,0.0,0.0,0.0016,0.9984,0.9984,1270.0,1,88,4,118,101,-1,0,2,0,0,moved towards a power pellet; blue ghost near (DOWN)
+340,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,UP,DOWN,DOWN,UP,probability,0.0,0.0,0.0,1.0,1.0,1270.0,1,88,4,118,105,-1,0,2,0,0,moved towards a power pellet; blue ghost near (DOWN)
+341,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,UP,DOWN,DOWN,UP,probability,0.0,0.0,0.0,1.0,1.0,1270.0,1,88,4,118,109,-1,0,2,0,0,moved towards a power pellet; blue ghost near (DOWN)
+342,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,UP,DOWN,DOWN,UP,probability,0.0,0.0,0.0,1.0,1.0,1270.0,1,88,4,118,113,-1,0,2,0,0,moved towards a power pellet; blue ghost near (DOWN)
+343,RIGHT,RIGHT,DOWN,DOWN,UP|RIGHT|DOWN,0,0,0,0,UP,RIGHT,RIGHT,UP,probability,0.0,1.0,0.0,0.0,1.0,1270.0,1,88,4,118,117,-1,0,2,0,0,turn delayed; moved towards a power pellet; blue ghost near (RIGHT)
+344,RIGHT,RIGHT,DOWN,RIGHT,UP|RIGHT|DOWN,0,0,0,0,UP,RIGHT,RIGHT,UP,probability,0.0,1.0,0.0,0.0,1.0,1270.0,1,88,4,118,121,-1,0,2,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+345,RIGHT,RIGHT,RIGHT,RIGHT,UP|RIGHT|DOWN,0,0,0,0,UP,RIGHT,RIGHT,UP,probability,0.0016,0.9984,0.0,0.0,0.9984,1270.0,1,88,4,120,122,-1,0,2,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+346,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,LEFT,probability,0.0,1.0,0.0,0.0,1.0,1270.0,1,88,4,123,122,-1,0,2,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+347,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,LEFT,probability,0.0,1.0,0.0,0.0,1.0,1270.0,1,88,4,126,122,-1,0,2,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+348,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,LEFT,probability,0.0,1.0,0.0,0.0,1.0,1270.0,1,88,4,129,122,-1,0,2,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+349,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,LEFT,probability,0.0,1.0,0.0,0.0,1.0,1270.0,1,88,4,132,122,-1,0,2,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+350,RIGHT,RIGHT,RIGHT,RIGHT,UP|RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,UP,probability,0.0,1.0,0.0,0.0,1.0,1270.0,1,88,4,135,122,-1,0,2,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+351,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,LEFT,probability,0.0,1.0,0.0,0.0,1.0,1270.0,1,88,4,138,122,-1,0,2,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+352,DOWN,DOWN,RIGHT,DOWN,RIGHT|LEFT|DOWN,0,0,0,0,RIGHT,RIGHT,DOWN,LEFT,probability,0.0,0.003,0.0,0.997,0.997,1270.0,1,88,4,141,122,-1,0,2,0,0,blue ghost near (DOWN)
+353,DOWN,DOWN,DOWN,DOWN,RIGHT|LEFT|DOWN,0,0,0,0,RIGHT,RIGHT,DOWN,LEFT,probability,0.0,0.0044,0.0002,0.9954,0.9954,1270.0,1,88,4,142,125,-1,0,2,0,0,blue ghost near (DOWN)
+354,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,UP,UP,DOWN,UP,probability,0.0003,0.0,0.0,0.9997,0.9997,1270.0,1,88,4,142,129,130,1,2,0,0,blue ghost near (DOWN)
+355,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,UP,UP,DOWN,UP,probability,0.0003,0.0,0.0,0.9997,0.9997,1270.0,1,88,4,142,133,132,1,2,0,0,blue ghost near (DOWN)
+356,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,UP,UP,DOWN,UP,probability,0.0003,0.0,0.0,0.9997,0.9997,1270.0,1,88,4,142,137,133,1,2,0,0,blue ghost near (DOWN)
+357,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,DOWN,UP,probability,0.0,0.0,0.0,1.0,1.0,1270.0,1,88,4,142,141,136,1,2,0,0,moved towards a power pellet; blue ghost near (DOWN)
+358,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,DOWN,UP,probability,0.0,0.0,0.0,1.0,1.0,1270.0,1,88,4,142,145,137,1,2,0,0,moved towards a power pellet; blue ghost near (DOWN)
+359,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,DOWN,UP,probability,0.0,0.0,0.0,1.0,1.0,1270.0,1,88,4,142,149,139,1,2,0,0,moved towards a power pellet; blue ghost near (DOWN)
+360,RIGHT,RIGHT,DOWN,DOWN,UP|RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,UP,probability,0.0,1.0,0.0,0.0,1.0,1270.0,1,88,4,142,153,142,1,2,0,0,turn delayed; moved towards a power pellet; blue ghost near (RIGHT)
+361,RIGHT,RIGHT,DOWN,RIGHT,UP|RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,UP,probability,0.0,1.0,0.0,0.0,1.0,2070.0,1,88,4,142,157,149,1,2,800,0,big gain (+800 points); moved towards a power pellet; blue ghost near (RIGHT)
+362,RIGHT,RIGHT,RIGHT,RIGHT,UP|RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,none,UP,probability,0.0639,0.936,0.0,0.0,0.936,2070.0,1,88,4,143,158,151,1,1,0,0,moved towards a power pellet
+363,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,none,LEFT,probability,0.0,0.9995,0.0004,0.0,0.9996,2080.0,1,88,4,146,158,154,1,1,10,0,moved towards a power pellet
+364,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,none,LEFT,probability,0.0,0.9995,0.0004,0.0,0.9996,2080.0,1,87,4,149,158,154,1,1,0,0,moved towards a power pellet
+365,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,none,LEFT,probability,0.0,0.9995,0.0004,0.0,0.9996,2080.0,1,87,4,151,158,152,1,1,0,0,moved towards a power pellet
+366,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,none,LEFT,probability,0.0,0.9995,0.0004,0.0,0.9996,2090.0,1,87,4,153,158,151,2,1,10,0,moved towards a power pellet
+367,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,none,LEFT,probability,0.0,0.9995,0.0004,0.0,0.9996,2090.0,1,86,4,156,158,150,2,1,0,0,moved towards a power pellet
+368,UP,UP,RIGHT,UP,UP|LEFT,0,0,0,0,UP,UP,none,UP,probability,1.0,0.0,0.0,0.0,1.0,2090.0,1,86,4,158,158,150,2,1,0,0,moved towards a power pellet
+369,UP,UP,UP,UP,UP|LEFT,0,0,0,0,UP,UP,none,UP,probability,0.9974,0.0,0.0026,0.0,0.9974,2090.0,1,86,4,158,155,143,2,1,0,0,moved towards a power pellet
+370,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,UP,UP,probability,1.0,0.0,0.0,0.0,1.0,2090.0,1,86,4,158,151,136,2,1,0,0,moved towards a power pellet; blue ghost near (UP)
+371,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,UP,UP,probability,1.0,0.0,0.0,0.0,1.0,2090.0,1,86,4,158,147,134,2,1,0,0,moved towards a power pellet; blue ghost near (UP)
+372,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,UP,UP,probability,1.0,0.0,0.0,0.0,1.0,2140.0,1,86,4,158,143,133,2,1,50,0,moved towards a power pellet; blue ghost near (UP)
+373,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,none,UP,UP,probability,1.0,0.0,0.0,0.0,1.0,2140.0,1,86,4,158,139,145,1,2,0,0,blue ghost near (UP)
+374,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,none,UP,UP,probability,1.0,0.0,0.0,0.0,1.0,2150.0,1,86,4,158,135,139,1,2,10,0,blue ghost near (UP)
+375,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,none,UP,UP,probability,1.0,0.0,0.0,0.0,1.0,2150.0,1,85,4,158,131,138,1,2,0,0,blue ghost near (UP)
+376,LEFT,LEFT,UP,UP,LEFT|DOWN,0,0,0,0,LEFT,LEFT,LEFT,LEFT,probability,0.0,0.0,1.0,0.0,1.0,2150.0,1,85,4,158,128,136,1,2,0,0,turn delayed; moved towards a power pellet; blue ghost near (LEFT)
+377,LEFT,LEFT,UP,LEFT,LEFT|DOWN,0,0,0,0,LEFT,LEFT,LEFT,LEFT,probability,0.0,0.0,1.0,0.0,1.0,2160.0,1,85,4,158,125,134,1,2,10,0,moved towards a power pellet; blue ghost near (LEFT)
+378,LEFT,LEFT,LEFT,LEFT,LEFT|DOWN,0,0,0,0,LEFT,LEFT,LEFT,LEFT,probability,0.0,0.0,1.0,0.0,1.0,2160.0,1,84,4,157,122,127,1,2,0,0,moved towards a power pellet; blue ghost near (LEFT)
+379,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,LEFT,LEFT,probability,0.0,0.0,1.0,0.0,1.0,2160.0,1,84,4,155,122,122,1,2,0,0,moved towards a power pellet; blue ghost near (LEFT)
+380,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,LEFT,LEFT,probability,0.0,0.0,1.0,0.0,1.0,2160.0,1,84,4,153,122,117,1,2,0,0,moved towards a power pellet; blue ghost near (LEFT)
+381,LEFT,LEFT,LEFT,LEFT,UP|RIGHT|LEFT,0,0,0,0,UP,LEFT,LEFT,LEFT,probability,0.0001,0.0,0.9999,0.0,0.9999,2160.0,1,84,4,150,122,111,1,2,0,0,moved towards a power pellet; blue ghost near (LEFT)
+382,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,LEFT,LEFT,probability,0.0,0.0,1.0,0.0,1.0,2160.0,1,84,4,147,122,105,1,2,0,0,moved towards a power pellet; blue ghost near (LEFT)
+383,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT|DOWN,0,0,0,0,LEFT,LEFT,LEFT,LEFT,probability,0.0,0.0,1.0,0.0,1.0,2160.0,1,84,4,144,122,99,1,2,0,0,moved towards a power pellet; blue ghost near (LEFT)
+384,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT|DOWN,0,0,0,0,LEFT,LEFT,LEFT,LEFT,probability,0.0,0.0,1.0,0.0,1.0,2160.0,1,84,4,141,122,95,1,2,0,0,moved towards a power pellet; blue ghost near (LEFT)
+385,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,LEFT,LEFT,probability,0.0,0.0,1.0,0.0,1.0,2160.0,1,84,4,138,122,89,1,2,0,0,moved towards a power pellet; blue ghost near (LEFT)
+386,LEFT,LEFT,LEFT,LEFT,UP|RIGHT|LEFT,0,0,0,0,UP,UP,LEFT,UP,probability,0.0411,0.0,0.9589,0.0,0.9589,2160.0,1,84,4,135,122,83,1,2,0,0,blue ghost near (LEFT)
+387,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,RIGHT,LEFT,LEFT,probability,0.0,0.0,1.0,0.0,1.0,2160.0,1,84,4,132,122,83,1,2,0,0,blue ghost near (LEFT)
+388,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,RIGHT,LEFT,LEFT,probability,0.0,0.0,1.0,0.0,1.0,2160.0,1,84,4,129,122,83,1,2,0,0,blue ghost near (LEFT)
+389,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,RIGHT,LEFT,LEFT,probability,0.0,0.0,1.0,0.0,1.0,2160.0,1,84,4,126,122,83,1,2,0,0,blue ghost near (LEFT)
+390,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,RIGHT,LEFT,LEFT,probability,0.0,0.0,1.0,0.0,1.0,2160.0,1,84,4,123,122,83,1,2,0,0,blue ghost near (LEFT)
+391,UP,UP,LEFT,UP,UP|RIGHT|DOWN,0,0,0,0,UP,RIGHT,UP,UP,probability,1.0,0.0,0.0,0.0,1.0,2160.0,1,84,4,120,122,83,1,2,0,0,blue ghost near (UP)
+392,UP,UP,UP,UP,UP|RIGHT|DOWN,0,0,0,0,UP,RIGHT,UP,UP,probability,1.0,0.0,0.0,0.0,1.0,2160.0,1,84,4,118,120,80,1,2,0,0,blue ghost near (UP)
+393,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,UP,UP,probability,1.0,0.0,0.0,0.0,1.0,2160.0,1,84,4,118,116,79,1,2,0,0,moved towards a power pellet; blue ghost near (UP)
+394,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,UP,UP,probability,1.0,0.0,0.0,0.0,1.0,2160.0,1,84,4,118,112,78,1,2,0,0,moved towards a power pellet; blue ghost near (UP)
+395,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,UP,UP,probability,1.0,0.0,0.0,0.0,1.0,2160.0,1,84,4,118,108,77,1,2,0,0,moved towards a power pellet; blue ghost near (UP)
+396,LEFT,LEFT,UP,none,LEFT|DOWN,0,0,0,0,LEFT,LEFT,LEFT,LEFT,probability,0.0,0.0,1.0,0.0,1.0,2160.0,1,84,4,118,104,76,1,2,0,0,turn delayed; moved towards a power pellet; blue ghost near (LEFT)
+397,LEFT,LEFT,none,none,LEFT|DOWN,0,0,0,0,LEFT,LEFT,LEFT,LEFT,probability,0.0,0.0,1.0,0.0,1.0,2160.0,1,84,4,118,100,75,1,2,0,0,moved towards a power pellet; blue ghost near (LEFT)
+398,LEFT,LEFT,none,none,LEFT|DOWN,0,0,0,0,LEFT,LEFT,LEFT,LEFT,probability,0.0,0.0,1.0,0.0,1.0,2160.0,1,84,4,117,98,75,1,2,0,0,moved towards a power pellet; blue ghost near (LEFT)
+399,LEFT,LEFT,none,none,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,LEFT,LEFT,probability,0.0,0.0,1.0,0.0,1.0,2160.0,1,84,4,114,98,73,1,2,0,0,moved towards a power pellet; blue ghost near (LEFT)
+400,UP,UP,none,none,UP|RIGHT|LEFT,1,0,0,0,UP,UP,UP,UP,probability,1.0,0.0,0.0,0.0,1.0,2160.0,1,84,4,111,98,69,1,2,0,0,moved in a direction marked dangerous (1); moved towards a power pellet; blue ghost near (UP)
+401,UP,UP,none,none,UP|RIGHT|LEFT,1,0,0,0,UP,UP,UP,UP,probability,1.0,0.0,0.0,0.0,1.0,2160.0,1,84,4,110,95,63,1,2,0,0,moved in a direction marked dangerous (1); moved towards a power pellet; blue ghost near (UP)
+402,UP,UP,none,UP,UP|DOWN,1,0,0,0,UP,UP,UP,UP,probability,1.0,0.0,0.0,0.0,1.0,2260.0,1,84,4,110,91,57,1,2,100,0,moved in a direction marked dangerous (1); moved towards a power pellet; blue ghost near (UP)
+403,UP,UP,UP,UP,UP|DOWN,1,0,0,0,UP,UP,UP,none,probability,1.0,0.0,0.0,0.0,1.0,2270.0,1,84,4,110,87,52,1,2,10,0,moved in a direction marked dangerous (1); moved towards a power pellet; blue ghost near (UP)
+404,UP,UP,UP,UP,UP|DOWN,1,0,0,0,UP,UP,UP,none,probability,1.0,0.0,0.0,0.0,1.0,2270.0,1,83,4,110,83,46,1,2,0,0,moved in a direction marked dangerous (1); moved towards a power pellet; blue ghost near (UP)
+405,UP,UP,UP,UP,UP|RIGHT|DOWN,2,0,0,0,UP,RIGHT,UP,none,probability,0.8147,0.1845,0.0002,0.0005,0.815,2270.0,1,83,4,110,80,41,1,2,0,0,moved in a direction marked dangerous (2); blue ghost near (UP)
+406,UP,UP,UP,UP,UP|RIGHT|DOWN,2,0,0,0,UP,RIGHT,UP,none,probability,0.8147,0.1845,0.0002,0.0005,0.815,2280.0,1,83,4,110,77,36,1,2,10,0,moved in a direction marked dangerous (2); blue ghost near (UP)
+407,UP,UP,UP,UP,UP|RIGHT|DOWN,2,0,0,0,UP,RIGHT,UP,none,probability,0.8147,0.1845,0.0002,0.0005,0.815,2280.0,1,82,4,110,73,30,1,2,0,0,moved in a direction marked dangerous (2); blue ghost near (UP)
+408,UP,UP,UP,UP,UP|RIGHT|DOWN,2,0,0,0,UP,RIGHT,UP,none,probability,0.8147,0.1845,0.0002,0.0005,0.815,2280.0,1,82,4,110,70,25,1,2,0,0,moved in a direction marked dangerous (2); blue ghost near (UP)
+409,UP,UP,UP,UP,UP|DOWN,2,0,0,0,UP,UP,UP,none,probability,0.9998,0.0,0.0,0.0001,0.9999,2280.0,1,82,4,110,67,20,1,2,0,0,before life lost at t=413; moved in a direction marked dangerous (2); moved towards a power pellet; blue ghost near (UP)
+410,UP,UP,UP,UP,UP|DOWN,2,0,0,0,UP,UP,UP,none,probability,0.9998,0.0,0.0,0.0001,0.9999,2290.0,1,82,4,110,63,14,1,2,10,0,before life lost at t=413; moved in a direction marked dangerous (2); moved towards a power pellet; blue ghost near (UP)
+411,UP,UP,UP,UP,UP|DOWN,2,0,0,0,UP,UP,UP,none,probability,0.9998,0.0,0.0,0.0001,0.9999,2290.0,1,81,4,110,59,9,1,2,0,0,before life lost at t=413; moved in a direction marked dangerous (2); moved towards a power pellet; blue ghost near (UP)
+412,LEFT,LEFT,UP,UP,RIGHT|LEFT|DOWN,0,0,0,0,RIGHT,RIGHT,LEFT,none,probability,0.0,0.0031,0.9969,0.0,0.9969,2290.0,1,81,4,110,56,4,1,2,0,0,before life lost at t=413; dangerous ghost 4 px away but no danger registered; turn delayed; blue ghost near (LEFT)
+413,LEFT,LEFT,UP,none,RIGHT|LEFT|DOWN,0,0,0,0,RIGHT,RIGHT,LEFT,none,probability,0.0,0.0031,0.9969,0.0,0.9969,2290.0,1,81,4,110,55,3,1,2,0,1,before life lost at t=413; life lost in this decision; dangerous ghost 3 px away but no danger registered; blue ghost near (LEFT)

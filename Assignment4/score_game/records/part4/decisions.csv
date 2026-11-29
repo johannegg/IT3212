@@ -1,0 +1,31 @@
+id,decision,label,t,reason
+E01,1,Crossed the threshold,555,the score crossed the success threshold in this decision
+E01,2,"High-risk decision, no life lost",376,"high risk: danger level 2 in the direction moved, nearest dangerous ghost 11 px, followed by no life lost in the next 30 decisions"
+E01,3,Decision before the first life lost,88,last decision before the life lost at t = 96 where danger was registered and an open direction had none
+E02,1,Crossed the threshold,716,the score crossed the success threshold in this decision
+E02,2,"High-risk decision, no life lost",426,"high risk: danger level 2 in the direction moved, nearest dangerous ghost 6 px, followed by no life lost in the next 30 decisions"
+E02,3,Decision before the first life lost,2260,last decision before the life lost at t = 2276 where danger was registered and an open direction had none
+E03,1,Crossed the threshold,700,the score crossed the success threshold in this decision
+E03,2,"High-risk decision, no life lost",739,"high risk: danger level 2 in the direction moved, nearest dangerous ghost 3 px, followed by no life lost in the next 30 decisions"
+E03,3,Decision before the first life lost,377,last decision before the life lost at t = 379 where danger was registered and an open direction had none
+E04,1,Decision before the last life lost,1240,last decision before the life lost at t = 1241 where danger was registered and an open direction had none
+E04,2,Decision before the first life lost,104,last decision before the life lost at t = 105 where danger was registered and an open direction had none
+E04,3,"High-risk decision, no life lost",458,"high risk: danger level 2 in the direction moved, nearest dangerous ghost 36 px, followed by no life lost in the next 30 decisions"
+E05,1,Decision before the last life lost,1030,last decision before the life lost at t = 1031 where danger was registered and an open direction had none
+E05,2,Decision before the first life lost,405,last decision before the life lost at t = 406 where danger was registered and an open direction had none
+E05,3,"High-risk decision, no life lost",371,"high risk: danger level 2 in the direction moved, nearest dangerous ghost 19 px, followed by no life lost in the next 30 decisions"
+E06,1,Decision before the last life lost,1025,last decision before the life lost at t = 1042 where danger was registered and an open direction had none
+E06,2,Decision before the first life lost,573,last decision before the life lost at t = 574 where danger was registered and an open direction had none
+E06,3,"High-risk decision, no life lost",536,"high risk: danger level 2 in the direction moved, nearest dangerous ghost 17 px, followed by no life lost in the next 30 decisions"
+E07,1,Crossed the threshold,599,the score crossed the success threshold in this decision
+E07,2,"High-risk decision, no life lost",623,"high risk: danger level 2 in the direction moved, nearest dangerous ghost 7 px, followed by no life lost in the next 30 decisions"
+E07,3,Decision before the first life lost,774,last decision before the life lost at t = 775 where danger was registered and an open direction had none
+E08,1,Crossed the threshold,495,the score crossed the success threshold in this decision
+E08,2,"High-risk decision, no life lost",539,"high risk: danger level 2 in the direction moved, nearest dangerous ghost 19 px, followed by no life lost in the next 30 decisions"
+E08,3,Decision before the first life lost,571,last decision before the life lost at t = 572 where danger was registered and an open direction had none
+E09,1,Decision before the last life lost,768,last decision before the life lost at t = 771 where danger was registered and an open direction had none
+E09,2,Decision before the first life lost,276,last decision before the life lost at t = 277 where danger was registered and an open direction had none
+E09,3,"High-risk decision, no life lost",668,"high risk: danger level 1 in the direction moved, nearest dangerous ghost 23 px, followed by no life lost in the next 30 decisions"
+E10,1,Decision before the last life lost,411,last decision before the life lost at t = 413 where danger was registered and an open direction had none
+E10,2,Decision before the first life lost,84,last decision before the life lost at t = 85 where danger was registered and an open direction had none
+E10,3,"High-risk decision, no life lost",117,"high risk: danger level 1 in the direction moved, nearest dangerous ghost 27 px, followed by no life lost in the next 30 decisions"
