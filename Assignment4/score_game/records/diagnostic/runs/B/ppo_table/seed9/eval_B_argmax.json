@@ -1,0 +1,19 @@
+{
+ "setting": "B",
+ "mode": "argmax",
+ "episodes": 200,
+ "x": 6952,
+ "minutes": 13.83335189819336,
+ "score": 3904.8,
+ "return_mean": 3960.8,
+ "score_sd_games": 1491.4643676601866,
+ "success": 0.035,
+ "failure": 0.965,
+ "timeout": 0.0,
+ "reach_2311": 0.855,
+ "reach_6952": 0.035,
+ "reach_15693": 0.0,
+ "len_success": 1927.4285714285713,
+ "len_failure": 1544.2331606217617,
+ "ghosts": 5.275
+}

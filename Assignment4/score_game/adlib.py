@@ -57,10 +57,21 @@ def setting_of(name, x, bonus):
 
 
 def new_agent(algo, hp, seed, budget):
+    if algo == "ppo_table":                    # Part 3 diagnostic: PPO with a table instead of a network (game/table_ppo.py)
+        from game.table_ppo import TablePPOAgent
+        return TablePPOAgent({k: hp[k] for k in PPO_HP}, seed)
+    if algo == "q_net":                        # Part 3 diagnostic: Q-learning with a network instead of a table (game/net_q.py)
+        from game.net_q import NetQAgent
+        return NetQAgent({k: hp[k] for k in ("lr", "gamma", "eps_end", "eps_frac")}, seed, budget)
     return QAgent({k: hp[k] for k in Q_HP}, seed, budget) if algo == "q" else PPOAgent({k: hp[k] for k in PPO_HP}, seed)
 
 
-def values_of(agent, algo, game): return agent.values(game) if algo == "q" else agent.probs(game)
+def is_q(algo):
+    """Q-learning with a table ("q") or a network ("q_net"): epsilon-greedy in training, greedy in tests."""
+    return algo in ("q", "q_net")
+
+
+def values_of(agent, algo, game): return agent.values(game) if is_q(algo) else agent.probs(game)
 
 
 class Recorder:
@@ -84,11 +95,11 @@ def test_run(agent, algo, setting, seeds, greedy=True, rec=None):
     g = ScoreGame(setting, training=False); out = []
     for ep, s in enumerate(seeds):
         g.reset(s); t = 0
-        if algo == "q": agent.rng = np.random.default_rng(s)
+        if is_q(algo): agent.rng = np.random.default_rng(s)
         else: agent.gen.manual_seed(s % (2 ** 31 - 1))
         pts = 0.0
         while True:
-            a = agent.greedy(agent.state(g)) if algo == "q" else agent.act(g, "argmax" if greedy else "sampled")[0]
+            a = agent.greedy(agent.state(g)) if is_q(algo) else agent.act(g, "argmax" if greedy else "sampled")[0]
             if rec: rec.before(ep, t, g, agent, algo, a)
             r, done, tr, info = g.step(a); t += 1
             if rec: rec.after(info)
@@ -104,18 +115,18 @@ def train_run(algo, setting, hp, seed, budget, outdir, curve=True):
 
     def point():
         nonlocal ctime
-        a = time.time(); state = (agent.rng, agent.q.copy()) if algo == "q" else agent.gen.get_state()
+        a = time.time(); state = (agent.rng, agent.q.copy() if algo == "q" else None) if is_q(algo) else agent.gen.get_state()
         r = test_run(agent, algo, replace(setting, start_maze="0", sticky=setting.sticky, step_penalty=0.0, success_bonus=0.0), [CURVE_BASE + i for i in range(CURVE_GAMES)]) if curve else []
-        if algo == "q": agent.rng = state[0]
+        if is_q(algo): agent.rng = state[0]
         else: agent.gen.set_state(state)
         ctime += time.time() - a
         if r: pts.append(dict(env_steps=steps, score=float(np.mean([x["score"] for x in r])), success=float(np.mean([x["outcome"] == "success" for x in r])), decisions=float(np.mean([x["decisions"] for x in r]))))
     while steps < budget:
         if steps >= nxt: point(); nxt += every
         g.reset(seed * 1_000_000 + n); n += 1; steps += g.env_steps; last = g.env_steps; ret = 0.0
-        if algo == "q": agent.steps = steps; s = agent.state(g); agent.end_game()
+        if is_q(algo): agent.steps = steps; s = agent.state(g); agent.end_game()
         while True:
-            if algo == "q":
+            if is_q(algo):
                 a, gr = agent.act(s); r, done, tr, info = g.step(a); s2 = agent.state(g); steps += g.env_steps - last; last = g.env_steps; agent.steps = steps; agent.update(s, a, r, s2, done, gr); s = s2
             else:
                 a, view = agent.act(g); r, done, tr, info = g.step(a); steps += g.env_steps - last; last = g.env_steps
@@ -123,7 +134,7 @@ def train_run(algo, setting, hp, seed, budget, outdir, curve=True):
                 if agent.ready(): agent.update(0.0 if (done or tr) else agent.value_now(g))
             ret += r
             if done or tr or steps >= budget: break
-        if algo == "q": agent.end_game()
+        if is_q(algo): agent.end_game()
         games.append([n, steps, round(ret, 2), info["score"], info.get("outcome", "budget end"), g.decisions, g.start_layout + 1, int(bool(info.get("held_out")))])
     point(); g.close(); dt = time.time() - t0 - ctime
     agent.save(os.path.join(outdir, "model.pkl" if algo == "q" else "model.pt"))
