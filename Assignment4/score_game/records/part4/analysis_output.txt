@@ -1,0 +1,21 @@
+Requested turns over all test games (A: no sticky actions, B: sticky actions 0.25):
+  A   q: 828843 turns, delayed 14.4%, missed junction 7.9% (15 agents)
+  A ppo: 1821637 turns, delayed 24.3%, missed junction 7.6% (15 agents)
+  B   q: 786625 turns, delayed 14.8%, missed junction 9.3% (15 agents)
+  B ppo: 1760107 turns, delayed 23.8%, missed junction 10.0% (15 agents)
+  Missed junctions, B minus A, q: +1.4% points. An observed difference only: the A and B agents were trained and tested under different conditions, so this does not isolate the effect of sticky actions.
+  Missed junctions, B minus A, ppo: +2.4% points. An observed difference only: the A and B agents were trained and tested under different conditions, so this does not isolate the effect of sticky actions.
+
+ID  | Category           | Matches | Start points | Lives lost at (t)   | Missed junctions
+E01 | Typical success    | yes     |           20 | 96|1206|2908|3675   | 64 of 605 (10.6%; all A 7.6%, all B 10.0%)
+E02 | Typical success    | yes     |           30 | 2276|2430|3234|3721 | 55 of 556 (9.9%; all A 7.6%, all B 10.0%)
+E03 | Typical success    | yes     |           20 | 379|841|1298        | 22 of 284 (7.7%; all A 7.9%, all B 9.3%)
+E04 | Typical failure    | yes     |           40 | 105|877|1241        | 34 of 238 (14.3%; all A 7.6%, all B 10.0%)
+E05 | Typical failure    | yes     |           10 | 406|933|1031        | 29 of 187 (15.5%; all A 7.9%, all B 9.3%)
+E06 | Typical failure    | yes     |           20 | 574|761|1042        | 19 of 198 (9.6%; all A 7.9%, all B 9.3%)
+E07 | Surprising success | yes     |           20 | 775|905|1167        | 19 of 219 (8.7%; all A 7.9%, all B 9.3%)
+E08 | Surprising success | yes     |           10 | 572|748|915         | 16 of 172 (9.3%; all A 7.9%, all B 9.3%)
+E09 | Surprising failure | yes     |           30 | 277|416|771         | 12 of 129 (9.3%; all A 7.6%, all B 10.0%)
+E10 | Surprising failure | yes     |           30 | 85|208|413          | 5 of 73 (6.8%; all A 7.6%, all B 10.0%)
+
+Wrote records/part4/episodes/E01_steps.csv ... E10_steps.csv, candidates.csv and overview.csv

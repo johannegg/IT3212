@@ -1,0 +1,917 @@
+t,action,moves,heading,heading_after,open,danger_UP,danger_RIGHT,danger_LEFT,danger_DOWN,dot,power,blue,fruit,value_type,value_UP,value_RIGHT,value_LEFT,value_DOWN,certainty,score,lives,dots_left,maze,x,y,nearest_danger_px,dangerous_ghosts,edible_ghosts,points,lost,flags
+0,LEFT,LEFT,RIGHT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,none,Q-value,29.5184,10.6314,34.8754,29.5184,5.3569,10.0,3,149,4,82,98,33,4,0,0,0,moved towards a power pellet
+1,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,1,0,LEFT,LEFT,none,none,Q-value,2.5996,12.6457,42.2852,2.5996,29.6395,10.0,3,149,4,79,98,39,4,0,0,0,moved in a direction marked dangerous (1); moved towards a power pellet
+2,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT|DOWN,0,0,1,0,DOWN,LEFT,none,none,Q-value,2.5996,12.6457,29.3551,22.3109,7.0442,20.0,3,149,4,76,98,44,4,0,10,0,moved in a direction marked dangerous (1); moved towards a power pellet
+3,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT|DOWN,0,0,1,0,DOWN,LEFT,none,none,Q-value,2.5996,12.6457,29.3551,22.3109,7.0442,20.0,3,148,4,73,98,50,4,0,0,0,moved in a direction marked dangerous (1); moved towards a power pellet
+4,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,1,0,LEFT,LEFT,none,none,Q-value,2.5996,12.6457,42.2852,2.5996,29.6395,20.0,3,148,4,71,98,50,4,0,0,0,moved in a direction marked dangerous (1); moved towards a power pellet
+5,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,1,0,LEFT,LEFT,none,none,Q-value,2.5996,12.6457,42.2852,2.5996,29.6395,30.0,3,148,4,69,98,49,4,0,10,0,moved in a direction marked dangerous (1); moved towards a power pellet
+6,LEFT,LEFT,LEFT,LEFT,UP|RIGHT|LEFT,1,0,0,0,UP,LEFT,none,none,Q-value,20.1591,12.6457,34.6217,2.5996,14.4626,30.0,3,147,4,66,98,49,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+7,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,LEFT,none,none,Q-value,2.5996,7.0997,39.5479,2.5996,32.4481,30.0,3,147,4,64,98,49,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+8,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,LEFT,none,none,Q-value,2.5996,7.0997,39.5479,2.5996,32.4481,40.0,3,147,4,62,98,50,4,0,10,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+9,DOWN,DOWN,LEFT,DOWN,RIGHT|DOWN,0,1,0,0,DOWN,DOWN,none,none,Q-value,2.5996,7.0997,-5.9581,36.1926,29.0929,40.0,3,146,4,59,98,51,4,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+10,DOWN,DOWN,DOWN,DOWN,RIGHT|DOWN,0,0,0,0,DOWN,DOWN,none,none,Q-value,16.4168,23.7525,29.5184,52.5515,28.799,40.0,3,146,4,58,100,51,4,0,0,0,moved towards a power pellet
+11,DOWN,DOWN,DOWN,DOWN,RIGHT|DOWN,0,0,0,0,DOWN,DOWN,none,none,Q-value,16.4168,23.7525,29.5184,52.5515,28.799,50.0,3,146,4,58,103,52,4,0,10,0,moved towards a power pellet
+12,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,none,none,Q-value,35.8072,29.5184,29.5184,52.5515,16.7443,50.0,3,145,4,58,107,54,4,0,0,0,moved towards a power pellet
+13,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,none,none,Q-value,35.8072,29.5184,29.5184,52.5515,16.7443,50.0,3,145,4,58,110,55,4,0,0,0,moved towards a power pellet
+14,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,none,none,Q-value,35.8072,29.5184,29.5184,52.5515,16.7443,50.0,3,145,4,58,113,59,4,0,0,0,moved towards a power pellet
+15,LEFT,LEFT,DOWN,DOWN,UP|LEFT|DOWN,0,0,0,0,DOWN,LEFT,none,none,Q-value,35.8072,29.5184,41.3393,13.3743,5.532,60.0,3,145,4,58,117,65,4,0,10,0,turn delayed; moved towards a power pellet
+16,LEFT,LEFT,DOWN,LEFT,UP|LEFT|DOWN,0,0,0,0,DOWN,LEFT,none,none,Q-value,35.8072,29.5184,41.3393,13.3743,5.532,60.0,3,144,4,58,121,70,4,0,0,0,moved towards a power pellet
+17,LEFT,LEFT,LEFT,LEFT,UP|LEFT|DOWN,0,0,0,0,DOWN,LEFT,none,none,Q-value,23.7525,16.4168,43.3998,15.5884,19.6473,60.0,3,144,4,57,122,74,4,0,0,0,moved towards a power pellet
+18,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,none,Q-value,29.5184,35.8072,52.5515,29.5184,16.7443,60.0,3,144,4,55,122,79,4,0,0,0,moved towards a power pellet
+19,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,none,none,Q-value,29.5184,33.4704,43.3998,29.5184,9.9294,70.0,3,144,4,52,122,84,4,0,10,0,moved towards a power pellet
+20,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,none,Q-value,29.5184,35.8072,52.5515,29.5184,16.7443,70.0,3,143,4,49,122,89,4,0,0,0,moved towards a power pellet
+21,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,none,Q-value,29.5184,35.8072,52.5515,29.5184,16.7443,70.0,3,143,4,47,122,93,4,0,0,0,moved towards a power pellet
+22,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,none,Q-value,29.5184,35.8072,52.5515,29.5184,16.7443,80.0,3,143,4,45,122,95,4,0,10,0,moved towards a power pellet
+23,LEFT,LEFT,LEFT,LEFT,UP|RIGHT|LEFT,0,0,0,0,UP,LEFT,none,none,Q-value,15.5884,35.8072,43.3998,29.5184,7.5926,80.0,3,142,4,42,122,96,4,0,0,0,moved towards a power pellet
+24,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,none,Q-value,29.5184,35.8072,52.5515,29.5184,16.7443,80.0,3,142,4,40,122,98,4,0,0,0,moved towards a power pellet
+25,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,none,Q-value,29.5184,35.8072,52.5515,29.5184,16.7443,90.0,3,142,4,38,122,98,4,0,10,0,moved towards a power pellet
+26,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,LEFT,none,none,Q-value,29.5184,35.8072,43.3998,15.5884,7.5926,90.0,3,141,4,35,122,99,4,0,0,0,moved towards a power pellet
+27,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,LEFT,none,none,Q-value,29.5184,35.8072,43.3998,15.5884,7.5926,90.0,3,141,4,33,122,99,4,0,0,0,moved towards a power pellet
+28,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,none,Q-value,29.5184,35.8072,52.5515,29.5184,16.7443,90.0,3,141,4,31,122,99,4,0,0,0,moved towards a power pellet
+29,LEFT,LEFT,LEFT,LEFT,UP|RIGHT|LEFT,0,0,0,0,UP,LEFT,none,none,Q-value,15.5884,35.8072,43.3998,29.5184,7.5926,100.0,3,141,4,28,122,99,4,0,10,0,moved towards a power pellet
+30,LEFT,LEFT,LEFT,LEFT,UP|RIGHT|LEFT,0,0,0,0,UP,LEFT,none,none,Q-value,15.5884,35.8072,43.3998,29.5184,7.5926,100.0,3,140,4,25,122,100,4,0,0,0,moved towards a power pellet
+31,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,none,Q-value,29.5184,35.8072,52.5515,29.5184,16.7443,100.0,3,140,4,23,122,103,4,0,0,0,moved towards a power pellet
+32,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,none,Q-value,29.5184,35.8072,52.5515,29.5184,16.7443,110.0,3,140,4,21,122,106,4,0,10,0,moved towards a power pellet
+33,DOWN,DOWN,LEFT,DOWN,RIGHT|DOWN,0,0,0,0,DOWN,DOWN,none,none,Q-value,29.5184,35.8072,14.4474,50.25,14.4427,110.0,3,139,4,18,122,112,4,0,0,0,moved towards a power pellet
+34,DOWN,DOWN,DOWN,DOWN,RIGHT|DOWN,0,0,0,0,DOWN,DOWN,none,none,Q-value,16.4168,23.7525,29.5184,52.5515,28.799,110.0,3,139,4,18,125,112,4,0,0,0,moved towards a power pellet
+35,DOWN,DOWN,DOWN,DOWN,RIGHT|DOWN,0,0,0,0,DOWN,DOWN,none,none,Q-value,16.4168,23.7525,29.5184,52.5515,28.799,120.0,3,139,4,18,128,112,4,0,10,0,moved towards a power pellet
+36,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,none,none,Q-value,35.8072,29.5184,29.5184,52.5515,16.7443,120.0,3,138,4,18,132,119,4,0,0,0,moved towards a power pellet
+37,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,none,none,Q-value,35.8072,29.5184,29.5184,52.5515,16.7443,120.0,3,138,4,18,135,125,4,0,0,0,moved towards a power pellet
+38,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,none,none,Q-value,35.8072,29.5184,29.5184,52.5515,16.7443,170.0,3,138,4,18,138,130,4,0,50,0,moved towards a power pellet
+39,RIGHT,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,UP,UP,none,Q-value,72.3452,94.564,94.564,66.3107,22.2188,170.0,3,138,4,18,142,-1,0,4,0,0,"chose a wall, so she keeps going DOWN; blue ghost near (UP)"
+40,LEFT,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,UP,UP,none,Q-value,72.3452,94.564,94.564,66.3107,22.2188,170.0,3,138,4,18,146,-1,0,4,0,0,"chose a wall, so she keeps going DOWN; blue ghost near (UP)"
+41,RIGHT,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,UP,UP,none,Q-value,72.3452,94.564,94.564,66.3107,22.2188,180.0,3,138,4,18,150,-1,0,4,10,0,"chose a wall, so she keeps going DOWN; blue ghost near (UP)"
+42,UP,UP,DOWN,DOWN,UP|RIGHT,0,0,0,0,RIGHT,UP,none,none,Q-value,58.1306,15.5884,29.5184,14.4474,28.6121,180.0,3,137,4,18,154,-1,0,4,0,0,turn delayed; moved towards a power pellet
+43,UP,UP,DOWN,UP,UP|RIGHT,0,0,0,0,RIGHT,UP,none,none,Q-value,58.1306,15.5884,29.5184,14.4474,28.6121,180.0,3,137,4,18,157,-1,0,4,0,0,moved towards a power pellet
+44,UP,UP,UP,UP,UP|RIGHT,0,0,0,0,RIGHT,UP,none,none,Q-value,43.3998,15.5884,29.5184,16.4168,27.8114,180.0,3,137,4,18,154,-1,0,4,0,0,moved towards a power pellet
+45,UP,UP,UP,UP,UP|DOWN,0,0,0,0,DOWN,UP,none,none,Q-value,43.3998,29.5184,29.5184,33.4704,9.9294,180.0,3,137,4,18,150,-1,0,4,0,0,moved towards a power pellet
+46,UP,UP,UP,UP,UP|DOWN,0,0,0,0,DOWN,UP,none,none,Q-value,43.3998,29.5184,29.5184,33.4704,9.9294,180.0,3,137,4,18,146,-1,0,4,0,0,moved towards a power pellet
+47,UP,UP,UP,UP,UP|DOWN,0,0,0,0,DOWN,UP,none,none,Q-value,43.3998,29.5184,29.5184,33.4704,9.9294,180.0,3,137,4,18,142,-1,0,4,0,0,moved towards a power pellet
+48,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,UP,none,Q-value,153.8775,94.564,94.564,88.0957,65.7818,180.0,3,137,4,18,138,-1,0,4,0,0,moved towards a power pellet; blue ghost near (UP)
+49,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,UP,none,Q-value,153.8775,94.564,94.564,88.0957,65.7818,180.0,3,137,4,18,134,-1,0,4,0,0,moved towards a power pellet; blue ghost near (UP)
+50,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,UP,none,Q-value,153.8775,94.564,94.564,88.0957,65.7818,180.0,3,137,4,18,130,-1,0,4,0,0,moved towards a power pellet; blue ghost near (UP)
+51,RIGHT,RIGHT,UP,UP,RIGHT|DOWN,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,78.6372,154.9122,94.564,88.0957,60.3482,180.0,3,137,4,18,126,-1,0,4,0,0,turn delayed; moved towards a power pellet; blue ghost near (RIGHT)
+52,RIGHT,RIGHT,UP,RIGHT,RIGHT|DOWN,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,78.6372,154.9122,94.564,88.0957,60.3482,180.0,3,137,4,18,122,-1,0,4,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+53,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,94.564,153.8775,88.0957,94.564,65.7818,180.0,3,137,4,21,122,-1,0,4,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+54,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,94.564,153.8775,88.0957,94.564,65.7818,180.0,3,137,4,24,122,-1,0,4,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+55,DOWN,RIGHT,RIGHT,RIGHT,UP|RIGHT|LEFT,0,0,0,0,UP,UP,RIGHT,none,Q-value,61.8362,70.811,88.0957,94.564,6.4683,180.0,3,137,4,27,122,-1,0,4,0,0,"chose a wall, so she keeps going RIGHT; blue ghost near (RIGHT)"
+56,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,RIGHT,none,Q-value,94.564,232.7058,77.5762,94.564,155.1296,180.0,3,137,4,30,122,-1,0,4,0,0,blue ghost near (RIGHT)
+57,DOWN,DOWN,RIGHT,DOWN,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,LEFT,RIGHT,none,Q-value,94.564,70.811,77.5762,109.633,15.0689,180.0,3,137,4,33,122,-1,0,4,0,0,blue ghost near (RIGHT)
+58,RIGHT,RIGHT,DOWN,DOWN,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,LEFT,RIGHT,none,Q-value,65.8893,127.1074,64.1329,66.3107,60.7967,180.0,3,137,4,34,125,-1,0,4,0,0,missed junction: turn not carried out and the way is gone (possibly sticky); blue ghost near (RIGHT)
+59,RIGHT,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,UP,UP,none,Q-value,72.3452,94.564,94.564,66.3107,22.2188,190.0,3,137,4,34,129,-1,0,4,10,0,"chose a wall, so she keeps going DOWN; blue ghost near (UP)"
+60,LEFT,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,UP,UP,none,Q-value,72.3452,94.564,94.564,66.3107,22.2188,190.0,3,136,4,34,133,-1,0,4,0,0,"chose a wall, so she keeps going DOWN; blue ghost near (UP)"
+61,LEFT,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,UP,UP,none,Q-value,72.3452,94.564,94.564,66.3107,22.2188,190.0,3,136,4,34,136,-1,0,4,0,0,"chose a wall, so she keeps going DOWN; blue ghost near (UP)"
+62,RIGHT,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,UP,UP,none,Q-value,72.3452,94.564,94.564,66.3107,22.2188,200.0,3,136,4,34,139,-1,0,4,10,0,"chose a wall, so she keeps going DOWN; blue ghost near (UP)"
+63,RIGHT,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,UP,UP,none,Q-value,72.3452,94.564,94.564,66.3107,22.2188,200.0,3,135,4,34,143,-1,0,4,0,0,"chose a wall, so she keeps going DOWN; blue ghost near (UP)"
+64,RIGHT,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,UP,UP,none,Q-value,72.3452,94.564,94.564,66.3107,22.2188,200.0,3,135,4,34,146,-1,0,4,0,0,"chose a wall, so she keeps going DOWN; blue ghost near (UP)"
+65,RIGHT,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,UP,UP,none,Q-value,72.3452,94.564,94.564,66.3107,22.2188,200.0,3,135,4,34,149,-1,0,4,0,0,"chose a wall, so she keeps going DOWN; blue ghost near (UP)"
+66,LEFT,LEFT,DOWN,DOWN,UP|RIGHT|LEFT,0,0,0,0,RIGHT,UP,UP,none,Q-value,72.3452,109.633,124.5195,78.6372,14.8865,210.0,3,135,4,34,153,-1,0,4,10,0,turn delayed; blue ghost near (UP)
+67,LEFT,LEFT,DOWN,LEFT,UP|RIGHT|LEFT,0,0,0,0,RIGHT,UP,UP,none,Q-value,72.3452,109.633,124.5195,78.6372,14.8865,210.0,3,134,4,34,157,-1,0,4,0,0,blue ghost near (UP)
+68,UP,UP,LEFT,LEFT,UP|RIGHT|LEFT,0,0,0,0,RIGHT,UP,UP,none,Q-value,146.1826,66.5431,62.5335,94.564,51.6186,210.0,3,134,4,33,158,-1,0,4,0,0,missed junction: turn not carried out and the way is gone (possibly sticky); moved towards a power pellet; blue ghost near (UP)
+69,RIGHT,RIGHT,LEFT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,none,RIGHT,none,Q-value,94.564,114.9999,66.3107,94.564,20.4359,210.0,3,134,4,31,158,-1,0,4,0,0,blue ghost near (RIGHT)
+70,UP,UP,RIGHT,UP,UP|RIGHT|LEFT,0,0,0,0,RIGHT,UP,UP,none,Q-value,146.1826,66.3107,88.0957,94.564,51.6186,210.0,3,134,4,34,158,-1,0,4,0,0,moved towards a power pellet; blue ghost near (UP)
+71,UP,UP,UP,UP,UP|RIGHT|LEFT,0,0,0,0,RIGHT,UP,UP,none,Q-value,141.1293,109.633,124.5195,65.8893,16.6098,210.0,3,134,4,34,154,-1,0,4,0,0,moved towards a power pellet; blue ghost near (UP)
+72,UP,UP,UP,UP,UP|DOWN,0,0,0,0,DOWN,UP,UP,none,Q-value,141.1293,94.564,94.564,66.5431,74.5863,210.0,3,134,4,34,150,-1,0,4,0,0,moved towards a power pellet; blue ghost near (UP)
+73,UP,UP,UP,UP,UP|DOWN,0,0,0,0,DOWN,UP,UP,none,Q-value,141.1293,94.564,94.564,66.5431,74.5863,210.0,3,134,4,34,146,-1,0,4,0,0,moved towards a power pellet; blue ghost near (UP)
+74,UP,UP,UP,UP,UP|DOWN,0,0,0,0,DOWN,UP,UP,none,Q-value,141.1293,94.564,94.564,66.5431,74.5863,210.0,3,134,4,34,142,-1,0,4,0,0,moved towards a power pellet; blue ghost near (UP)
+75,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,UP,none,Q-value,153.8775,94.564,94.564,88.0957,65.7818,210.0,3,134,4,34,138,-1,0,4,0,0,moved towards a power pellet; blue ghost near (UP)
+76,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,UP,none,Q-value,153.8775,94.564,94.564,88.0957,65.7818,210.0,3,134,4,34,134,-1,0,4,0,0,moved towards a power pellet; blue ghost near (UP)
+77,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,UP,none,Q-value,153.8775,94.564,94.564,88.0957,65.7818,210.0,3,134,4,34,130,-1,0,4,0,0,moved towards a power pellet; blue ghost near (UP)
+78,RIGHT,RIGHT,UP,UP,RIGHT|LEFT|DOWN,0,0,0,0,RIGHT,LEFT,RIGHT,none,Q-value,78.6372,220.991,64.1329,88.0957,132.8953,210.0,3,134,4,34,126,-1,0,4,0,0,turn delayed; blue ghost near (RIGHT)
+79,RIGHT,RIGHT,UP,RIGHT,RIGHT|LEFT|DOWN,0,0,0,0,RIGHT,LEFT,RIGHT,none,Q-value,78.6372,220.991,64.1329,88.0957,132.8953,210.0,3,134,4,34,122,-1,0,4,0,0,blue ghost near (RIGHT)
+80,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,RIGHT,none,Q-value,94.564,232.7058,77.5762,94.564,155.1296,210.0,3,134,4,37,122,-1,0,4,0,0,blue ghost near (RIGHT)
+81,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,RIGHT,none,Q-value,94.564,232.7058,77.5762,94.564,155.1296,210.0,3,134,4,40,122,-1,0,4,0,0,blue ghost near (RIGHT)
+82,UP,UP,RIGHT,RIGHT,UP|RIGHT|LEFT,0,0,0,0,UP,UP,UP,none,Q-value,154.9122,62.5335,88.0957,94.564,60.3482,210.0,3,134,4,43,122,-1,0,4,0,0,missed junction: turn not carried out and the way is gone (possibly sticky); moved towards a power pellet; blue ghost near (UP)
+83,DOWN,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,RIGHT,none,Q-value,94.564,70.811,61.2824,94.564,33.2816,210.0,3,134,4,46,122,-1,0,4,0,0,"chose a wall, so she keeps going RIGHT; blue ghost near (RIGHT)"
+84,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,RIGHT,none,Q-value,94.564,232.7058,77.5762,94.564,155.1296,210.0,3,134,4,49,122,-1,0,4,0,0,blue ghost near (RIGHT)
+85,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,RIGHT,none,Q-value,94.564,232.7058,77.5762,94.564,155.1296,210.0,3,134,4,52,122,-1,0,4,0,0,blue ghost near (RIGHT)
+86,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,RIGHT,none,Q-value,94.564,232.7058,77.5762,94.564,155.1296,210.0,3,134,4,55,122,-1,0,4,0,0,blue ghost near (RIGHT)
+87,UP,UP,RIGHT,UP,UP|LEFT|DOWN,0,0,0,0,DOWN,LEFT,UP,none,Q-value,127.1074,78.6372,77.5762,109.633,17.4745,210.0,3,134,4,58,122,-1,0,4,0,0,blue ghost near (UP)
+88,RIGHT,UP,UP,UP,UP|LEFT|DOWN,0,0,0,0,DOWN,LEFT,UP,none,Q-value,70.811,94.564,64.1329,66.5431,28.0209,210.0,3,134,4,58,118,-1,0,4,0,0,"chose a wall, so she keeps going UP; blue ghost near (UP)"
+89,UP,UP,UP,UP,UP|DOWN,0,0,0,0,DOWN,UP,UP,none,Q-value,141.1293,94.564,94.564,66.5431,74.5863,210.0,3,134,4,58,114,-1,0,4,0,0,moved towards a power pellet; blue ghost near (UP)
+90,UP,UP,UP,UP,UP|DOWN,0,0,0,0,DOWN,UP,UP,none,Q-value,141.1293,94.564,94.564,66.5431,74.5863,210.0,3,134,4,58,110,-1,0,4,0,0,moved towards a power pellet; blue ghost near (UP)
+91,UP,UP,UP,UP,UP|DOWN,0,0,0,0,DOWN,UP,UP,none,Q-value,141.1293,94.564,94.564,66.5431,74.5863,210.0,3,134,4,58,106,-1,0,4,0,0,moved towards a power pellet; blue ghost near (UP)
+92,RIGHT,RIGHT,UP,UP,RIGHT|DOWN,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,78.6372,154.9122,94.564,88.0957,60.3482,210.0,3,134,4,58,102,-1,0,4,0,0,turn delayed; moved towards a power pellet; blue ghost near (RIGHT)
+93,RIGHT,RIGHT,UP,RIGHT,RIGHT|DOWN,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,78.6372,154.9122,94.564,88.0957,60.3482,210.0,3,134,4,58,98,-1,0,4,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+94,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,94.564,153.8775,88.0957,94.564,65.7818,210.0,3,134,4,61,98,-1,0,4,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+95,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,94.564,153.8775,88.0957,94.564,65.7818,210.0,3,134,4,64,98,-1,0,4,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+96,UP,UP,RIGHT,RIGHT,UP|RIGHT|LEFT,0,0,0,0,UP,UP,UP,none,Q-value,154.9122,62.5335,88.0957,94.564,60.3482,210.0,3,134,4,67,98,-1,0,4,0,0,missed junction: turn not carried out and the way is gone (possibly sticky); moved towards a power pellet; blue ghost near (UP)
+97,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,94.564,153.8775,88.0957,94.564,65.7818,210.0,3,134,4,70,98,-1,0,4,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+98,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,RIGHT,RIGHT,none,Q-value,94.564,141.1293,88.0957,109.633,31.4964,210.0,3,134,4,73,98,-1,0,4,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+99,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,RIGHT,RIGHT,none,Q-value,94.564,141.1293,88.0957,109.633,31.4964,210.0,3,134,4,76,98,-1,0,4,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+100,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,94.564,153.8775,88.0957,94.564,65.7818,210.0,3,134,4,79,98,-1,0,4,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+101,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,94.564,153.8775,88.0957,94.564,65.7818,210.0,3,134,4,82,98,-1,0,4,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+102,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,94.564,153.8775,88.0957,94.564,65.7818,210.0,3,134,4,85,98,-1,0,4,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+103,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,94.564,153.8775,88.0957,94.564,65.7818,210.0,3,134,4,88,98,-1,0,4,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+104,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,94.564,153.8775,88.0957,94.564,65.7818,220.0,3,134,4,91,98,-1,0,4,10,0,moved towards a power pellet; blue ghost near (RIGHT)
+105,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,94.564,153.8775,88.0957,94.564,65.7818,220.0,3,133,4,94,98,-1,0,4,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+106,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,94.564,153.8775,88.0957,94.564,65.7818,220.0,3,133,4,96,98,-1,0,4,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+107,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,94.564,153.8775,88.0957,94.564,65.7818,230.0,3,133,4,98,98,-1,0,4,10,0,moved towards a power pellet; blue ghost near (RIGHT)
+108,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,RIGHT,RIGHT,none,Q-value,94.564,141.1293,88.0957,109.633,31.4964,230.0,3,132,4,101,98,-1,0,4,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+109,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,RIGHT,RIGHT,none,Q-value,94.564,141.1293,88.0957,109.633,31.4964,230.0,3,132,4,103,98,-1,0,4,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+110,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,94.564,153.8775,88.0957,94.564,65.7818,240.0,3,132,4,105,98,-1,0,4,10,0,moved towards a power pellet; blue ghost near (RIGHT)
+111,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,94.564,153.8775,88.0957,94.564,65.7818,240.0,3,131,4,108,98,-1,0,4,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+112,UP,UP,RIGHT,UP,UP|RIGHT|LEFT,0,0,0,0,UP,RIGHT,UP,none,Q-value,220.991,63.4163,88.0957,94.564,126.4269,240.0,3,131,4,110,98,-1,0,4,0,0,blue ghost near (UP)
+113,UP,UP,UP,UP,UP|RIGHT|LEFT,0,0,0,0,UP,RIGHT,UP,none,Q-value,232.7058,64.1329,124.5195,65.8893,108.1863,440.0,3,131,4,110,95,-1,0,4,200,0,big gain (+200 points); blue ghost near (UP)
+114,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,DOWN,UP,none,Q-value,232.7058,94.564,94.564,77.5762,155.1296,440.0,3,131,4,110,91,-1,0,3,0,0,blue ghost near (UP)
+115,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,DOWN,UP,none,Q-value,232.7058,94.564,94.564,77.5762,155.1296,450.0,3,131,4,110,87,-1,0,3,10,0,blue ghost near (UP)
+116,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,DOWN,UP,none,Q-value,232.7058,94.564,94.564,77.5762,155.1296,450.0,3,130,4,110,83,-1,0,3,0,0,blue ghost near (UP)
+117,UP,UP,UP,UP,UP|RIGHT|DOWN,0,0,0,0,UP,RIGHT,UP,none,Q-value,232.7058,64.1329,94.564,88.0957,144.6101,450.0,3,130,4,110,80,-1,0,3,0,0,blue ghost near (UP)
+118,UP,UP,UP,UP,UP|RIGHT|DOWN,0,0,0,0,UP,RIGHT,UP,none,Q-value,232.7058,64.1329,94.564,88.0957,144.6101,460.0,3,130,4,110,77,-1,0,3,10,0,blue ghost near (UP)
+119,UP,UP,UP,UP,UP|RIGHT|DOWN,0,0,0,0,UP,RIGHT,UP,none,Q-value,232.7058,64.1329,94.564,88.0957,144.6101,460.0,3,129,4,110,73,-1,0,3,0,0,blue ghost near (UP)
+120,UP,UP,UP,UP,UP|RIGHT|DOWN,0,0,0,0,UP,RIGHT,UP,none,Q-value,232.7058,64.1329,94.564,88.0957,144.6101,460.0,3,129,4,110,70,-1,0,3,0,0,blue ghost near (UP)
+121,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,UP,none,Q-value,153.8775,94.564,94.564,88.0957,65.7818,460.0,3,129,4,110,67,-1,0,3,0,0,moved towards a power pellet; blue ghost near (UP)
+122,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,UP,none,Q-value,153.8775,94.564,94.564,88.0957,65.7818,470.0,3,129,4,110,63,-1,0,3,10,0,moved towards a power pellet; blue ghost near (UP)
+123,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,UP,none,Q-value,153.8775,94.564,94.564,88.0957,65.7818,470.0,3,128,4,110,59,-1,0,3,0,0,moved towards a power pellet; blue ghost near (UP)
+124,RIGHT,RIGHT,UP,UP,RIGHT|LEFT|DOWN,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,78.6372,154.9122,124.5195,88.0957,30.3927,470.0,3,128,4,110,56,-1,0,3,0,0,turn delayed; moved towards a power pellet; blue ghost near (RIGHT)
+125,RIGHT,RIGHT,UP,RIGHT,RIGHT|LEFT|DOWN,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,78.6372,154.9122,124.5195,88.0957,30.3927,480.0,3,128,4,110,53,-1,0,3,10,0,moved towards a power pellet; blue ghost near (RIGHT)
+126,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT|DOWN,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,94.564,153.8775,88.0957,124.5195,29.358,480.0,3,127,4,111,50,-1,0,3,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+127,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,94.564,153.8775,88.0957,94.564,65.7818,480.0,3,127,4,113,50,-1,0,3,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+128,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,94.564,153.8775,88.0957,94.564,65.7818,490.0,3,127,4,115,50,-1,0,3,10,0,moved towards a power pellet; blue ghost near (RIGHT)
+129,UP,UP,RIGHT,UP,UP|LEFT,0,0,0,0,UP,UP,UP,none,Q-value,154.9122,78.6372,88.0957,94.564,60.3482,490.0,3,126,4,118,50,-1,0,3,0,0,moved towards a power pellet; blue ghost near (UP)
+130,UP,UP,UP,UP,UP|LEFT,0,0,0,0,UP,UP,UP,none,Q-value,153.8775,94.564,124.5195,65.8893,29.358,490.0,3,126,4,118,47,-1,0,3,0,0,moved towards a power pellet; blue ghost near (UP)
+131,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,UP,none,Q-value,153.8775,94.564,94.564,88.0957,65.7818,490.0,3,126,4,118,44,-1,0,3,0,0,moved towards a power pellet; blue ghost near (UP)
+132,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,UP,none,Q-value,153.8775,94.564,94.564,88.0957,65.7818,500.0,3,126,4,118,40,-1,0,3,10,0,moved towards a power pellet; blue ghost near (UP)
+133,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,UP,none,Q-value,153.8775,94.564,94.564,88.0957,65.7818,900.0,3,125,4,118,36,-1,0,3,400,0,big gain (+400 points); moved towards a power pellet; blue ghost near (UP)
+134,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,UP,none,Q-value,153.8775,94.564,94.564,88.0957,65.7818,900.0,3,125,4,118,35,-1,0,2,0,0,moved towards a power pellet; blue ghost near (UP)
+135,RIGHT,RIGHT,UP,UP,UP|RIGHT|DOWN,0,0,0,0,UP,UP,RIGHT,none,Q-value,105.4145,127.1074,94.564,88.0957,21.6929,900.0,3,125,4,118,32,-1,0,2,0,0,turn delayed; blue ghost near (RIGHT)
+136,RIGHT,RIGHT,UP,RIGHT,UP|RIGHT|DOWN,0,0,0,0,UP,UP,RIGHT,none,Q-value,105.4145,127.1074,94.564,88.0957,21.6929,910.0,3,125,4,118,28,-1,0,2,10,0,blue ghost near (RIGHT)
+137,DOWN,DOWN,RIGHT,RIGHT,UP|RIGHT|DOWN,0,0,0,0,UP,UP,RIGHT,none,Q-value,61.8362,70.811,65.8893,124.5195,53.7085,910.0,3,124,4,119,26,-1,0,2,0,0,missed junction: turn not carried out and the way is gone (possibly sticky); blue ghost near (RIGHT)
+138,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,94.564,153.8775,88.0957,94.564,65.7818,910.0,3,124,4,121,26,-1,0,2,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+139,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,94.564,153.8775,88.0957,94.564,65.7818,920.0,3,124,4,123,26,-1,0,2,10,0,moved towards a power pellet; blue ghost near (RIGHT)
+140,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,94.564,153.8775,88.0957,94.564,65.7818,920.0,3,123,4,126,26,-1,0,2,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+141,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,94.564,153.8775,88.0957,94.564,65.7818,920.0,3,123,4,128,26,-1,0,2,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+142,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,94.564,153.8775,88.0957,94.564,65.7818,930.0,3,123,4,130,26,-1,0,2,10,0,moved towards a power pellet; blue ghost near (RIGHT)
+143,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,RIGHT,RIGHT,none,Q-value,94.564,141.1293,88.0957,109.633,31.4964,930.0,3,122,4,133,26,-1,0,2,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+144,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,RIGHT,RIGHT,none,Q-value,94.564,141.1293,88.0957,109.633,31.4964,930.0,3,122,4,135,26,-1,0,2,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+145,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,94.564,153.8775,88.0957,94.564,65.7818,940.0,3,122,4,137,26,-1,0,2,10,0,moved towards a power pellet; blue ghost near (RIGHT)
+146,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,94.564,153.8775,88.0957,94.564,65.7818,940.0,3,121,4,140,26,-1,0,2,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+147,UP,UP,RIGHT,UP,UP|LEFT,0,0,0,0,UP,UP,UP,none,Q-value,154.9122,78.6372,88.0957,94.564,60.3482,940.0,3,121,4,142,26,-1,0,2,0,0,moved towards a power pellet; blue ghost near (UP)
+148,UP,UP,UP,UP,UP|LEFT,0,0,0,0,UP,UP,UP,none,Q-value,153.8775,94.564,124.5195,65.8893,29.358,940.0,3,121,4,142,23,84,1,2,0,0,moved towards a power pellet; blue ghost near (UP)
+149,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,UP,none,Q-value,153.8775,94.564,94.564,88.0957,65.7818,940.0,3,121,4,142,19,91,1,2,0,0,moved towards a power pellet; blue ghost near (UP)
+150,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,UP,none,Q-value,153.8775,94.564,94.564,88.0957,65.7818,950.0,3,121,4,142,15,97,1,2,10,0,moved towards a power pellet; blue ghost near (UP)
+151,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,UP,none,Q-value,153.8775,94.564,94.564,88.0957,65.7818,950.0,3,120,4,142,11,104,1,2,0,0,moved towards a power pellet; blue ghost near (UP)
+152,RIGHT,RIGHT,UP,UP,RIGHT|LEFT|DOWN,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,78.6372,154.9122,124.5195,88.0957,30.3927,1750.0,3,120,4,142,8,97,2,2,800,0,turn delayed; big gain (+800 points); moved towards a power pellet; blue ghost near (RIGHT)
+153,RIGHT,RIGHT,UP,UP,RIGHT|LEFT|DOWN,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,78.6372,154.9122,124.5195,88.0957,30.3927,1750.0,3,120,4,142,7,98,2,1,0,0,turn delayed; moved towards a power pellet; blue ghost near (RIGHT)
+154,RIGHT,RIGHT,UP,RIGHT,RIGHT|LEFT|DOWN,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,78.6372,154.9122,124.5195,88.0957,30.3927,1760.0,3,120,4,142,3,104,2,1,10,0,moved towards a power pellet; blue ghost near (RIGHT)
+155,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT|DOWN,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,94.564,153.8775,88.0957,124.5195,29.358,1760.0,3,119,4,144,2,108,2,1,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+156,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,94.564,153.8775,88.0957,94.564,65.7818,1770.0,3,119,4,146,2,112,2,1,10,0,moved towards a power pellet; blue ghost near (RIGHT)
+157,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,94.564,153.8775,88.0957,94.564,65.7818,1770.0,3,118,4,148,2,116,2,1,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+158,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,94.564,153.8775,88.0957,94.564,65.7818,1770.0,3,118,4,150,2,120,2,1,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+159,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,94.564,153.8775,88.0957,94.564,65.7818,1770.0,3,118,4,152,2,124,2,1,0,0,moved towards a power pellet; blue ghost near (RIGHT)
+160,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,RIGHT,none,Q-value,94.564,153.8775,88.0957,94.564,65.7818,1780.0,3,118,4,155,2,129,2,1,10,0,moved towards a power pellet; blue ghost near (RIGHT)
+161,DOWN,DOWN,RIGHT,DOWN,LEFT|DOWN,0,0,0,0,DOWN,DOWN,DOWN,none,Q-value,94.564,78.6372,88.0957,154.9122,60.3482,1780.0,3,117,4,158,2,134,2,1,0,0,moved towards a power pellet; blue ghost near (DOWN)
+162,DOWN,DOWN,DOWN,DOWN,LEFT|DOWN,0,0,0,1,DOWN,DOWN,none,none,Q-value,-4.018,2.5996,14.5493,42.2852,27.7359,1780.0,3,117,4,158,5,43,3,0,0,0,moved in a direction marked dangerous (1); moved towards a power pellet
+163,DOWN,DOWN,DOWN,DOWN,LEFT|DOWN,0,0,0,1,DOWN,DOWN,none,none,Q-value,-4.018,2.5996,14.5493,42.2852,27.7359,1830.0,3,117,4,158,8,42,3,0,50,0,moved in a direction marked dangerous (1); moved towards a power pellet
+164,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,none,DOWN,none,Q-value,88.0957,94.564,94.564,232.7058,144.6101,1830.0,3,117,4,158,12,-1,0,3,0,0,blue ghost near (DOWN)
+165,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,none,DOWN,none,Q-value,88.0957,94.564,94.564,232.7058,144.6101,1830.0,3,117,4,158,16,-1,0,3,0,0,blue ghost near (DOWN)
+166,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,none,DOWN,none,Q-value,88.0957,94.564,94.564,232.7058,144.6101,1840.0,3,117,4,158,20,-1,0,3,10,0,blue ghost near (DOWN)
+167,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,DOWN,none,Q-value,88.0957,94.564,94.564,153.8775,65.7818,1840.0,3,116,4,158,24,-1,0,3,0,0,moved towards a power pellet; blue ghost near (DOWN)
+168,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,DOWN,none,Q-value,88.0957,94.564,94.564,153.8775,65.7818,1840.0,3,116,4,158,27,-1,0,3,0,0,moved towards a power pellet; blue ghost near (DOWN)
+169,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,DOWN,none,Q-value,88.0957,94.564,94.564,153.8775,65.7818,1850.0,3,116,4,158,30,-1,0,3,10,0,moved towards a power pellet; blue ghost near (DOWN)
+170,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,DOWN,none,Q-value,88.0957,94.564,94.564,153.8775,65.7818,1850.0,3,115,4,158,34,-1,0,3,0,0,moved towards a power pellet; blue ghost near (DOWN)
+171,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,DOWN,none,Q-value,88.0957,94.564,94.564,153.8775,65.7818,1850.0,3,115,4,158,37,-1,0,3,0,0,moved towards a power pellet; blue ghost near (DOWN)
+172,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,DOWN,none,Q-value,88.0957,94.564,94.564,153.8775,65.7818,1850.0,3,115,4,158,40,-1,0,3,0,0,moved towards a power pellet; blue ghost near (DOWN)
+173,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,DOWN,none,Q-value,88.0957,94.564,94.564,153.8775,65.7818,1860.0,3,115,4,158,44,-1,0,3,10,0,moved towards a power pellet; blue ghost near (DOWN)
+174,LEFT,LEFT,DOWN,LEFT,UP|LEFT,0,0,0,0,LEFT,LEFT,LEFT,none,Q-value,88.0957,94.564,154.9122,78.6372,60.3482,1860.0,3,114,4,158,48,-1,0,3,0,0,moved towards a power pellet; blue ghost near (LEFT)
+175,LEFT,LEFT,LEFT,LEFT,UP|LEFT,0,0,0,0,LEFT,LEFT,LEFT,none,Q-value,124.5195,65.8893,153.8775,94.564,29.358,1860.0,3,114,4,157,50,-1,0,3,0,0,moved towards a power pellet; blue ghost near (LEFT)
+176,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,LEFT,none,Q-value,94.564,88.0957,153.8775,94.564,65.7818,1860.0,3,114,4,155,50,-1,0,3,0,0,moved towards a power pellet; blue ghost near (LEFT)
+177,UP,LEFT,LEFT,LEFT,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,DOWN,LEFT,none,Q-value,94.564,88.0957,70.811,61.8362,6.4683,1870.0,3,114,4,152,50,-1,0,3,10,0,"chose a wall, so she keeps going LEFT; blue ghost near (LEFT)"
+178,UP,LEFT,LEFT,LEFT,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,DOWN,LEFT,none,Q-value,94.564,88.0957,70.811,61.8362,6.4683,1870.0,3,113,4,149,50,-1,0,3,0,0,"chose a wall, so she keeps going LEFT; blue ghost near (LEFT)"
+179,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,RIGHT,LEFT,none,Q-value,94.564,77.5762,232.7058,94.564,155.1296,1870.0,3,113,4,147,50,-1,0,3,0,0,blue ghost near (LEFT)
+180,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,RIGHT,LEFT,none,Q-value,94.564,77.5762,232.7058,94.564,155.1296,1880.0,3,113,4,145,50,-1,0,3,10,0,blue ghost near (LEFT)
+181,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,LEFT,none,Q-value,94.564,88.0957,153.8775,94.564,65.7818,1880.0,3,112,4,142,50,55,1,3,0,0,moved towards a power pellet; blue ghost near (LEFT)
+182,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,LEFT,none,Q-value,94.564,88.0957,153.8775,94.564,65.7818,1880.0,3,112,4,140,50,56,1,3,0,0,moved towards a power pellet; blue ghost near (LEFT)
+183,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,LEFT,none,Q-value,94.564,88.0957,153.8775,94.564,65.7818,1890.0,3,112,4,138,50,56,1,3,10,0,moved towards a power pellet; blue ghost near (LEFT)
+184,RIGHT,RIGHT,LEFT,RIGHT,UP|RIGHT|DOWN,0,0,0,0,UP,DOWN,RIGHT,none,Q-value,109.633,114.9999,78.6372,64.1329,5.3669,1890.0,3,111,4,135,50,56,1,3,0,0,blue ghost near (RIGHT)
+185,LEFT,LEFT,RIGHT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,LEFT,none,Q-value,94.564,62.5335,134.7086,94.564,40.1446,1890.0,3,111,4,137,50,60,1,3,0,0,moved towards a power pellet; blue ghost near (LEFT)
+186,DOWN,DOWN,LEFT,DOWN,UP|RIGHT|DOWN,0,0,0,0,UP,DOWN,DOWN,none,Q-value,109.633,88.0957,78.6372,146.1826,36.5496,1890.0,3,111,4,135,50,61,1,3,0,0,moved towards a power pellet; blue ghost near (DOWN)
+187,DOWN,DOWN,DOWN,DOWN,UP|RIGHT|DOWN,0,0,0,0,UP,DOWN,DOWN,none,Q-value,66.5431,124.5195,94.564,141.1293,16.6098,1890.0,3,111,4,134,52,59,1,3,0,0,moved towards a power pellet; blue ghost near (DOWN)
+188,DOWN,DOWN,DOWN,DOWN,UP|RIGHT|DOWN,0,0,0,0,UP,DOWN,DOWN,none,Q-value,66.5431,124.5195,94.564,141.1293,16.6098,2100.0,3,111,4,134,56,58,1,3,210,0,big gain (+210 points); moved towards a power pellet; blue ghost near (DOWN)
+189,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,DOWN,none,Q-value,88.0957,94.564,94.564,153.8775,65.7818,2100.0,3,110,4,134,58,56,1,2,0,0,moved towards a power pellet; blue ghost near (DOWN)
+190,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,DOWN,none,Q-value,88.0957,94.564,94.564,153.8775,65.7818,2100.0,3,110,4,134,61,57,1,2,0,0,moved towards a power pellet; blue ghost near (DOWN)
+191,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,DOWN,none,Q-value,88.0957,94.564,94.564,153.8775,65.7818,2100.0,3,110,4,134,64,56,1,2,0,0,moved towards a power pellet; blue ghost near (DOWN)
+192,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,DOWN,none,Q-value,88.0957,94.564,94.564,153.8775,65.7818,2110.0,3,110,4,134,68,56,1,2,10,0,moved towards a power pellet; blue ghost near (DOWN)
+193,LEFT,LEFT,DOWN,LEFT,UP|LEFT|DOWN,0,0,0,0,DOWN,DOWN,LEFT,none,Q-value,88.0957,94.564,127.1074,105.4145,21.6929,2110.0,3,109,4,134,72,55,1,2,0,0,blue ghost near (LEFT)
+194,UP,UP,LEFT,LEFT,UP|LEFT|DOWN,0,0,0,0,DOWN,DOWN,LEFT,none,Q-value,124.5195,65.8893,70.811,61.8362,53.7085,2110.0,3,109,4,133,74,56,1,2,0,0,missed junction: turn not carried out and the way is gone (possibly sticky); blue ghost near (LEFT)
+195,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,RIGHT,LEFT,none,Q-value,94.564,77.5762,232.7058,94.564,155.1296,2110.0,3,109,4,131,74,53,1,2,0,0,blue ghost near (LEFT)
+196,UP,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,LEFT,none,Q-value,94.564,61.2824,70.811,94.564,33.2816,2120.0,3,109,4,128,74,46,1,2,10,0,"chose a wall, so she keeps going LEFT; blue ghost near (LEFT)"
+197,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,RIGHT,LEFT,none,Q-value,94.564,77.5762,232.7058,94.564,155.1296,2120.0,3,108,4,125,74,40,1,2,0,0,blue ghost near (LEFT)
+198,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,RIGHT,LEFT,none,Q-value,94.564,77.5762,232.7058,94.564,155.1296,2120.0,3,108,4,123,74,34,1,2,0,0,blue ghost near (LEFT)
+199,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,RIGHT,LEFT,none,Q-value,94.564,77.5762,232.7058,94.564,155.1296,2130.0,3,108,4,121,74,30,1,2,10,0,blue ghost near (LEFT)
+200,UP,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,LEFT,none,Q-value,94.564,61.2824,70.811,94.564,33.2816,2130.0,3,107,4,118,74,25,1,2,0,0,"chose a wall, so she keeps going LEFT; blue ghost near (LEFT)"
+201,DOWN,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,LEFT,none,Q-value,94.564,61.2824,70.811,94.564,33.2816,2130.0,3,107,4,116,74,26,1,2,0,0,"chose a wall, so she keeps going LEFT; blue ghost near (LEFT)"
+202,UP,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,1,0,RIGHT,RIGHT,LEFT,none,Q-value,150.153,66.6945,66.2311,150.153,83.4585,2130.0,3,107,4,114,74,28,1,2,0,0,"chose a wall, so she keeps going LEFT; moved in a direction marked dangerous (1); blue ghost near (LEFT)"
+203,LEFT,stops,LEFT,UP,UP|RIGHT|DOWN,1,0,0,0,UP,DOWN,UP,none,Q-value,67.0358,66.6522,110.0622,68.1384,41.9238,2130.0,3,107,4,111,74,28,1,2,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken; blue ghost near (UP)"
+204,LEFT,UP,UP,UP,UP|RIGHT|DOWN,1,0,0,0,UP,DOWN,UP,none,Q-value,69.9094,70.9092,150.153,66.4073,79.2438,2130.0,3,107,4,110,71,28,1,2,0,0,"chose a wall, so she keeps going UP; moved in a direction marked dangerous (1); blue ghost near (UP)"
+205,RIGHT,UP,UP,UP,UP|DOWN,2,0,0,0,UP,DOWN,UP,none,Q-value,68.657,150.153,150.153,66.4073,83.7457,2530.0,3,107,4,110,67,27,1,2,400,0,"chose a wall, so she keeps going UP; moved in a direction marked dangerous (2); big gain (+400 points); blue ghost near (UP)"
+206,DOWN,DOWN,UP,DOWN,UP|DOWN,2,0,0,0,UP,DOWN,none,none,Q-value,-11.683,2.5996,2.5996,23.5998,21.0002,2530.0,3,107,4,110,63,25,1,1,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+207,DOWN,DOWN,DOWN,DOWN,UP|DOWN,2,0,0,0,UP,DOWN,none,none,Q-value,-0.9631,2.5996,2.5996,34.6217,35.5849,2530.0,3,107,4,110,67,33,1,1,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+208,DOWN,DOWN,DOWN,DOWN,UP|RIGHT|DOWN,1,0,0,0,UP,DOWN,none,none,Q-value,12.3747,14.5493,2.5996,34.6217,20.0724,2530.0,3,107,4,110,71,40,1,1,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+209,DOWN,DOWN,DOWN,DOWN,UP|RIGHT|DOWN,1,0,0,0,UP,DOWN,none,none,Q-value,12.3747,14.5493,2.5996,34.6217,20.0724,2530.0,3,107,4,110,75,48,1,1,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+210,DOWN,DOWN,DOWN,DOWN,UP|RIGHT|DOWN,1,0,0,0,UP,DOWN,none,none,Q-value,12.3747,14.5493,2.5996,34.6217,20.0724,2530.0,3,107,4,110,79,53,1,1,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+211,DOWN,DOWN,DOWN,DOWN,UP|DOWN,1,0,0,0,DOWN,DOWN,none,none,Q-value,7.0997,2.5996,2.5996,39.5479,32.4481,2530.0,3,107,4,110,83,60,1,1,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+212,DOWN,DOWN,DOWN,DOWN,UP|DOWN,1,0,0,0,DOWN,DOWN,none,none,Q-value,7.0997,2.5996,2.5996,39.5479,32.4481,2530.0,3,107,4,110,87,66,1,1,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+213,DOWN,DOWN,DOWN,DOWN,UP|DOWN,1,0,0,0,DOWN,DOWN,none,none,Q-value,7.0997,2.5996,2.5996,39.5479,32.4481,2530.0,3,107,4,110,91,61,2,1,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+214,RIGHT,RIGHT,DOWN,RIGHT,UP|RIGHT|LEFT,1,0,0,0,RIGHT,RIGHT,none,none,Q-value,7.0997,36.1926,14.5493,-5.9581,21.6433,2530.0,3,107,4,110,95,63,2,1,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+215,RIGHT,RIGHT,RIGHT,RIGHT,UP|RIGHT|LEFT,1,0,0,0,RIGHT,RIGHT,none,none,Q-value,11.4353,39.5479,12.6457,2.5996,26.9022,2530.0,3,107,4,111,98,65,2,1,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+216,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,none,none,Q-value,29.5184,52.5515,35.8072,29.5184,16.7443,2540.0,3,107,4,114,98,65,2,1,10,0,moved towards a power pellet
+217,DOWN,DOWN,RIGHT,DOWN,LEFT|DOWN,0,0,0,0,DOWN,DOWN,none,none,Q-value,29.5184,14.4474,35.8072,50.25,14.4427,2540.0,3,106,4,117,98,66,2,1,0,0,moved towards a power pellet
+218,DOWN,DOWN,DOWN,DOWN,LEFT|DOWN,0,0,0,0,DOWN,DOWN,none,none,Q-value,16.4168,29.5184,23.7525,52.5515,28.799,2540.0,3,106,4,118,100,68,2,1,0,0,moved towards a power pellet
+219,DOWN,DOWN,DOWN,DOWN,LEFT|DOWN,0,0,0,0,DOWN,DOWN,none,none,Q-value,16.4168,29.5184,23.7525,52.5515,28.799,2550.0,3,106,4,118,103,69,2,1,10,0,moved towards a power pellet
+220,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,none,none,Q-value,35.8072,29.5184,29.5184,52.5515,16.7443,2550.0,3,105,4,118,107,72,2,1,0,0,moved towards a power pellet
+221,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,none,none,Q-value,35.8072,29.5184,29.5184,52.5515,16.7443,2550.0,3,105,4,118,110,78,2,1,0,0,moved towards a power pellet
+222,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,none,none,Q-value,35.8072,29.5184,29.5184,52.5515,16.7443,2550.0,3,105,4,118,113,82,2,1,0,0,moved towards a power pellet
+223,RIGHT,RIGHT,DOWN,DOWN,UP|RIGHT|DOWN,0,0,0,0,DOWN,RIGHT,none,none,Q-value,35.8072,41.3393,29.5184,13.3743,5.532,2560.0,3,105,4,118,117,83,2,1,10,0,turn delayed; moved towards a power pellet
+224,UP,UP,DOWN,UP,UP|RIGHT|DOWN,0,0,0,0,DOWN,RIGHT,UP,none,Q-value,114.9999,64.1329,94.564,66.3107,20.4359,2560.0,3,104,4,118,121,83,2,1,0,0,blue ghost near (UP)
+225,LEFT,UP,UP,UP,UP|RIGHT|DOWN,0,0,0,0,DOWN,RIGHT,UP,none,Q-value,70.811,64.1329,94.564,66.5431,28.0209,2560.0,3,104,4,118,118,77,2,1,0,0,"chose a wall, so she keeps going UP; blue ghost near (UP)"
+226,LEFT,UP,UP,UP,UP|DOWN,0,0,0,0,DOWN,DOWN,UP,none,Q-value,70.811,94.564,94.564,61.2824,33.2816,2560.0,3,104,4,118,115,72,2,1,0,0,"chose a wall, so she keeps going UP; blue ghost near (UP)"
+227,LEFT,UP,UP,UP,UP|DOWN,0,0,0,0,DOWN,DOWN,UP,none,Q-value,70.811,94.564,94.564,61.2824,33.2816,2560.0,3,104,4,118,111,65,2,1,0,0,"chose a wall, so she keeps going UP; blue ghost near (UP)"
+228,LEFT,UP,UP,UP,UP|DOWN,0,0,0,0,DOWN,DOWN,UP,none,Q-value,70.811,94.564,94.564,61.2824,33.2816,2560.0,3,104,4,118,107,57,2,1,0,0,"chose a wall, so she keeps going UP; blue ghost near (UP)"
+229,LEFT,LEFT,UP,UP,LEFT|DOWN,0,0,0,0,DOWN,DOWN,LEFT,none,Q-value,78.6372,94.564,127.1074,61.2824,32.5434,2560.0,3,104,4,118,103,50,2,1,0,0,turn delayed; blue ghost near (LEFT)
+230,LEFT,LEFT,UP,LEFT,LEFT|DOWN,0,0,0,0,DOWN,DOWN,LEFT,none,Q-value,78.6372,94.564,127.1074,61.2824,32.5434,2560.0,3,104,4,118,99,43,2,1,0,0,blue ghost near (LEFT)
+231,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,RIGHT,LEFT,none,Q-value,94.564,77.5762,232.7058,94.564,155.1296,2560.0,3,104,4,116,98,43,2,1,0,0,blue ghost near (LEFT)
+232,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,RIGHT,LEFT,none,Q-value,94.564,77.5762,232.7058,94.564,155.1296,2560.0,3,104,4,113,98,44,2,1,0,0,blue ghost near (LEFT)
+233,RIGHT,RIGHT,LEFT,RIGHT,UP|RIGHT|LEFT,0,0,0,0,LEFT,RIGHT,none,none,Q-value,23.7525,58.1306,13.3743,29.5184,28.6121,2560.0,3,104,4,110,98,44,2,1,0,0,moved towards a power pellet
+234,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,RIGHT,none,none,Q-value,29.5184,43.3998,33.4704,29.5184,9.9294,2560.0,3,104,4,113,98,49,2,1,0,0,moved towards a power pellet
+235,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,1,0,LEFT,RIGHT,none,none,Q-value,2.5996,34.6217,12.3747,2.5996,22.247,2560.0,3,104,4,116,98,55,2,1,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+236,DOWN,DOWN,RIGHT,DOWN,LEFT|DOWN,0,0,0,0,DOWN,DOWN,none,none,Q-value,29.5184,14.4474,35.8072,50.25,14.4427,2560.0,3,104,4,118,98,61,2,1,0,0,moved towards a power pellet
+237,DOWN,DOWN,DOWN,DOWN,LEFT|DOWN,0,0,0,0,DOWN,DOWN,none,none,Q-value,16.4168,29.5184,23.7525,52.5515,28.799,2560.0,3,104,4,118,100,66,2,1,0,0,moved towards a power pellet
+238,DOWN,DOWN,DOWN,DOWN,LEFT|DOWN,0,0,0,0,DOWN,DOWN,none,none,Q-value,16.4168,29.5184,23.7525,52.5515,28.799,2560.0,3,104,4,118,104,72,2,1,0,0,moved towards a power pellet
+239,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,none,none,Q-value,35.8072,29.5184,29.5184,52.5515,16.7443,2560.0,3,104,4,118,108,78,2,1,0,0,moved towards a power pellet
+240,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,none,none,Q-value,35.8072,29.5184,29.5184,52.5515,16.7443,2560.0,3,104,4,118,112,79,2,1,0,0,moved towards a power pellet
+241,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,none,none,Q-value,35.8072,29.5184,29.5184,52.5515,16.7443,2560.0,3,104,4,118,116,81,2,1,0,0,moved towards a power pellet
+242,RIGHT,RIGHT,DOWN,RIGHT,UP|RIGHT|DOWN,0,0,0,0,DOWN,RIGHT,none,none,Q-value,35.8072,41.3393,29.5184,13.3743,5.532,2560.0,3,104,4,118,120,84,2,1,0,0,moved towards a power pellet
+243,RIGHT,RIGHT,RIGHT,RIGHT,UP|RIGHT|DOWN,0,0,0,0,DOWN,RIGHT,none,none,Q-value,23.7525,43.3998,16.4168,15.5884,19.6473,2560.0,3,104,4,119,122,85,2,1,0,0,moved towards a power pellet
+244,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,none,none,Q-value,29.5184,52.5515,35.8072,29.5184,16.7443,2570.0,3,104,4,122,122,85,2,1,10,0,moved towards a power pellet
+245,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,none,none,Q-value,29.5184,52.5515,35.8072,29.5184,16.7443,2570.0,3,103,4,125,122,86,2,1,0,0,moved towards a power pellet
+246,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,none,none,Q-value,29.5184,52.5515,35.8072,29.5184,16.7443,2570.0,3,103,4,127,122,86,2,1,0,0,moved towards a power pellet
+247,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,none,none,Q-value,29.5184,52.5515,35.8072,29.5184,16.7443,2580.0,3,103,4,129,122,86,3,1,10,0,moved towards a power pellet
+248,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,none,none,Q-value,29.5184,52.5515,35.8072,29.5184,16.7443,2580.0,3,102,4,132,122,86,3,1,0,0,moved towards a power pellet
+249,RIGHT,RIGHT,RIGHT,RIGHT,UP|RIGHT|LEFT,0,0,0,0,UP,RIGHT,none,RIGHT,Q-value,15.5884,66.1127,35.8072,29.5184,30.3055,2580.0,3,102,4,134,122,86,3,1,0,0,moved towards a power pellet
+250,RIGHT,RIGHT,RIGHT,RIGHT,UP|RIGHT|LEFT,0,0,0,0,UP,RIGHT,none,RIGHT,Q-value,15.5884,66.1127,35.8072,29.5184,30.3055,2580.0,3,102,4,136,122,87,3,1,0,0,moved towards a power pellet
+251,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,none,RIGHT,Q-value,29.5184,62.935,35.8072,29.5184,27.1278,2590.0,3,102,4,139,122,88,3,1,10,0,moved towards a power pellet
+252,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,RIGHT,none,RIGHT,Q-value,29.5184,66.1127,35.8072,15.5884,30.3055,2590.0,3,101,4,142,122,92,3,1,0,0,moved towards a power pellet
+253,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,RIGHT,none,RIGHT,Q-value,29.5184,66.1127,35.8072,15.5884,30.3055,2590.0,3,101,4,144,122,96,3,1,0,0,moved towards a power pellet
+254,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,none,RIGHT,Q-value,29.5184,62.935,35.8072,29.5184,27.1278,2600.0,3,101,4,146,122,100,3,1,10,0,moved towards a power pellet
+255,UP,UP,RIGHT,UP,UP|RIGHT|LEFT,0,0,0,0,UP,RIGHT,none,UP,Q-value,51.359,38.5351,32.0231,31.8943,12.8239,2600.0,3,100,4,149,122,105,3,1,0,0,
+256,UP,UP,UP,UP,UP|RIGHT|LEFT,0,0,0,0,UP,RIGHT,none,UP,Q-value,39.7026,38.2073,31.9531,31.3748,1.4953,2600.0,3,100,4,150,120,107,3,1,0,0,
+257,UP,UP,UP,none,UP|RIGHT|LEFT,0,0,0,0,UP,RIGHT,none,UP,Q-value,39.7026,38.2073,31.9531,31.3748,1.4953,2600.0,3,100,4,150,117,106,3,1,0,0,
+258,UP,UP,none,none,UP|DOWN,0,0,0,0,UP,DOWN,none,UP,Q-value,54.4763,47.2515,47.2515,47.3749,7.1014,2610.0,3,100,4,150,113,103,3,1,10,0,
+259,UP,UP,none,none,UP|DOWN,0,0,0,0,UP,DOWN,none,UP,Q-value,54.4763,47.2515,47.2515,47.3749,7.1014,2610.0,3,99,4,150,109,101,3,1,0,0,
+260,UP,UP,none,none,UP|DOWN,0,0,0,0,UP,DOWN,DOWN,UP,Q-value,67.5379,61.6862,61.6862,67.4227,0.1152,2610.0,3,99,4,150,106,96,3,1,0,0,uncertain decision; blue ghost near (DOWN)
+261,RIGHT,RIGHT,none,UP,RIGHT|DOWN,0,0,0,0,RIGHT,DOWN,DOWN,RIGHT,Q-value,61.6862,67.5379,61.6862,67.4227,0.1152,2710.0,3,99,4,150,103,90,3,1,100,0,uncertain decision; blue ghost near (DOWN)
+262,DOWN,DOWN,UP,DOWN,RIGHT|DOWN,0,0,0,0,RIGHT,DOWN,DOWN,none,Q-value,60.2313,94.4457,89.9006,149.0614,54.6158,2710.0,3,99,4,150,99,84,3,1,0,0,moved towards a power pellet; blue ghost near (DOWN)
+263,DOWN,DOWN,DOWN,DOWN,RIGHT|DOWN,0,0,0,0,RIGHT,DOWN,DOWN,none,Q-value,58.5287,94.4457,89.9006,238.1626,143.7169,2710.0,3,99,4,150,103,85,3,1,0,0,moved towards a power pellet; blue ghost near (DOWN)
+264,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,UP,DOWN,DOWN,none,Q-value,61.361,89.9006,89.9006,238.1626,176.8016,2710.0,3,99,4,150,107,87,3,1,0,0,moved towards a power pellet; blue ghost near (DOWN)
+265,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,UP,DOWN,DOWN,none,Q-value,61.361,89.9006,89.9006,238.1626,176.8016,2710.0,3,99,4,150,111,88,3,1,0,0,moved towards a power pellet; blue ghost near (DOWN)
+266,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,UP,DOWN,DOWN,none,Q-value,61.361,89.9006,89.9006,238.1626,176.8016,2710.0,3,99,4,150,115,93,3,1,0,0,moved towards a power pellet; blue ghost near (DOWN)
+267,LEFT,LEFT,DOWN,LEFT,UP|RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,LEFT,none,Q-value,60.078,66.2388,256.0819,60.2313,189.8431,2710.0,3,99,4,150,119,100,3,1,0,0,blue ghost near (LEFT)
+268,LEFT,LEFT,LEFT,LEFT,UP|RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,LEFT,none,Q-value,74.6471,61.1435,348.3216,89.9006,273.6745,2710.0,3,99,4,149,122,104,3,1,0,0,blue ghost near (LEFT)
+269,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,LEFT,none,Q-value,89.9006,61.1435,348.3216,89.9006,287.1782,2710.0,3,99,4,146,122,100,3,1,0,0,blue ghost near (LEFT)
+270,RIGHT,RIGHT,LEFT,RIGHT,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,RIGHT,none,none,Q-value,31.8943,41.1875,31.8258,32.2767,8.9108,2710.0,3,99,4,143,122,95,3,1,0,0,moved towards a power pellet
+271,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,none,none,Q-value,31.8943,49.2501,32.0231,31.8943,17.2271,2710.0,3,99,4,146,122,95,3,1,0,0,moved towards a power pellet
+272,RIGHT,RIGHT,RIGHT,RIGHT,UP|RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,none,none,Q-value,31.9531,49.2501,32.0231,31.8943,17.2271,2710.0,3,99,4,149,122,100,3,1,0,0,moved towards a power pellet
+273,RIGHT,RIGHT,RIGHT,RIGHT,UP|RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,none,none,Q-value,31.9531,49.2501,32.0231,31.8943,17.2271,2710.0,3,99,4,152,122,106,3,1,0,0,moved towards a power pellet
+274,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,RIGHT,none,none,Q-value,31.8943,49.2501,32.0231,31.8943,17.2271,2720.0,3,99,4,155,122,112,3,1,10,0,moved towards a power pellet
+275,DOWN,DOWN,RIGHT,DOWN,LEFT|DOWN,0,0,0,0,DOWN,DOWN,none,none,Q-value,31.8943,30.815,32.0231,42.9989,10.9758,2720.0,3,98,4,158,122,118,3,1,0,0,moved towards a power pellet
+276,DOWN,DOWN,DOWN,DOWN,LEFT|DOWN,0,0,0,0,DOWN,DOWN,none,none,Q-value,31.3748,31.8943,31.9531,49.2501,17.2971,2720.0,3,98,4,158,125,125,3,1,0,0,moved towards a power pellet
+277,DOWN,DOWN,DOWN,DOWN,LEFT|DOWN,0,0,0,0,DOWN,DOWN,none,none,Q-value,31.3748,31.8943,31.9531,49.2501,17.2971,2730.0,3,98,4,158,128,129,3,1,10,0,moved towards a power pellet
+278,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,none,none,Q-value,32.0231,31.8943,31.8943,49.2501,17.2271,2730.0,3,97,4,158,132,131,3,1,0,0,moved towards a power pellet
+279,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,none,none,Q-value,32.0231,31.8943,31.8943,49.2501,17.2271,2730.0,3,97,4,158,135,130,3,1,0,0,moved towards a power pellet
+280,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,DOWN,none,none,Q-value,32.0231,31.8943,31.8943,49.2501,17.2271,2780.0,3,97,4,158,138,130,3,1,50,0,moved towards a power pellet
+281,UP,UP,DOWN,UP,UP|DOWN,0,0,0,0,DOWN,none,none,none,Q-value,32.0231,31.8943,31.8943,30.69,0.1287,2780.0,3,97,4,158,142,-1,0,4,0,0,uncertain decision
+282,LEFT,UP,UP,UP,UP|DOWN,0,0,0,0,DOWN,none,none,none,Q-value,31.8258,31.8943,31.8943,30.7477,1.1466,2780.0,3,97,4,158,142,-1,0,4,0,0,"chose a wall, so she keeps going UP"
+283,UP,UP,UP,UP,UP|DOWN,0,0,0,0,DOWN,none,UP,none,Q-value,348.3216,89.9006,89.9006,61.361,286.9607,2780.0,3,97,4,158,138,-1,0,4,0,0,blue ghost near (UP)
+284,UP,UP,UP,UP,UP|DOWN,0,0,0,0,DOWN,none,UP,none,Q-value,348.3216,89.9006,89.9006,61.361,286.9607,2780.0,3,97,4,158,134,-1,0,4,0,0,blue ghost near (UP)
+285,UP,UP,UP,UP,UP|DOWN,0,0,0,0,DOWN,none,UP,none,Q-value,348.3216,89.9006,89.9006,61.361,286.9607,2780.0,3,97,4,158,130,-1,0,4,0,0,blue ghost near (UP)
+286,LEFT,LEFT,UP,UP,LEFT|DOWN,0,0,0,0,LEFT,none,LEFT,none,Q-value,60.2313,89.9006,346.8881,60.078,256.9876,2780.0,3,97,4,158,126,-1,0,4,0,0,turn delayed; blue ghost near (LEFT)
+287,LEFT,LEFT,UP,LEFT,LEFT|DOWN,0,0,0,0,LEFT,none,LEFT,none,Q-value,60.2313,89.9006,346.8881,60.078,256.9876,2780.0,3,97,4,158,122,-1,0,4,0,0,blue ghost near (LEFT)
+288,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,none,LEFT,none,Q-value,89.9006,60.078,367.8233,89.9006,307.7453,2780.0,3,97,4,155,122,-1,0,4,0,0,blue ghost near (LEFT)
+289,LEFT,LEFT,LEFT,LEFT,UP|RIGHT|LEFT,0,0,0,0,UP,none,LEFT,none,Q-value,94.4457,60.078,348.3216,89.9006,253.8759,2780.0,3,97,4,152,122,-1,0,4,0,0,blue ghost near (LEFT)
+290,LEFT,LEFT,LEFT,LEFT,UP|RIGHT|LEFT,0,0,0,0,UP,none,LEFT,none,Q-value,94.4457,60.078,348.3216,89.9006,253.8759,2780.0,3,97,4,149,122,-1,0,4,0,0,blue ghost near (LEFT)
+291,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,none,LEFT,none,Q-value,89.9006,60.078,367.8233,89.9006,307.7453,2780.0,3,97,4,146,122,-1,0,4,0,0,blue ghost near (LEFT)
+292,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,none,LEFT,none,Q-value,89.9006,60.078,348.3216,94.4457,253.8759,2780.0,3,97,4,143,122,-1,0,4,0,0,blue ghost near (LEFT)
+293,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,RIGHT,none,LEFT,none,Q-value,89.9006,61.361,348.3216,89.9006,286.9607,2780.0,3,97,4,140,122,-1,0,4,0,0,blue ghost near (LEFT)
+294,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,RIGHT,none,LEFT,none,Q-value,89.9006,61.361,348.3216,89.9006,286.9607,2780.0,3,97,4,137,122,-1,0,4,0,0,blue ghost near (LEFT)
+295,UP,UP,LEFT,UP,UP|RIGHT|LEFT,0,0,0,0,UP,none,UP,none,Q-value,346.8881,60.078,57.2292,89.9006,256.9876,2780.0,3,97,4,134,122,-1,0,4,0,0,blue ghost near (UP)
+296,UP,UP,UP,UP,UP|RIGHT|LEFT,0,0,0,0,UP,none,UP,none,Q-value,367.8233,74.6471,74.6471,58.5287,293.1762,2780.0,3,97,4,134,118,-1,0,4,0,0,blue ghost near (UP)
+297,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,none,UP,none,Q-value,367.8233,89.9006,89.9006,60.078,307.7453,2790.0,3,97,4,134,114,-1,0,4,10,0,blue ghost near (UP)
+298,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,none,UP,none,Q-value,367.8233,89.9006,89.9006,60.078,307.7453,2790.0,3,96,4,134,110,-1,0,4,0,0,blue ghost near (UP)
+299,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,none,UP,none,Q-value,367.8233,89.9006,89.9006,60.078,307.7453,2790.0,3,96,4,134,107,-1,0,4,0,0,blue ghost near (UP)
+300,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,none,UP,none,Q-value,367.8233,89.9006,89.9006,60.078,307.7453,2790.0,3,96,4,134,104,-1,0,4,0,0,blue ghost near (UP)
+301,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,none,UP,none,Q-value,367.8233,89.9006,89.9006,60.078,307.7453,2800.0,3,96,4,134,100,-1,0,4,10,0,blue ghost near (UP)
+302,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,none,UP,none,Q-value,367.8233,89.9006,89.9006,60.078,307.7453,2800.0,3,95,4,134,96,-1,0,4,0,0,blue ghost near (UP)
+303,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,none,UP,none,Q-value,367.8233,89.9006,89.9006,60.078,307.7453,2800.0,3,95,4,134,93,-1,0,4,0,0,blue ghost near (UP)
+304,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,none,UP,none,Q-value,367.8233,89.9006,89.9006,60.078,307.7453,2810.0,3,95,4,134,90,-1,0,4,10,0,blue ghost near (UP)
+305,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,none,UP,none,Q-value,367.8233,89.9006,89.9006,60.078,307.7453,2810.0,3,94,4,134,86,-1,0,4,0,0,blue ghost near (UP)
+306,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,none,UP,none,Q-value,367.8233,89.9006,89.9006,60.078,307.7453,2810.0,3,94,4,134,83,-1,0,4,0,0,blue ghost near (UP)
+307,LEFT,LEFT,UP,UP,UP|LEFT|DOWN,0,0,0,0,UP,none,LEFT,none,Q-value,62.0542,89.9006,256.0819,60.078,166.1813,2810.0,3,94,4,134,80,-1,0,4,0,0,turn delayed; blue ghost near (LEFT)
+308,LEFT,LEFT,UP,LEFT,UP|LEFT|DOWN,0,0,0,0,UP,none,LEFT,none,Q-value,62.0542,89.9006,256.0819,60.078,166.1813,2810.0,3,94,4,134,76,-1,0,4,0,0,blue ghost near (LEFT)
+309,LEFT,LEFT,LEFT,LEFT,UP|LEFT|DOWN,0,0,0,0,UP,none,LEFT,none,Q-value,94.4457,58.5287,348.3216,74.6471,253.8759,2810.0,3,94,4,133,74,-1,0,4,0,0,blue ghost near (LEFT)
+310,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,RIGHT,none,LEFT,none,Q-value,89.9006,61.361,348.3216,89.9006,286.9607,2810.0,3,94,4,130,74,-1,0,4,0,0,blue ghost near (LEFT)
+311,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,RIGHT,none,LEFT,none,Q-value,89.9006,61.361,348.3216,89.9006,286.9607,2810.0,3,94,4,127,74,-1,0,4,0,0,blue ghost near (LEFT)
+312,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,none,LEFT,none,Q-value,89.9006,60.078,367.8233,89.9006,307.7453,2810.0,3,94,4,124,74,-1,0,4,0,0,blue ghost near (LEFT)
+313,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,none,LEFT,none,Q-value,89.9006,60.078,367.8233,89.9006,307.7453,2810.0,3,94,4,121,74,-1,0,4,0,0,blue ghost near (LEFT)
+314,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,none,LEFT,none,Q-value,89.9006,60.078,367.8233,89.9006,307.7453,2810.0,3,94,4,118,74,-1,0,4,0,0,blue ghost near (LEFT)
+315,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,none,LEFT,none,Q-value,89.9006,60.078,367.8233,89.9006,307.7453,2810.0,3,94,4,115,74,-1,0,4,0,0,blue ghost near (LEFT)
+316,DOWN,DOWN,LEFT,DOWN,UP|RIGHT|DOWN,0,0,0,0,UP,none,DOWN,none,Q-value,94.4457,60.078,60.2313,256.0819,161.6362,2810.0,3,94,4,112,74,-1,0,4,0,0,blue ghost near (DOWN)
+317,DOWN,DOWN,DOWN,DOWN,UP|RIGHT|DOWN,0,0,0,0,UP,none,DOWN,none,Q-value,61.361,74.6471,89.9006,348.3216,273.6745,3010.0,3,94,4,110,76,-1,0,4,200,0,big gain (+200 points); blue ghost near (DOWN)
+318,UP,UP,DOWN,UP,UP|RIGHT|DOWN,0,0,0,0,UP,none,UP,none,Q-value,166.6484,74.6471,89.9006,57.2292,76.7479,3010.0,3,94,4,110,80,-1,0,3,0,0,blue ghost near (UP)
+319,UP,UP,UP,UP,UP|RIGHT|DOWN,0,0,0,0,UP,none,UP,none,Q-value,367.8233,74.6471,89.9006,60.078,293.1762,3010.0,3,94,4,110,76,-1,0,3,0,0,blue ghost near (UP)
+320,UP,UP,UP,UP,UP|RIGHT|DOWN,0,0,0,0,UP,none,UP,none,Q-value,367.8233,74.6471,89.9006,60.078,293.1762,3010.0,3,94,4,110,72,-1,0,3,0,0,blue ghost near (UP)
+321,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,none,UP,none,Q-value,367.8233,89.9006,89.9006,60.078,307.7453,3010.0,3,94,4,110,68,-1,0,3,0,0,blue ghost near (UP)
+322,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,none,UP,none,Q-value,367.8233,89.9006,89.9006,60.078,307.7453,3010.0,3,94,4,110,64,-1,0,3,0,0,blue ghost near (UP)
+323,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,none,UP,none,Q-value,367.8233,89.9006,89.9006,60.078,307.7453,3010.0,3,94,4,110,60,-1,0,3,0,0,blue ghost near (UP)
+324,RIGHT,RIGHT,UP,UP,RIGHT|LEFT|DOWN,0,0,0,0,LEFT,LEFT,RIGHT,none,Q-value,60.2313,256.0819,66.2388,60.078,189.8431,3010.0,3,94,4,110,56,-1,0,3,0,0,turn delayed; blue ghost near (RIGHT)
+325,RIGHT,RIGHT,UP,RIGHT,RIGHT|LEFT|DOWN,0,0,0,0,LEFT,LEFT,RIGHT,none,Q-value,60.2313,256.0819,66.2388,60.078,189.8431,3010.0,3,94,4,110,52,-1,0,3,0,0,blue ghost near (RIGHT)
+326,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT|DOWN,0,0,0,0,LEFT,LEFT,RIGHT,none,Q-value,89.9006,348.3216,61.1435,74.6471,273.6745,3010.0,3,94,4,111,50,-1,0,3,0,0,blue ghost near (RIGHT)
+327,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,RIGHT,none,Q-value,89.9006,348.3216,61.1435,89.9006,287.1782,3010.0,3,94,4,114,50,-1,0,3,0,0,blue ghost near (RIGHT)
+328,UP,UP,RIGHT,UP,UP|LEFT,0,0,0,0,LEFT,UP,UP,none,Q-value,203.8692,60.2313,61.361,89.9006,113.9686,3010.0,3,94,4,117,50,-1,0,3,0,0,moved towards a power pellet; blue ghost near (UP)
+329,UP,UP,UP,UP,UP|LEFT,0,0,0,0,LEFT,UP,UP,none,Q-value,238.1626,89.9006,94.4457,58.5287,143.7169,3010.0,3,94,4,118,47,-1,0,3,0,0,moved towards a power pellet; blue ghost near (UP)
+330,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,UP,none,Q-value,303.7568,89.9006,89.9006,60.078,243.6788,3410.0,3,94,4,118,43,-1,0,3,400,0,big gain (+400 points); moved towards a power pellet; blue ghost near (UP)
+331,DOWN,DOWN,UP,DOWN,UP|DOWN,0,0,0,0,UP,UP,DOWN,none,Q-value,56.4734,89.9006,89.9006,207.6013,117.7007,3410.0,3,94,4,118,41,-1,0,2,0,0,blue ghost near (DOWN)
+332,LEFT,LEFT,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,UP,LEFT,none,Q-value,61.0512,89.9006,346.8881,60.2313,256.9876,3410.0,3,94,4,118,45,-1,0,2,0,0,turn delayed; blue ghost near (LEFT)
+333,LEFT,LEFT,DOWN,LEFT,UP|LEFT,0,0,0,0,LEFT,UP,LEFT,none,Q-value,61.0512,89.9006,346.8881,60.2313,256.9876,3410.0,3,94,4,118,49,-1,0,2,0,0,blue ghost near (LEFT)
+334,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,LEFT,none,Q-value,89.9006,60.078,303.7568,89.9006,243.6788,3410.0,3,94,4,116,50,-1,0,2,0,0,moved towards a power pellet; blue ghost near (LEFT)
+335,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,LEFT,none,Q-value,89.9006,60.078,303.7568,89.9006,243.6788,3410.0,3,94,4,113,50,-1,0,2,0,0,moved towards a power pellet; blue ghost near (LEFT)
+336,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT|DOWN,0,0,0,0,LEFT,LEFT,LEFT,none,Q-value,89.9006,60.078,303.7568,74.6471,229.1097,3410.0,3,94,4,110,50,-1,0,2,0,0,moved towards a power pellet; blue ghost near (LEFT)
+337,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,LEFT,none,Q-value,89.9006,60.078,303.7568,89.9006,243.6788,3410.0,3,94,4,107,50,-1,0,2,0,0,moved towards a power pellet; blue ghost near (LEFT)
+338,LEFT,LEFT,LEFT,LEFT,UP|RIGHT|LEFT,0,0,0,0,UP,LEFT,LEFT,none,Q-value,94.4457,60.078,238.1626,89.9006,143.7169,3420.0,3,94,4,104,50,-1,0,2,10,0,moved towards a power pellet; blue ghost near (LEFT)
+339,LEFT,LEFT,LEFT,LEFT,UP|RIGHT|LEFT,0,0,0,0,UP,LEFT,LEFT,none,Q-value,94.4457,60.078,238.1626,89.9006,143.7169,3420.0,3,93,4,101,50,-1,0,2,0,0,moved towards a power pellet; blue ghost near (LEFT)
+340,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,LEFT,none,Q-value,89.9006,60.078,303.7568,89.9006,243.6788,3420.0,3,93,4,99,50,-1,0,2,0,0,moved towards a power pellet; blue ghost near (LEFT)
+341,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,LEFT,none,Q-value,89.9006,60.078,303.7568,89.9006,243.6788,3430.0,3,93,4,97,50,-1,0,2,10,0,moved towards a power pellet; blue ghost near (LEFT)
+342,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,LEFT,none,Q-value,89.9006,60.078,303.7568,89.9006,243.6788,3430.0,3,92,4,94,50,-1,0,2,0,0,moved towards a power pellet; blue ghost near (LEFT)
+343,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,LEFT,none,Q-value,89.9006,60.078,303.7568,89.9006,243.6788,3430.0,3,92,4,92,50,-1,0,2,0,0,moved towards a power pellet; blue ghost near (LEFT)
+344,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,LEFT,none,Q-value,89.9006,60.078,303.7568,89.9006,243.6788,3430.0,3,92,4,90,50,-1,0,2,0,0,moved towards a power pellet; blue ghost near (LEFT)
+345,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,LEFT,none,Q-value,89.9006,60.078,303.7568,89.9006,243.6788,3430.0,3,92,4,87,50,-1,0,2,0,0,moved towards a power pellet; blue ghost near (LEFT)
+346,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,LEFT,none,Q-value,89.9006,61.361,238.1626,89.9006,176.8016,3440.0,3,92,4,84,50,-1,0,2,10,0,moved towards a power pellet; blue ghost near (LEFT)
+347,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,LEFT,none,Q-value,89.9006,60.078,303.7568,89.9006,243.6788,3440.0,3,91,4,81,50,-1,0,2,0,0,moved towards a power pellet; blue ghost near (LEFT)
+348,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,LEFT,none,Q-value,89.9006,60.078,303.7568,89.9006,243.6788,3440.0,3,91,4,79,50,-1,0,2,0,0,moved towards a power pellet; blue ghost near (LEFT)
+349,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,LEFT,none,Q-value,89.9006,60.078,303.7568,89.9006,243.6788,3450.0,3,91,4,77,50,-1,0,2,10,0,moved towards a power pellet; blue ghost near (LEFT)
+350,LEFT,LEFT,LEFT,LEFT,UP|RIGHT|LEFT,0,0,0,0,UP,LEFT,LEFT,none,Q-value,94.4457,60.078,238.1626,89.9006,143.7169,3450.0,3,90,4,74,50,-1,0,2,0,0,moved towards a power pellet; blue ghost near (LEFT)
+351,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,LEFT,none,Q-value,89.9006,60.078,303.7568,89.9006,243.6788,3450.0,3,90,4,72,50,-1,0,2,0,0,moved towards a power pellet; blue ghost near (LEFT)
+352,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,LEFT,none,Q-value,89.9006,60.078,303.7568,89.9006,243.6788,3460.0,3,90,4,70,50,-1,0,2,10,0,moved towards a power pellet; blue ghost near (LEFT)
+353,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,LEFT,LEFT,none,Q-value,89.9006,60.078,238.1626,94.4457,143.7169,3460.0,3,89,4,67,50,-1,0,2,0,0,moved towards a power pellet; blue ghost near (LEFT)
+354,UP,LEFT,LEFT,LEFT,RIGHT|LEFT|DOWN,0,2,0,0,DOWN,LEFT,LEFT,none,Q-value,254.6902,62.0297,73.2015,66.7213,187.9689,3460.0,3,89,4,65,50,24,1,2,0,0,"chose a wall, so she keeps going LEFT; danger registered elsewhere, none in the direction taken; moved towards a power pellet; blue ghost near (LEFT)"
+355,DOWN,LEFT,LEFT,LEFT,RIGHT|LEFT,0,2,0,0,LEFT,LEFT,LEFT,none,Q-value,254.6902,62.0297,138.7774,254.6902,192.6605,3460.0,3,89,4,63,50,29,1,2,0,0,"chose a wall, so she keeps going LEFT; danger registered elsewhere, none in the direction taken; moved towards a power pellet; blue ghost near (LEFT)"
+356,DOWN,stops,LEFT,LEFT,UP|RIGHT,0,2,0,0,UP,UP,UP,none,Q-value,66.9943,62.0297,136.2607,254.6902,187.6959,3470.0,3,89,4,60,50,34,1,2,10,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken; blue ghost near (UP)"
+357,DOWN,stops,LEFT,LEFT,UP|RIGHT,0,2,0,0,UP,UP,UP,none,Q-value,66.9943,62.0297,136.2607,254.6902,187.6959,3470.0,3,88,4,58,50,37,1,2,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken; blue ghost near (UP)"
+358,DOWN,stops,LEFT,LEFT,UP|RIGHT,0,2,0,0,UP,UP,UP,none,Q-value,66.9943,62.0297,136.2607,254.6902,187.6959,3470.0,3,88,4,58,50,39,1,2,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken; blue ghost near (UP)"
+359,DOWN,stops,LEFT,LEFT,UP|RIGHT,0,2,0,0,UP,UP,UP,none,Q-value,66.9943,62.0297,136.2607,254.6902,187.6959,3470.0,3,88,4,58,50,42,1,2,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken; blue ghost near (UP)"
+360,DOWN,stops,LEFT,LEFT,UP|RIGHT,0,2,0,0,UP,UP,UP,none,Q-value,66.9943,62.0297,136.2607,254.6902,187.6959,3470.0,3,88,4,58,50,44,1,2,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken; blue ghost near (UP)"
+361,DOWN,stops,LEFT,LEFT,UP|RIGHT,0,2,0,0,UP,UP,UP,none,Q-value,66.9943,62.0297,136.2607,254.6902,187.6959,3470.0,3,88,4,58,50,46,1,2,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken; blue ghost near (UP)"
+362,DOWN,stops,LEFT,LEFT,UP|RIGHT,0,2,0,0,UP,UP,RIGHT,none,Q-value,70.8104,62.4773,136.2607,254.6902,183.8797,3470.0,3,88,4,58,50,43,1,2,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken; blue ghost near (RIGHT)"
+363,DOWN,stops,LEFT,LEFT,UP|RIGHT,0,2,0,0,UP,UP,RIGHT,none,Q-value,70.8104,62.4773,136.2607,254.6902,183.8797,3470.0,3,88,4,58,50,41,1,2,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken; blue ghost near (RIGHT)"
+364,RIGHT,RIGHT,LEFT,RIGHT,UP|RIGHT,0,0,0,0,UP,UP,RIGHT,none,Q-value,66.2388,207.6013,60.2313,89.9006,117.7007,3470.0,3,88,4,58,50,44,1,2,0,0,blue ghost near (RIGHT)
+365,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,RIGHT,none,Q-value,89.9006,367.8233,61.0512,89.9006,306.7721,3470.0,3,88,4,61,50,43,1,2,0,0,blue ghost near (RIGHT)
+366,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,RIGHT,none,Q-value,89.9006,367.8233,61.0512,89.9006,306.7721,3470.0,3,88,4,64,50,43,1,2,0,0,blue ghost near (RIGHT)
+367,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,LEFT,RIGHT,none,Q-value,89.9006,348.3216,61.0512,94.4457,253.8759,3470.0,3,88,4,67,50,44,1,2,0,0,blue ghost near (RIGHT)
+368,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,RIGHT,none,Q-value,89.9006,367.8233,61.0512,89.9006,306.7721,3470.0,3,88,4,70,50,44,1,2,0,0,blue ghost near (RIGHT)
+369,RIGHT,RIGHT,RIGHT,RIGHT,UP|RIGHT|LEFT,0,0,0,0,UP,LEFT,RIGHT,none,Q-value,94.4457,348.3216,61.0512,89.9006,253.8759,3470.0,3,88,4,73,50,44,1,2,0,0,blue ghost near (RIGHT)
+370,RIGHT,RIGHT,RIGHT,RIGHT,UP|RIGHT|LEFT,0,0,0,0,UP,LEFT,RIGHT,none,Q-value,94.4457,348.3216,61.0512,89.9006,253.8759,3470.0,3,88,4,76,50,44,1,2,0,0,blue ghost near (RIGHT)
+371,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,RIGHT,none,Q-value,89.9006,348.3216,61.1435,89.9006,287.1782,3470.0,3,88,4,79,50,45,1,2,0,0,blue ghost near (RIGHT)
+372,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,RIGHT,none,Q-value,89.9006,348.3216,61.1435,89.9006,287.1782,4270.0,3,88,4,82,50,39,1,2,800,0,big gain (+800 points); blue ghost near (RIGHT)
+373,DOWN,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,LEFT,none,Q-value,89.9006,57.2292,77.7761,89.9006,12.1245,4270.0,3,88,4,84,50,37,1,1,0,0,"chose a wall, so she keeps going RIGHT; blue ghost near (LEFT)"
+374,UP,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,LEFT,none,Q-value,89.9006,57.2292,77.7761,89.9006,12.1245,4270.0,3,88,4,87,50,31,1,1,0,0,"chose a wall, so she keeps going RIGHT; blue ghost near (LEFT)"
+375,LEFT,LEFT,RIGHT,LEFT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,LEFT,none,Q-value,89.9006,62.0542,149.0614,89.9006,59.1609,4270.0,3,88,4,90,50,24,1,1,0,0,dangerous ghost 24 px away but no danger registered; moved towards a power pellet; blue ghost near (LEFT)
+376,DOWN,LEFT,LEFT,LEFT,RIGHT|LEFT,0,2,0,0,RIGHT,LEFT,LEFT,none,Q-value,254.6902,66.9386,73.2015,254.6902,187.7516,4270.0,3,88,4,91,50,20,1,1,0,0,"chose a wall, so she keeps going LEFT; danger registered elsewhere, none in the direction taken; moved towards a power pellet; blue ghost near (LEFT)"
+377,UP,LEFT,LEFT,LEFT,RIGHT|LEFT,0,2,0,0,LEFT,LEFT,LEFT,none,Q-value,254.6902,62.0297,138.7774,254.6902,192.6605,4270.0,3,88,4,88,50,21,1,1,0,0,"chose a wall, so she keeps going LEFT; danger registered elsewhere, none in the direction taken; moved towards a power pellet; blue ghost near (LEFT)"
+378,UP,LEFT,LEFT,LEFT,RIGHT|LEFT,0,2,0,0,LEFT,LEFT,LEFT,none,Q-value,254.6902,62.0297,138.7774,254.6902,192.6605,4270.0,3,88,4,85,50,21,1,1,0,0,"chose a wall, so she keeps going LEFT; danger registered elsewhere, none in the direction taken; moved towards a power pellet; blue ghost near (LEFT)"
+379,UP,LEFT,LEFT,LEFT,RIGHT|LEFT,0,2,0,0,LEFT,LEFT,LEFT,none,Q-value,254.6902,62.0297,138.7774,254.6902,192.6605,4270.0,3,88,4,82,50,20,1,1,0,0,"chose a wall, so she keeps going LEFT; danger registered elsewhere, none in the direction taken; moved towards a power pellet; blue ghost near (LEFT)"
+380,UP,LEFT,LEFT,LEFT,RIGHT|LEFT,0,2,0,0,LEFT,LEFT,LEFT,none,Q-value,254.6902,62.0297,138.7774,254.6902,192.6605,4270.0,3,88,4,79,50,21,1,1,0,0,"chose a wall, so she keeps going LEFT; danger registered elsewhere, none in the direction taken; moved towards a power pellet; blue ghost near (LEFT)"
+381,DOWN,LEFT,LEFT,LEFT,UP|RIGHT|LEFT,0,2,0,0,UP,LEFT,LEFT,none,Q-value,66.7213,62.0297,73.2015,254.6902,187.9689,4270.0,3,88,4,76,50,13,2,1,0,0,"chose a wall, so she keeps going LEFT; danger registered elsewhere, none in the direction taken; moved towards a power pellet; blue ghost near (LEFT)"
+382,DOWN,LEFT,LEFT,LEFT,UP|RIGHT|LEFT,0,2,0,0,UP,LEFT,LEFT,none,Q-value,66.7213,62.0297,73.2015,254.6902,187.9689,4270.0,3,88,4,73,50,18,2,1,0,0,"chose a wall, so she keeps going LEFT; danger registered elsewhere, none in the direction taken; moved towards a power pellet; blue ghost near (LEFT)"
+383,UP,LEFT,LEFT,LEFT,RIGHT|LEFT,0,2,0,0,RIGHT,LEFT,LEFT,none,Q-value,254.6902,66.9386,73.2015,254.6902,187.7516,4270.0,3,88,4,70,50,23,2,1,0,0,"chose a wall, so she keeps going LEFT; danger registered elsewhere, none in the direction taken; moved towards a power pellet; blue ghost near (LEFT)"
+384,UP,LEFT,LEFT,LEFT,RIGHT|LEFT|DOWN,0,2,0,0,DOWN,LEFT,DOWN,none,Q-value,254.6902,62.0297,66.0907,66.2455,188.4447,4270.0,3,88,4,67,50,28,2,1,0,0,"chose a wall, so she keeps going LEFT; danger registered elsewhere, none in the direction taken; moved towards a power pellet; blue ghost near (DOWN)"
+385,DOWN,LEFT,LEFT,LEFT,RIGHT|LEFT,0,2,0,0,RIGHT,LEFT,RIGHT,none,Q-value,254.6902,73.0331,66.0907,254.6902,181.657,4270.0,3,88,4,64,50,32,2,1,0,0,"chose a wall, so she keeps going LEFT; danger registered elsewhere, none in the direction taken; moved towards a power pellet; blue ghost near (RIGHT)"
+386,DOWN,LEFT,LEFT,LEFT,RIGHT|LEFT,0,2,0,0,RIGHT,LEFT,RIGHT,none,Q-value,254.6902,73.0331,66.0907,254.6902,181.657,4270.0,3,88,4,61,50,37,2,1,0,0,"chose a wall, so she keeps going LEFT; danger registered elsewhere, none in the direction taken; moved towards a power pellet; blue ghost near (RIGHT)"
+387,DOWN,stops,LEFT,LEFT,UP|RIGHT,0,2,0,0,UP,UP,RIGHT,none,Q-value,70.8104,62.4773,136.2607,254.6902,183.8797,4270.0,3,88,4,58,50,42,2,1,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken; blue ghost near (RIGHT)"
+388,DOWN,stops,LEFT,LEFT,UP|RIGHT,0,2,0,0,UP,UP,RIGHT,none,Q-value,70.8104,62.4773,136.2607,254.6902,183.8797,4270.0,3,88,4,58,50,44,2,1,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken; blue ghost near (RIGHT)"
+389,DOWN,stops,LEFT,LEFT,UP|RIGHT,0,2,0,0,UP,UP,RIGHT,none,Q-value,70.8104,62.4773,136.2607,254.6902,183.8797,4270.0,3,88,4,58,50,46,2,1,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken; blue ghost near (RIGHT)"
+390,DOWN,stops,LEFT,LEFT,UP|RIGHT,0,2,0,0,UP,UP,RIGHT,none,Q-value,70.8104,62.4773,136.2607,254.6902,183.8797,4270.0,3,88,4,58,50,43,2,1,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken; blue ghost near (RIGHT)"
+391,DOWN,stops,LEFT,LEFT,UP|RIGHT,0,2,0,0,UP,UP,RIGHT,none,Q-value,70.8104,62.4773,136.2607,254.6902,183.8797,4270.0,3,88,4,58,50,40,2,1,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken; blue ghost near (RIGHT)"
+392,RIGHT,RIGHT,LEFT,RIGHT,UP|RIGHT,0,0,0,0,UP,UP,RIGHT,none,Q-value,66.2388,207.6013,60.2313,89.9006,117.7007,4270.0,3,88,4,58,50,43,2,1,0,0,blue ghost near (RIGHT)
+393,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,RIGHT,none,Q-value,89.9006,367.8233,61.0512,89.9006,306.7721,4270.0,3,88,4,61,50,41,2,1,0,0,blue ghost near (RIGHT)
+394,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,RIGHT,none,Q-value,89.9006,367.8233,61.0512,89.9006,306.7721,4270.0,3,88,4,64,50,41,2,1,0,0,blue ghost near (RIGHT)
+395,DOWN,DOWN,RIGHT,RIGHT,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,LEFT,DOWN,none,Q-value,89.9006,57.2292,61.0512,346.8881,256.9876,4270.0,3,88,4,67,50,41,2,1,0,0,missed junction: turn not carried out and the way is gone (possibly sticky); blue ghost near (DOWN)
+396,LEFT,LEFT,RIGHT,LEFT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,LEFT,none,Q-value,89.9006,62.0542,149.0614,89.9006,59.1609,4270.0,3,88,4,70,50,41,2,1,0,0,moved towards a power pellet; blue ghost near (LEFT)
+397,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,RIGHT,LEFT,LEFT,none,Q-value,89.9006,61.361,238.1626,89.9006,176.8016,4270.0,3,88,4,71,50,43,2,1,0,0,moved towards a power pellet; blue ghost near (LEFT)
+398,DOWN,DOWN,LEFT,DOWN,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,LEFT,DOWN,none,Q-value,89.9006,60.078,56.3987,346.8881,256.9876,4270.0,3,88,4,68,50,46,2,1,0,0,blue ghost near (DOWN)
+399,RIGHT,RIGHT,DOWN,DOWN,RIGHT|LEFT|DOWN,0,2,0,0,DOWN,LEFT,DOWN,none,Q-value,66.6165,68.0517,66.369,66.4122,1.4352,4270.0,3,88,4,66,52,43,2,1,0,0,moved in a direction marked dangerous (2); turn delayed; blue ghost near (DOWN)
+400,RIGHT,RIGHT,DOWN,DOWN,RIGHT|LEFT|DOWN,0,2,0,0,DOWN,LEFT,DOWN,none,Q-value,66.6165,68.0517,66.369,66.4122,1.4352,4280.0,3,88,4,66,56,37,2,1,10,0,moved in a direction marked dangerous (2); missed junction: turn not carried out and the way is gone (possibly sticky); blue ghost near (DOWN)
+401,RIGHT,DOWN,DOWN,DOWN,UP|DOWN,2,0,0,0,DOWN,UP,DOWN,none,Q-value,64.9396,254.6902,254.6902,66.4122,189.7505,4280.0,3,87,4,66,60,30,3,1,0,0,"chose a wall, so she keeps going DOWN; danger registered elsewhere, none in the direction taken; blue ghost near (DOWN)"
+402,RIGHT,DOWN,DOWN,DOWN,UP|DOWN,2,0,0,0,DOWN,UP,DOWN,none,Q-value,64.9396,254.6902,254.6902,66.4122,189.7505,4280.0,3,87,4,66,63,27,3,1,0,0,"chose a wall, so she keeps going DOWN; danger registered elsewhere, none in the direction taken; blue ghost near (DOWN)"
+403,RIGHT,DOWN,DOWN,DOWN,UP|DOWN,2,0,0,0,DOWN,UP,DOWN,none,Q-value,64.9396,254.6902,254.6902,66.4122,189.7505,5890.0,3,87,4,66,66,21,3,1,1610,0,"chose a wall, so she keeps going DOWN; danger registered elsewhere, none in the direction taken; big gain (+1610 points); blue ghost near (DOWN)"
+404,LEFT,LEFT,DOWN,DOWN,UP|LEFT|DOWN,1,0,0,0,DOWN,LEFT,none,none,Q-value,22.7604,16.1649,27.4915,13.4997,4.7311,5890.0,3,86,4,66,70,23,3,0,0,0,"danger registered elsewhere, none in the direction taken; turn delayed; moved towards a power pellet"
+405,LEFT,LEFT,DOWN,LEFT,UP|LEFT|DOWN,1,0,0,0,DOWN,LEFT,none,none,Q-value,22.7604,16.1649,27.4915,13.4997,4.7311,5890.0,3,86,4,66,73,23,3,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+406,LEFT,LEFT,LEFT,LEFT,UP|LEFT|DOWN,1,0,0,0,DOWN,LEFT,none,none,Q-value,25.8424,21.3698,33.9551,22.4537,8.1127,5890.0,3,86,4,65,74,21,3,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+407,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,LEFT,none,none,Q-value,16.1649,22.7604,49.0923,16.1649,26.3319,5900.0,3,86,4,62,74,21,3,0,10,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+408,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,LEFT,none,none,Q-value,16.1649,22.7604,49.0923,16.1649,26.3319,5900.0,3,85,4,59,74,25,3,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+409,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,LEFT,none,none,Q-value,16.1649,22.7604,49.0923,16.1649,26.3319,5900.0,3,85,4,57,74,29,3,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+410,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,LEFT,none,none,Q-value,16.1649,22.7604,49.0923,16.1649,26.3319,5900.0,3,85,4,55,74,28,3,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+411,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,RIGHT,LEFT,none,none,Q-value,16.1649,27.3175,33.9551,16.1649,6.6376,5910.0,3,85,4,52,74,33,3,0,10,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+412,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,LEFT,none,none,Q-value,16.1649,22.7604,49.0923,16.1649,26.3319,5910.0,3,84,4,49,74,38,3,0,0,0,"danger registered elsewhere, none in the direction taken; moved towards a power pellet"
+413,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,none,Q-value,31.8943,32.0231,49.2501,31.8943,17.2271,5910.0,3,84,4,47,74,41,3,0,0,0,moved towards a power pellet
+414,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,none,Q-value,31.8943,32.0231,49.2501,31.8943,17.2271,5920.0,3,84,4,45,74,41,3,0,10,0,moved towards a power pellet
+415,UP,UP,LEFT,UP,UP|RIGHT|DOWN,0,0,0,0,UP,UP,none,none,Q-value,42.9989,32.0231,30.815,31.9531,10.9758,5920.0,3,83,4,42,74,42,3,0,0,0,moved towards a power pellet
+416,UP,UP,UP,UP,UP|RIGHT|DOWN,0,0,0,0,UP,UP,none,none,Q-value,49.2501,31.9531,31.8943,32.0231,17.2271,5920.0,3,83,4,42,71,43,3,0,0,0,moved towards a power pellet
+417,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,none,none,Q-value,49.2501,31.8943,31.8943,32.0231,17.2271,5920.0,3,83,4,42,68,48,4,0,0,0,moved towards a power pellet
+418,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,none,none,Q-value,49.2501,31.8943,31.8943,32.0231,17.2271,5930.0,3,83,4,42,64,52,4,0,10,0,moved towards a power pellet
+419,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,none,none,Q-value,49.2501,31.8943,31.8943,32.0231,17.2271,5930.0,3,82,4,42,60,48,4,0,0,0,moved towards a power pellet
+420,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,none,none,Q-value,49.2501,31.8943,31.8943,32.0231,17.2271,5930.0,3,82,4,42,57,48,4,0,0,0,moved towards a power pellet
+421,LEFT,LEFT,UP,UP,UP|LEFT|DOWN,0,0,0,0,UP,LEFT,none,none,Q-value,30.69,31.8943,38.2073,32.0231,6.1842,5940.0,3,82,4,42,54,54,4,0,10,0,turn delayed; moved towards a power pellet
+422,LEFT,LEFT,UP,LEFT,UP|LEFT|DOWN,0,0,0,0,UP,LEFT,none,none,Q-value,30.69,31.8943,38.2073,32.0231,6.1842,5940.0,3,81,4,42,50,54,4,0,0,0,moved towards a power pellet
+423,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,none,Q-value,31.8943,32.0231,49.2501,31.8943,17.2271,5940.0,3,81,4,40,50,53,4,0,0,0,moved towards a power pellet
+424,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,none,Q-value,31.8943,32.0231,49.2501,31.8943,17.2271,5950.0,3,81,4,38,50,52,4,0,10,0,moved towards a power pellet
+425,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,none,Q-value,31.8943,32.0231,49.2501,31.8943,17.2271,5950.0,3,80,4,35,50,52,4,0,0,0,moved towards a power pellet
+426,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,none,Q-value,31.8943,32.0231,49.2501,31.8943,17.2271,5950.0,3,80,4,33,50,51,4,0,0,0,moved towards a power pellet
+427,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,none,Q-value,31.8943,32.0231,49.2501,31.8943,17.2271,5950.0,3,80,4,31,50,51,4,0,0,0,moved towards a power pellet
+428,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,LEFT,none,none,Q-value,31.8943,32.0231,38.5351,32.2767,6.2584,5960.0,3,80,4,28,50,53,4,0,10,0,moved towards a power pellet
+429,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,LEFT,none,none,Q-value,31.8943,32.0231,38.5351,32.2767,6.2584,5960.0,3,79,4,25,50,54,4,0,0,0,moved towards a power pellet
+430,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,none,Q-value,31.8943,32.0231,49.2501,31.8943,17.2271,5960.0,3,79,4,23,50,53,4,0,0,0,moved towards a power pellet
+431,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,LEFT,none,none,Q-value,31.8943,32.0231,49.2501,31.8943,17.2271,5970.0,3,79,4,21,50,53,4,0,10,0,moved towards a power pellet
+432,UP,UP,LEFT,UP,UP|RIGHT,0,0,0,0,UP,UP,none,none,Q-value,42.9989,32.0231,30.815,31.8943,10.9758,5970.0,3,78,4,18,50,54,4,0,0,0,moved towards a power pellet
+433,UP,UP,UP,UP,UP|RIGHT,0,0,0,0,UP,UP,none,none,Q-value,49.2501,31.9531,31.8943,31.3748,17.2971,5970.0,3,78,4,18,48,54,4,0,0,0,moved towards a power pellet
+434,UP,UP,UP,UP,UP|RIGHT,0,0,0,0,UP,UP,none,none,Q-value,49.2501,31.9531,31.8943,31.3748,17.2971,5970.0,3,78,4,18,45,54,4,0,0,0,moved towards a power pellet
+435,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,none,none,Q-value,49.2501,31.8943,31.8943,32.0231,17.2271,5980.0,3,78,4,18,41,56,4,0,10,0,moved towards a power pellet
+436,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,none,none,Q-value,49.2501,31.8943,31.8943,32.0231,17.2271,5980.0,3,77,4,18,37,59,4,0,0,0,moved towards a power pellet
+437,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,none,none,Q-value,49.2501,31.8943,31.8943,32.0231,17.2271,5980.0,3,77,4,18,34,60,4,0,0,0,moved towards a power pellet
+438,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,none,none,Q-value,49.2501,31.8943,31.8943,32.0231,17.2271,5980.0,3,77,4,18,31,60,4,0,0,0,moved towards a power pellet
+439,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,none,none,Q-value,49.2501,31.8943,31.8943,32.0231,17.2271,5990.0,3,77,4,18,27,62,4,0,10,0,moved towards a power pellet
+440,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,none,none,Q-value,49.2501,31.8943,31.8943,32.0231,17.2271,5990.0,3,76,4,18,23,63,4,0,0,0,moved towards a power pellet
+441,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,none,none,Q-value,49.2501,31.8943,31.8943,32.0231,17.2271,5990.0,3,76,4,18,20,63,4,0,0,0,moved towards a power pellet
+442,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,UP,none,none,Q-value,49.2501,31.8943,31.8943,32.0231,17.2271,6040.0,3,76,4,18,17,62,4,0,50,0,moved towards a power pellet
+443,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,none,UP,none,Q-value,367.8233,89.9006,89.9006,60.078,307.7453,6040.0,3,76,4,18,13,-1,0,4,0,0,blue ghost near (UP)
+444,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,none,UP,none,Q-value,367.8233,89.9006,89.9006,60.078,307.7453,6040.0,3,76,4,18,9,-1,0,4,0,0,blue ghost near (UP)
+445,RIGHT,RIGHT,UP,RIGHT,RIGHT|DOWN,0,0,0,0,RIGHT,none,RIGHT,none,Q-value,60.2313,346.8881,89.9006,60.078,256.9876,6050.0,3,76,4,18,5,-1,0,4,10,0,blue ghost near (RIGHT)
+446,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|DOWN,0,0,0,0,RIGHT,none,RIGHT,none,Q-value,89.9006,367.8233,58.5287,74.6471,293.1762,6050.0,3,75,4,19,2,-1,0,4,0,0,blue ghost near (RIGHT)
+447,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,none,RIGHT,none,Q-value,89.9006,367.8233,60.078,89.9006,307.7453,6050.0,3,75,4,21,2,-1,0,4,0,0,blue ghost near (RIGHT)
+448,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,none,RIGHT,none,Q-value,89.9006,367.8233,60.078,89.9006,307.7453,6060.0,3,75,4,23,2,-1,0,4,10,0,blue ghost near (RIGHT)
+449,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,none,RIGHT,none,Q-value,89.9006,367.8233,60.078,89.9006,307.7453,6060.0,3,74,4,26,2,-1,0,4,0,0,blue ghost near (RIGHT)
+450,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,none,RIGHT,none,Q-value,89.9006,367.8233,60.078,89.9006,307.7453,6060.0,3,74,4,28,2,-1,0,4,0,0,blue ghost near (RIGHT)
+451,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,none,RIGHT,none,Q-value,89.9006,367.8233,60.078,89.9006,307.7453,6070.0,3,74,4,30,2,-1,0,4,10,0,blue ghost near (RIGHT)
+452,DOWN,DOWN,RIGHT,DOWN,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,none,DOWN,none,Q-value,89.9006,57.2292,60.078,346.8881,256.9876,6070.0,3,73,4,33,2,-1,0,4,0,0,blue ghost near (DOWN)
+453,DOWN,DOWN,DOWN,DOWN,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,none,DOWN,none,Q-value,58.5287,74.6471,74.6471,367.8233,293.1762,6070.0,3,73,4,34,4,-1,0,4,0,0,blue ghost near (DOWN)
+454,DOWN,DOWN,DOWN,DOWN,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,none,DOWN,none,Q-value,58.5287,74.6471,74.6471,367.8233,293.1762,6080.0,3,73,4,34,7,-1,0,4,10,0,blue ghost near (DOWN)
+455,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,none,DOWN,none,Q-value,60.078,89.9006,89.9006,367.8233,307.7453,6080.0,3,72,4,34,11,-1,0,4,0,0,blue ghost near (DOWN)
+456,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,none,DOWN,none,Q-value,60.078,89.9006,89.9006,367.8233,307.7453,6080.0,3,72,4,34,14,-1,0,4,0,0,blue ghost near (DOWN)
+457,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,none,DOWN,none,Q-value,60.078,89.9006,89.9006,367.8233,307.7453,6080.0,3,72,4,34,17,-1,0,4,0,0,blue ghost near (DOWN)
+458,RIGHT,RIGHT,DOWN,DOWN,UP|RIGHT,0,0,0,0,RIGHT,none,RIGHT,none,Q-value,60.078,346.8881,89.9006,60.2313,256.9876,6090.0,3,72,4,34,21,-1,0,4,10,0,turn delayed; blue ghost near (RIGHT)
+459,RIGHT,RIGHT,DOWN,RIGHT,UP|RIGHT,0,0,0,0,RIGHT,none,RIGHT,none,Q-value,60.078,346.8881,89.9006,60.2313,256.9876,6090.0,3,71,4,34,25,-1,0,4,0,0,blue ghost near (RIGHT)
+460,RIGHT,RIGHT,RIGHT,RIGHT,UP|RIGHT,0,0,0,0,RIGHT,none,RIGHT,none,Q-value,74.6471,367.8233,58.5287,89.9006,293.1762,6090.0,3,71,4,35,26,-1,0,4,0,0,blue ghost near (RIGHT)
+461,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,none,RIGHT,none,Q-value,89.9006,367.8233,60.078,89.9006,307.7453,6100.0,3,71,4,37,26,-1,0,4,10,0,blue ghost near (RIGHT)
+462,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,none,RIGHT,none,Q-value,89.9006,367.8233,60.078,89.9006,307.7453,6100.0,3,70,4,40,26,-1,0,4,0,0,blue ghost near (RIGHT)
+463,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,none,RIGHT,none,Q-value,89.9006,348.3216,60.078,94.4457,253.8759,6100.0,3,70,4,42,26,-1,0,4,0,0,blue ghost near (RIGHT)
+464,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,none,RIGHT,none,Q-value,89.9006,348.3216,60.078,94.4457,253.8759,6100.0,3,70,4,44,26,-1,0,4,0,0,blue ghost near (RIGHT)
+465,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,none,RIGHT,none,Q-value,89.9006,367.8233,60.078,89.9006,307.7453,6110.0,3,70,4,47,26,-1,0,4,10,0,blue ghost near (RIGHT)
+466,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,none,RIGHT,none,Q-value,89.9006,367.8233,60.078,89.9006,307.7453,6110.0,3,69,4,50,26,-1,0,4,0,0,blue ghost near (RIGHT)
+467,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,none,RIGHT,none,Q-value,89.9006,367.8233,60.078,89.9006,307.7453,6110.0,3,69,4,52,26,-1,0,4,0,0,blue ghost near (RIGHT)
+468,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,none,RIGHT,none,Q-value,89.9006,367.8233,60.078,89.9006,307.7453,6120.0,3,69,4,54,26,-1,0,4,10,0,blue ghost near (RIGHT)
+469,DOWN,DOWN,RIGHT,DOWN,UP|LEFT|DOWN,0,0,0,0,UP,none,DOWN,none,Q-value,94.4457,60.2313,60.078,256.0819,161.6362,6120.0,3,68,4,57,26,-1,0,4,0,0,blue ghost near (DOWN)
+470,DOWN,DOWN,DOWN,DOWN,UP|LEFT|DOWN,0,0,0,0,UP,none,DOWN,none,Q-value,61.361,89.9006,74.6471,348.3216,273.6745,6120.0,3,68,4,58,28,-1,0,4,0,0,blue ghost near (DOWN)
+471,DOWN,DOWN,DOWN,DOWN,UP|LEFT|DOWN,0,0,0,0,UP,none,DOWN,none,Q-value,61.361,89.9006,74.6471,348.3216,273.6745,6130.0,3,68,4,58,31,-1,0,4,10,0,blue ghost near (DOWN)
+472,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,UP,none,DOWN,none,Q-value,61.361,89.9006,89.9006,348.3216,286.9607,6130.0,3,67,4,58,35,-1,0,4,0,0,blue ghost near (DOWN)
+473,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,UP,none,DOWN,none,Q-value,61.361,89.9006,89.9006,348.3216,286.9607,6130.0,3,67,4,58,38,-1,0,4,0,0,blue ghost near (DOWN)
+474,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,UP,none,DOWN,none,Q-value,61.361,89.9006,89.9006,348.3216,286.9607,6130.0,3,67,4,58,41,-1,0,4,0,0,blue ghost near (DOWN)
+475,RIGHT,RIGHT,DOWN,DOWN,UP|RIGHT,0,0,0,0,UP,none,RIGHT,none,Q-value,61.361,256.0819,89.9006,60.2313,166.1813,6130.0,3,67,4,58,45,-1,0,4,0,0,turn delayed; blue ghost near (RIGHT)
+476,RIGHT,RIGHT,DOWN,RIGHT,UP|RIGHT,0,0,0,0,UP,none,RIGHT,none,Q-value,61.361,256.0819,89.9006,60.2313,166.1813,6130.0,3,67,4,58,49,-1,0,4,0,0,blue ghost near (RIGHT)
+477,RIGHT,RIGHT,RIGHT,RIGHT,UP|RIGHT,0,0,0,0,UP,none,RIGHT,none,Q-value,94.4457,348.3216,58.5287,89.9006,253.8759,6130.0,3,67,4,60,50,-1,0,4,0,0,blue ghost near (RIGHT)
+478,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,none,RIGHT,none,Q-value,89.9006,367.8233,60.078,89.9006,307.7453,6130.0,3,67,4,63,50,-1,0,4,0,0,blue ghost near (RIGHT)
+479,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT|DOWN,0,0,0,0,RIGHT,none,RIGHT,none,Q-value,89.9006,367.8233,60.078,74.6471,293.1762,6130.0,3,67,4,66,50,-1,0,4,0,0,blue ghost near (RIGHT)
+480,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,none,RIGHT,none,Q-value,89.9006,367.8233,60.078,89.9006,307.7453,6130.0,3,67,4,69,50,-1,0,4,0,0,blue ghost near (RIGHT)
+481,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,none,RIGHT,none,Q-value,89.9006,367.8233,60.078,89.9006,307.7453,6130.0,3,67,4,72,50,-1,0,4,0,0,blue ghost near (RIGHT)
+482,RIGHT,RIGHT,RIGHT,RIGHT,UP|RIGHT|LEFT,0,0,0,0,UP,none,RIGHT,none,Q-value,94.4457,348.3216,60.078,89.9006,253.8759,6330.0,3,67,4,75,50,-1,0,4,200,0,big gain (+200 points); blue ghost near (RIGHT)
+483,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,none,RIGHT,none,Q-value,89.9006,348.3216,61.361,89.9006,286.9607,6330.0,3,67,4,77,50,-1,0,3,0,0,blue ghost near (RIGHT)
+484,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,none,RIGHT,none,Q-value,89.9006,348.3216,61.361,89.9006,286.9607,6730.0,3,67,4,80,50,-1,0,3,400,0,big gain (+400 points); blue ghost near (RIGHT)
+485,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,none,RIGHT,none,Q-value,89.9006,348.3216,61.361,89.9006,286.9607,6730.0,3,67,4,83,50,-1,0,2,0,0,blue ghost near (RIGHT)
+486,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,none,RIGHT,none,Q-value,89.9006,348.3216,61.361,89.9006,286.9607,6730.0,3,67,4,86,50,-1,0,2,0,0,blue ghost near (RIGHT)
+487,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,none,RIGHT,none,Q-value,89.9006,367.8233,60.078,89.9006,307.7453,6730.0,3,67,4,89,50,-1,0,2,0,0,blue ghost near (RIGHT)
+488,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,none,RIGHT,none,Q-value,89.9006,367.8233,60.078,89.9006,307.7453,6730.0,3,67,4,92,50,-1,0,2,0,0,blue ghost near (RIGHT)
+489,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,none,RIGHT,none,Q-value,89.9006,367.8233,60.078,89.9006,307.7453,6730.0,3,67,4,95,50,-1,0,2,0,0,blue ghost near (RIGHT)
+490,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,none,RIGHT,none,Q-value,89.9006,367.8233,60.078,89.9006,307.7453,6730.0,3,67,4,98,50,-1,0,2,0,0,blue ghost near (RIGHT)
+491,RIGHT,RIGHT,RIGHT,RIGHT,UP|RIGHT|LEFT,0,0,0,0,UP,none,RIGHT,none,Q-value,94.4457,348.3216,60.078,89.9006,253.8759,6730.0,3,67,4,101,50,-1,0,2,0,0,blue ghost near (RIGHT)
+492,RIGHT,RIGHT,RIGHT,RIGHT,UP|RIGHT|LEFT,0,0,0,0,UP,none,RIGHT,none,Q-value,94.4457,348.3216,60.078,89.9006,253.8759,6730.0,3,67,4,104,50,-1,0,2,0,0,blue ghost near (RIGHT)
+493,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,none,RIGHT,none,Q-value,89.9006,348.3216,61.361,89.9006,286.9607,6730.0,3,67,4,107,50,-1,0,2,0,0,blue ghost near (RIGHT)
+494,DOWN,DOWN,RIGHT,DOWN,RIGHT|LEFT|DOWN,0,0,0,0,LEFT,none,DOWN,none,Q-value,89.9006,57.2292,61.361,256.0819,166.1813,6730.0,3,67,4,110,50,-1,0,2,0,0,blue ghost near (DOWN)
+495,DOWN,DOWN,DOWN,DOWN,RIGHT|LEFT|DOWN,0,0,0,0,LEFT,none,DOWN,none,Q-value,58.5287,74.6471,94.4457,348.3216,253.8759,7530.0,3,67,4,110,54,-1,0,2,800,0,big gain (+800 points); score crossed the success threshold (7530 points); blue ghost near (DOWN)
+496,UP,UP,DOWN,UP,UP|DOWN,0,0,0,0,UP,none,UP,none,Q-value,166.6484,89.9006,89.9006,57.2292,76.7479,7530.0,3,67,4,110,58,-1,0,1,0,0,blue ghost near (UP)
+497,DOWN,DOWN,UP,DOWN,RIGHT|LEFT|DOWN,0,0,0,0,LEFT,none,DOWN,none,Q-value,60.2313,74.6471,94.4457,207.6013,113.1556,7530.0,3,67,4,110,54,-1,0,1,0,0,blue ghost near (DOWN)
+498,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,UP,none,DOWN,none,Q-value,61.361,89.9006,89.9006,348.3216,286.9607,7530.0,3,67,4,110,58,-1,0,1,0,0,blue ghost near (DOWN)
+499,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,UP,none,DOWN,none,Q-value,61.361,89.9006,89.9006,348.3216,286.9607,7530.0,3,67,4,110,62,-1,0,1,0,0,blue ghost near (DOWN)
+500,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,UP,none,DOWN,none,Q-value,61.361,89.9006,89.9006,348.3216,286.9607,7530.0,3,67,4,110,66,-1,0,1,0,0,blue ghost near (DOWN)
+501,RIGHT,RIGHT,DOWN,DOWN,UP|RIGHT|DOWN,0,0,0,0,UP,none,RIGHT,none,Q-value,61.361,256.0819,89.9006,57.2292,166.1813,9130.0,3,67,4,110,70,-1,0,1,1600,0,turn delayed; big gain (+1600 points); blue ghost near (RIGHT)
+502,RIGHT,RIGHT,DOWN,RIGHT,UP|RIGHT|DOWN,0,0,0,0,UP,none,none,none,Q-value,30.7477,31.9531,31.8943,31.8258,0.0587,9130.0,3,67,4,110,72,-1,0,0,0,0,uncertain decision
+503,UP,UP,RIGHT,RIGHT,UP|RIGHT|DOWN,0,0,0,0,UP,none,none,none,Q-value,32.2767,31.8258,31.3748,31.9531,0.3237,9130.0,3,67,4,111,74,-1,0,0,0,0,missed junction: turn not carried out and the way is gone (possibly sticky)
+504,DOWN,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,31.8943,31.8258,30.7477,31.8943,1.1466,9130.0,3,67,4,114,74,-1,0,0,0,0,"chose a wall, so she keeps going RIGHT"
+505,LEFT,LEFT,RIGHT,LEFT,RIGHT|LEFT,0,0,0,0,RIGHT,none,none,none,Q-value,31.8943,30.69,32.0231,31.8943,0.1287,9130.0,3,67,4,117,74,-1,0,0,0,0,uncertain decision
+506,RIGHT,RIGHT,LEFT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,31.8943,32.0231,30.69,31.8943,0.1287,9130.0,3,67,4,114,74,-1,0,0,0,0,uncertain decision
+507,LEFT,LEFT,RIGHT,LEFT,RIGHT|LEFT,0,0,0,0,RIGHT,none,none,none,Q-value,31.8943,30.69,32.0231,31.8943,0.1287,9130.0,3,67,4,117,74,-1,0,0,0,0,uncertain decision
+508,UP,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,RIGHT,none,none,none,Q-value,31.8943,30.7477,31.8258,31.8943,1.1466,9130.0,3,67,4,118,74,-1,0,0,0,0,"chose a wall, so she keeps going LEFT"
+509,RIGHT,RIGHT,LEFT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,31.8943,32.0231,30.69,31.8943,0.1287,9130.0,3,67,4,115,74,-1,0,0,0,0,uncertain decision
+510,LEFT,LEFT,RIGHT,LEFT,RIGHT|LEFT,0,0,1,0,RIGHT,none,none,none,Q-value,16.1649,13.4997,22.7604,16.1649,6.5956,9130.0,3,67,4,118,74,53,1,0,0,0,moved in a direction marked dangerous (1)
+511,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,1,0,LEFT,none,none,none,Q-value,16.1649,15.8328,22.821,16.1649,6.9883,9130.0,3,67,4,115,74,47,1,0,0,0,moved in a direction marked dangerous (1)
+512,UP,UP,LEFT,UP,UP|RIGHT|DOWN,1,0,0,0,UP,none,none,none,Q-value,35.3843,15.8328,22.4933,21.6914,12.8909,9130.0,3,67,4,112,74,42,1,0,0,0,moved in a direction marked dangerous (1)
+513,UP,UP,UP,UP,UP|RIGHT|DOWN,1,0,0,0,UP,none,none,none,Q-value,22.821,21.6914,16.1649,15.8328,1.1296,9130.0,3,67,4,110,72,35,1,0,0,0,moved in a direction marked dangerous (1)
+514,UP,UP,UP,UP,UP|DOWN,2,0,0,0,UP,none,none,none,Q-value,22.2201,16.1649,16.1649,15.8328,6.3874,9130.0,3,67,4,110,68,29,1,0,0,0,moved in a direction marked dangerous (2)
+515,UP,UP,UP,UP,UP|DOWN,2,0,0,0,UP,none,none,none,Q-value,22.2201,16.1649,16.1649,15.8328,6.3874,9130.0,3,67,4,110,64,22,2,0,0,0,moved in a direction marked dangerous (2)
+516,UP,UP,UP,UP,UP|DOWN,2,0,0,0,UP,none,none,none,Q-value,22.2201,16.1649,16.1649,15.8328,6.3874,9130.0,3,67,4,110,60,27,2,0,0,0,moved in a direction marked dangerous (2)
+517,UP,stops,UP,UP,RIGHT|LEFT|DOWN,0,0,2,0,LEFT,none,none,none,Q-value,22.4933,21.6914,18.9922,15.8328,0.8019,9130.0,3,67,4,110,56,24,2,0,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken"
+518,UP,stops,UP,UP,RIGHT|LEFT|DOWN,0,0,2,0,LEFT,none,none,none,Q-value,22.4933,21.6914,18.9922,15.8328,0.8019,9130.0,3,67,4,110,52,30,2,0,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken"
+519,UP,stops,UP,UP,RIGHT|LEFT|DOWN,0,0,2,0,LEFT,none,none,none,Q-value,22.4933,21.6914,18.9922,15.8328,0.8019,9130.0,3,67,4,110,50,35,2,0,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken"
+520,UP,stops,UP,UP,RIGHT|LEFT|DOWN,0,0,2,0,LEFT,none,none,none,Q-value,22.4933,21.6914,18.9922,15.8328,0.8019,9130.0,3,67,4,110,50,37,2,0,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken"
+521,UP,stops,UP,UP,RIGHT|LEFT|DOWN,0,0,2,0,LEFT,none,none,none,Q-value,22.4933,21.6914,18.9922,15.8328,0.8019,9130.0,3,67,4,110,50,40,2,0,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken"
+522,UP,stops,UP,UP,RIGHT|LEFT|DOWN,0,0,2,0,LEFT,none,none,none,Q-value,22.4933,21.6914,18.9922,15.8328,0.8019,9130.0,3,67,4,110,50,42,2,0,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken"
+523,LEFT,LEFT,UP,LEFT,RIGHT|LEFT|DOWN,0,0,0,0,LEFT,none,none,none,Q-value,30.815,31.9531,32.2767,32.0231,0.2537,9130.0,3,67,4,110,50,46,2,0,0,0,
+524,RIGHT,RIGHT,LEFT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,31.8943,32.0231,30.69,31.8943,0.1287,9130.0,3,67,4,107,50,46,2,0,0,0,uncertain decision
+525,DOWN,DOWN,RIGHT,RIGHT,RIGHT|LEFT|DOWN,0,0,0,0,LEFT,none,none,none,Q-value,31.8943,31.8258,30.7477,31.9531,0.0587,9130.0,3,67,4,110,50,46,2,0,0,0,uncertain decision; missed junction: turn not carried out and the way is gone (possibly sticky)
+526,UP,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,31.8943,31.8258,30.7477,31.8943,1.1466,9130.0,3,67,4,113,50,45,2,0,0,0,"chose a wall, so she keeps going RIGHT"
+527,DOWN,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,31.8943,31.8258,30.7477,31.8943,1.1466,9130.0,3,67,4,116,50,44,2,0,0,0,"chose a wall, so she keeps going RIGHT"
+528,UP,UP,RIGHT,UP,UP|LEFT,0,0,0,0,UP,none,none,none,Q-value,32.2767,30.815,32.0231,31.8943,0.2537,9130.0,3,67,4,118,50,43,2,0,0,0,
+529,LEFT,LEFT,UP,UP,UP|LEFT,0,0,2,0,UP,none,none,none,Q-value,13.4997,16.1649,21.6939,21.3698,0.324,9130.0,3,67,4,118,46,45,2,0,0,0,moved in a direction marked dangerous (2); missed junction: turn not carried out and the way is gone (possibly sticky)
+530,DOWN,DOWN,UP,DOWN,UP|DOWN,0,0,0,1,UP,none,none,none,Q-value,13.4997,16.1649,16.1649,22.7604,6.5956,9130.0,3,67,4,118,42,51,2,0,0,0,moved in a direction marked dangerous (1)
+531,DOWN,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,1,UP,none,none,none,Q-value,16.5754,16.1649,16.1649,21.6869,5.1115,9130.0,3,67,4,118,42,53,2,0,0,0,moved in a direction marked dangerous (1)
+532,LEFT,LEFT,DOWN,DOWN,UP|LEFT,0,0,1,0,UP,none,none,none,Q-value,16.5754,16.1649,25.8424,22.4933,3.3491,9130.0,3,67,4,118,46,46,2,0,0,0,moved in a direction marked dangerous (1); turn delayed
+533,LEFT,LEFT,DOWN,LEFT,UP|LEFT,0,0,1,0,UP,none,none,none,Q-value,16.5754,16.1649,25.8424,22.4933,3.3491,9130.0,3,67,4,118,50,38,2,0,0,0,moved in a direction marked dangerous (1)
+534,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,2,0,LEFT,none,none,none,Q-value,16.1649,15.8328,22.2201,16.1649,6.3874,9130.0,3,67,4,115,50,31,2,0,0,0,moved in a direction marked dangerous (2)
+535,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT|DOWN,0,0,2,0,LEFT,none,none,none,Q-value,16.1649,15.8328,22.2201,21.6914,0.5287,9130.0,3,67,4,112,50,24,2,0,0,0,moved in a direction marked dangerous (2)
+536,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT|DOWN,0,0,2,0,LEFT,none,none,none,Q-value,16.1649,15.8328,22.2201,21.6914,0.5287,9130.0,3,67,4,109,50,23,2,0,0,0,moved in a direction marked dangerous (2)
+537,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,2,0,LEFT,none,none,none,Q-value,16.1649,15.8328,22.2201,16.1649,6.3874,9130.0,3,67,4,106,50,23,2,0,0,0,moved in a direction marked dangerous (2)
+538,UP,UP,LEFT,UP,UP|RIGHT|LEFT,0,0,2,0,UP,none,none,none,Q-value,22.4537,15.8328,12.5809,16.1649,6.2888,9130.0,3,67,4,103,50,22,2,0,0,0,"danger registered elsewhere, none in the direction taken"
+539,LEFT,LEFT,UP,UP,UP|RIGHT|LEFT,0,0,2,0,UP,none,none,none,Q-value,13.4997,21.6914,21.6939,21.3698,0.0025,9130.0,3,67,4,102,47,19,3,0,0,0,moved in a direction marked dangerous (2); uncertain decision; missed junction: turn not carried out and the way is gone (possibly sticky)
+540,DOWN,DOWN,UP,DOWN,UP|DOWN,0,0,0,2,UP,none,none,none,Q-value,13.4997,16.1649,16.1649,20.3441,4.1792,9130.0,3,67,4,102,43,22,4,0,0,0,moved in a direction marked dangerous (2)
+541,DOWN,stops,DOWN,DOWN,UP|RIGHT|LEFT,0,0,2,0,UP,none,none,none,Q-value,16.5754,21.6914,21.6939,22.4933,0.7994,9130.0,3,67,4,102,47,20,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken"
+542,DOWN,stops,DOWN,DOWN,UP|RIGHT|LEFT,0,0,2,0,UP,none,none,none,Q-value,16.5754,21.6914,21.6939,22.4933,0.7994,9130.0,3,67,4,102,50,19,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken"
+543,DOWN,stops,DOWN,DOWN,UP|RIGHT|LEFT,0,0,2,0,UP,none,none,none,Q-value,16.5754,21.6914,21.6939,22.4933,0.7994,9130.0,3,67,4,102,50,21,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken"
+544,DOWN,stops,DOWN,DOWN,UP|RIGHT|LEFT,0,0,2,0,UP,none,none,none,Q-value,16.5754,21.6914,21.6939,22.4933,0.7994,9130.0,3,67,4,102,50,23,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken"
+545,DOWN,stops,DOWN,DOWN,UP|RIGHT|LEFT,0,0,2,0,UP,none,none,none,Q-value,16.5754,21.6914,21.6939,22.4933,0.7994,9130.0,3,67,4,102,50,25,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken"
+546,DOWN,stops,DOWN,DOWN,UP|RIGHT|LEFT,0,0,2,0,UP,none,none,none,Q-value,16.5754,21.6914,21.6939,22.4933,0.7994,9130.0,3,67,4,102,50,26,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken"
+547,DOWN,stops,DOWN,DOWN,UP|RIGHT|LEFT,0,0,2,0,UP,none,none,none,Q-value,16.5754,21.6914,21.6939,22.4933,0.7994,9130.0,3,67,4,102,50,28,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken"
+548,DOWN,stops,DOWN,DOWN,UP|RIGHT|LEFT,0,0,2,0,UP,none,none,none,Q-value,16.5754,21.6914,21.6939,22.4933,0.7994,9130.0,3,67,4,102,50,30,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken"
+549,DOWN,stops,DOWN,DOWN,UP|RIGHT|LEFT,0,0,2,0,UP,none,none,none,Q-value,16.5754,21.6914,21.6939,22.4933,0.7994,9130.0,3,67,4,102,50,33,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken"
+550,DOWN,stops,DOWN,DOWN,UP|RIGHT|LEFT,0,0,2,0,UP,none,none,none,Q-value,16.5754,21.6914,21.6939,22.4933,0.7994,9130.0,3,67,4,102,50,36,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken"
+551,LEFT,LEFT,DOWN,LEFT,UP|RIGHT|LEFT,0,0,1,0,UP,none,none,none,Q-value,16.5754,21.6914,25.8424,22.4933,3.3491,9130.0,3,67,4,102,50,34,4,0,0,0,moved in a direction marked dangerous (1)
+552,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,1,0,RIGHT,none,none,none,Q-value,16.1649,16.5754,21.6869,16.1649,5.1115,9130.0,3,67,4,99,50,29,4,0,0,0,moved in a direction marked dangerous (1)
+553,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,1,0,RIGHT,none,none,none,Q-value,16.1649,16.5754,21.6869,16.1649,5.1115,9130.0,3,67,4,96,50,23,4,0,0,0,moved in a direction marked dangerous (1)
+554,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,1,0,RIGHT,none,none,none,Q-value,16.1649,16.5754,21.6869,16.1649,5.1115,9130.0,3,67,4,93,50,21,4,0,0,0,moved in a direction marked dangerous (1)
+555,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,2,1,0,RIGHT,none,none,none,Q-value,16.1649,13.6331,21.6869,16.1649,8.0539,9130.0,3,67,4,90,50,21,4,0,0,0,moved in a direction marked dangerous (1)
+556,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,2,1,0,LEFT,none,none,none,Q-value,16.1649,20.3441,22.821,16.1649,2.477,9130.0,3,67,4,87,50,22,4,0,0,0,moved in a direction marked dangerous (1)
+557,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,2,1,0,LEFT,none,none,none,Q-value,16.1649,20.3441,22.821,16.1649,2.477,9130.0,3,67,4,84,50,22,4,0,0,0,moved in a direction marked dangerous (1)
+558,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,2,1,0,LEFT,none,none,none,Q-value,16.1649,20.3441,22.821,16.1649,2.477,9130.0,3,67,4,81,50,23,4,0,0,0,moved in a direction marked dangerous (1)
+559,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,2,1,0,LEFT,none,none,none,Q-value,16.1649,20.3441,22.821,16.1649,2.477,9130.0,3,67,4,78,50,22,4,0,0,0,moved in a direction marked dangerous (1)
+560,UP,UP,LEFT,UP,UP|RIGHT|LEFT,0,2,1,0,UP,none,none,none,Q-value,22.4537,20.3441,21.6869,16.1649,0.7667,9130.0,3,67,4,75,50,24,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+561,LEFT,LEFT,UP,UP,UP|RIGHT|LEFT,0,2,1,0,UP,none,none,none,Q-value,13.4997,21.6939,25.8424,21.3698,4.1486,9130.0,3,67,4,74,47,32,4,0,0,0,moved in a direction marked dangerous (1); missed junction: turn not carried out and the way is gone (possibly sticky)
+562,DOWN,DOWN,UP,DOWN,UP|DOWN,0,0,0,2,UP,none,none,none,Q-value,13.4997,16.1649,16.1649,20.3441,4.1792,9130.0,3,67,4,74,43,37,4,0,0,0,moved in a direction marked dangerous (2)
+563,DOWN,stops,DOWN,DOWN,UP|RIGHT|LEFT,0,2,0,0,UP,none,none,none,Q-value,16.5754,21.6939,21.6914,22.4933,0.7994,9130.0,3,67,4,74,47,30,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken"
+564,DOWN,stops,DOWN,DOWN,UP|RIGHT|LEFT,0,2,0,0,UP,none,none,none,Q-value,16.5754,21.6939,21.6914,22.4933,0.7994,9130.0,3,67,4,74,50,23,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken"
+565,DOWN,stops,DOWN,DOWN,UP|RIGHT|LEFT,0,2,0,0,UP,none,none,none,Q-value,16.5754,21.6939,21.6914,22.4933,0.7994,9130.0,3,67,4,74,50,20,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken"
+566,DOWN,stops,DOWN,DOWN,UP|RIGHT|LEFT,0,2,0,0,UP,none,none,none,Q-value,16.5754,21.6939,21.6914,22.4933,0.7994,9130.0,3,67,4,74,50,17,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken"
+567,DOWN,stops,DOWN,DOWN,UP|RIGHT|LEFT,0,2,0,0,UP,none,none,none,Q-value,16.5754,21.6939,21.6914,22.4933,0.7994,9130.0,3,67,4,74,50,14,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken"
+568,DOWN,stops,DOWN,DOWN,UP|RIGHT|LEFT,0,2,0,0,UP,none,none,none,Q-value,16.5754,21.6939,21.6914,22.4933,0.7994,9130.0,3,67,4,74,50,11,4,0,0,0,"before life lost at t=572; chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken"
+569,DOWN,stops,DOWN,DOWN,UP|RIGHT|LEFT,0,2,0,0,UP,none,none,none,Q-value,16.5754,21.6939,21.6914,22.4933,0.7994,9130.0,3,67,4,74,50,9,4,0,0,0,"before life lost at t=572; chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken"
+570,DOWN,stops,DOWN,DOWN,UP|RIGHT|LEFT,0,2,0,0,UP,none,none,none,Q-value,16.5754,21.6939,21.6914,22.4933,0.7994,9130.0,3,67,4,74,50,8,4,0,0,0,"before life lost at t=572; chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken"
+571,DOWN,stops,DOWN,DOWN,UP|RIGHT|LEFT,0,2,0,0,UP,none,none,none,Q-value,16.5754,21.6939,21.6914,22.4933,0.7994,9130.0,3,67,4,74,50,7,4,0,0,0,"before life lost at t=572; chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken"
+572,DOWN,stops,DOWN,LEFT,UP|RIGHT|LEFT,0,2,0,0,UP,none,none,none,Q-value,16.5754,21.6939,21.6914,22.4933,0.7994,9130.0,3,67,4,74,50,4,4,0,0,1,"before life lost at t=572; life lost in this decision; chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken"
+573,DOWN,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,24.4661,17.3394,15.1554,24.4661,7.1267,9130.0,2,67,4,88,98,18,4,0,0,0,"chose a wall, so she keeps going LEFT; dangerous ghost 18 px away but no danger registered"
+574,DOWN,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,24.4661,17.3394,15.1554,24.4661,7.1267,9130.0,2,67,4,85,98,24,4,0,0,0,"chose a wall, so she keeps going LEFT; dangerous ghost 24 px away but no danger registered"
+575,DOWN,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,24.4661,17.3394,15.1554,24.4661,7.1267,9130.0,2,67,4,82,98,29,4,0,0,0,"chose a wall, so she keeps going LEFT"
+576,DOWN,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,24.4661,17.3394,15.1554,24.4661,7.1267,9130.0,2,67,4,79,98,35,4,0,0,0,"chose a wall, so she keeps going LEFT"
+577,UP,LEFT,LEFT,LEFT,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,none,none,none,Q-value,24.4661,17.3394,16.81,24.288,0.1782,9130.0,2,67,4,76,98,39,4,0,0,0,"chose a wall, so she keeps going LEFT; uncertain decision"
+578,UP,LEFT,LEFT,LEFT,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,none,none,none,Q-value,24.4661,17.3394,16.81,24.288,0.1782,9130.0,2,67,4,73,98,45,4,0,0,0,"chose a wall, so she keeps going LEFT; uncertain decision"
+579,DOWN,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,RIGHT,none,none,none,Q-value,24.4661,17.5042,16.81,24.4661,6.9619,9130.0,2,67,4,70,98,50,4,0,0,0,"chose a wall, so she keeps going LEFT"
+580,RIGHT,RIGHT,LEFT,RIGHT,UP|RIGHT|LEFT,1,0,0,0,UP,none,none,none,Q-value,5.2761,10.1085,3.5984,9.6079,0.5006,9130.0,2,67,4,67,98,56,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+581,DOWN,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,none,none,none,Q-value,24.4661,15.1554,17.3394,24.4661,7.1267,9130.0,2,67,4,70,98,51,4,0,0,0,"chose a wall, so she keeps going RIGHT"
+582,UP,RIGHT,RIGHT,RIGHT,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,none,none,none,Q-value,24.4661,16.81,17.3394,24.288,0.1782,9130.0,2,67,4,73,98,45,4,0,0,0,"chose a wall, so she keeps going RIGHT; uncertain decision"
+583,UP,RIGHT,RIGHT,RIGHT,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,none,none,none,Q-value,24.4661,16.81,17.3394,24.288,0.1782,9130.0,2,67,4,76,98,39,4,0,0,0,"chose a wall, so she keeps going RIGHT; uncertain decision"
+584,DOWN,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,24.4661,16.81,17.5042,24.4661,6.9619,9130.0,2,67,4,79,98,34,4,0,0,0,"chose a wall, so she keeps going RIGHT"
+585,UP,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,24.4661,16.81,17.5042,24.4661,6.9619,9130.0,2,67,4,82,98,30,4,0,0,0,"chose a wall, so she keeps going RIGHT"
+586,UP,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,24.4661,16.81,17.5042,24.4661,6.9619,9130.0,2,67,4,85,98,31,4,0,0,0,"chose a wall, so she keeps going RIGHT"
+587,DOWN,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,24.4661,16.81,17.5042,24.4661,6.9619,9130.0,2,67,4,88,98,31,4,0,0,0,"chose a wall, so she keeps going RIGHT"
+588,DOWN,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,none,none,none,Q-value,24.4661,15.1554,17.3394,24.4661,7.1267,9130.0,2,67,4,91,98,32,4,0,0,0,"chose a wall, so she keeps going RIGHT"
+589,UP,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,none,none,none,Q-value,24.4661,15.1554,17.3394,24.4661,7.1267,9130.0,2,67,4,94,98,33,4,0,0,0,"chose a wall, so she keeps going RIGHT"
+590,UP,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,none,none,none,Q-value,24.4661,15.1554,17.3394,24.4661,7.1267,9130.0,2,67,4,97,98,32,4,0,0,0,"chose a wall, so she keeps going RIGHT"
+591,DOWN,RIGHT,RIGHT,DOWN,RIGHT|LEFT,0,0,0,0,RIGHT,none,none,none,Q-value,24.4661,15.1554,17.3394,24.4661,7.1267,9130.0,2,67,4,100,98,32,4,0,0,0,"chose a wall, so she keeps going RIGHT"
+592,LEFT,LEFT,DOWN,DOWN,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,none,none,none,Q-value,16.5792,23.8287,23.8287,15.1554,0.0,9130.0,2,67,4,102,100,32,4,0,0,0,uncertain decision; turn delayed
+593,LEFT,LEFT,DOWN,DOWN,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,none,none,none,Q-value,16.5792,23.8287,23.8287,15.1554,0.0,9140.0,2,67,4,102,104,34,4,0,10,0,uncertain decision; missed junction: turn not carried out and the way is gone (possibly sticky)
+594,RIGHT,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,none,none,none,Q-value,17.3394,24.4661,24.4661,15.1554,7.1267,9140.0,2,66,4,102,108,38,4,0,0,0,"chose a wall, so she keeps going DOWN"
+595,LEFT,DOWN,DOWN,DOWN,UP|DOWN,0,0,0,0,DOWN,none,none,none,Q-value,17.3394,24.4661,24.4661,15.1554,7.1267,9140.0,2,66,4,102,111,41,4,0,0,0,"chose a wall, so she keeps going DOWN"
+596,DOWN,DOWN,DOWN,DOWN,UP|DOWN,1,0,0,0,DOWN,none,none,none,Q-value,9.7169,9.6079,9.6079,21.3003,11.5833,9150.0,2,66,4,102,114,42,4,0,10,0,"danger registered elsewhere, none in the direction taken"
+597,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,118,48,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+598,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,121,53,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+599,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,57,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+600,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,59,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+601,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,60,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+602,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,62,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+603,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,65,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+604,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,67,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+605,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,68,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+606,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,65,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+607,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,63,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+608,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,60,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+609,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,59,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+610,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,56,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+611,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,54,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+612,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,51,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+613,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,51,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+614,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,54,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+615,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,52,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+616,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,51,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+617,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,53,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+618,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,56,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+619,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,60,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+620,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,63,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+621,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,66,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+622,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,69,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+623,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,73,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+624,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,71,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+625,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,69,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+626,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,65,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+627,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,62,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+628,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,58,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+629,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,55,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+630,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,51,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+631,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,52,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+632,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,56,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+633,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,58,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+634,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,62,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+635,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,65,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+636,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,69,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+637,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,72,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+638,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,76,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+639,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,79,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+640,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,83,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+641,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,85,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+642,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,83,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+643,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,81,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+644,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,78,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+645,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,76,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+646,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,73,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+647,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,73,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+648,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,76,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+649,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,77,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+650,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,80,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+651,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,82,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+652,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,85,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+653,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,87,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+654,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,90,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+655,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,91,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+656,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,87,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+657,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,85,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+658,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,82,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+659,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,80,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+660,RIGHT,stops,DOWN,DOWN,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,17.3394,24.4661,24.288,21.3829,0.1782,9150.0,2,65,4,102,122,76,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+661,LEFT,LEFT,DOWN,LEFT,UP|LEFT,1,0,0,0,LEFT,none,none,none,Q-value,9.7169,9.6079,12.5017,-0.717,2.7848,9150.0,2,65,4,102,122,72,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+662,UP,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,24.4661,17.3394,15.1554,24.4661,7.1267,9150.0,2,65,4,99,122,71,4,0,0,0,"chose a wall, so she keeps going LEFT"
+663,DOWN,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,RIGHT,none,none,none,Q-value,24.4661,17.5042,16.81,24.4661,6.9619,9160.0,2,65,4,96,122,71,4,0,10,0,"chose a wall, so she keeps going LEFT"
+664,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,none,none,none,Q-value,9.6079,9.7169,21.3003,9.6079,11.5833,9160.0,2,64,4,93,122,70,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+665,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,none,none,none,Q-value,9.6079,9.7169,21.3003,9.6079,11.5833,9160.0,2,64,4,91,122,70,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+666,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,none,none,none,Q-value,9.6079,9.7169,21.3003,9.6079,11.5833,9160.0,2,64,4,89,122,68,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+667,DOWN,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,24.4661,17.3394,15.1554,24.4661,7.1267,9170.0,2,64,4,86,122,68,4,0,10,0,"chose a wall, so she keeps going LEFT"
+668,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,none,none,none,Q-value,9.6079,9.7169,21.3003,9.6079,11.5833,9170.0,2,63,4,83,122,67,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+669,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,none,none,none,Q-value,9.6079,9.7169,21.3003,9.6079,11.5833,9170.0,2,63,4,81,122,65,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+670,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,none,none,none,Q-value,9.6079,9.7169,21.3003,9.6079,11.5833,9170.0,2,63,4,79,122,63,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+671,RIGHT,RIGHT,LEFT,RIGHT,UP|RIGHT,1,1,0,0,UP,none,none,none,Q-value,5.2761,9.7169,-0.717,9.6079,0.109,9170.0,2,63,4,76,122,63,4,0,0,0,moved in a direction marked dangerous (1); uncertain decision
+672,LEFT,LEFT,RIGHT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,none,none,none,Q-value,9.6079,9.4225,14.3987,9.6079,4.7908,9170.0,2,63,4,79,122,56,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+673,RIGHT,RIGHT,LEFT,RIGHT,UP|RIGHT,1,1,0,0,UP,none,none,none,Q-value,5.2761,9.7169,-0.717,9.6079,0.109,9180.0,2,63,4,76,122,57,4,0,10,0,moved in a direction marked dangerous (1); uncertain decision
+674,DOWN,RIGHT,RIGHT,RIGHT,UP|RIGHT,1,1,0,0,UP,none,none,none,Q-value,5.2761,9.4225,7.2574,9.6079,4.3318,9180.0,2,62,4,75,122,55,4,0,0,0,"chose a wall, so she keeps going RIGHT; moved in a direction marked dangerous (1)"
+675,LEFT,LEFT,RIGHT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,none,none,none,Q-value,9.6079,9.4225,14.3987,9.6079,4.7908,9180.0,2,62,4,77,122,51,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+676,RIGHT,RIGHT,LEFT,RIGHT,UP|RIGHT,1,1,0,0,UP,none,none,none,Q-value,5.2761,9.7169,-0.717,9.6079,0.109,9180.0,2,62,4,75,122,50,4,0,0,0,moved in a direction marked dangerous (1); uncertain decision
+677,DOWN,RIGHT,RIGHT,RIGHT,UP|RIGHT,1,0,0,0,UP,none,none,none,Q-value,5.2761,3.5984,7.2574,9.6079,4.3318,9180.0,2,62,4,75,122,47,4,0,0,0,"chose a wall, so she keeps going RIGHT; danger registered elsewhere, none in the direction taken"
+678,UP,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,1,0,LEFT,none,none,none,Q-value,9.6079,3.5984,8.2254,9.6079,1.3826,9180.0,2,62,4,78,122,41,4,0,0,0,"chose a wall, so she keeps going RIGHT; danger registered elsewhere, none in the direction taken"
+679,UP,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,1,1,0,LEFT,none,none,none,Q-value,9.6079,9.4225,8.2254,9.6079,1.3826,9180.0,2,62,4,81,122,36,4,0,0,0,"chose a wall, so she keeps going RIGHT; moved in a direction marked dangerous (1)"
+680,DOWN,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,1,0,LEFT,none,none,none,Q-value,9.6079,3.5984,8.2254,9.6079,1.3826,9180.0,2,62,4,84,122,30,4,0,0,0,"chose a wall, so she keeps going RIGHT; danger registered elsewhere, none in the direction taken"
+681,DOWN,RIGHT,RIGHT,DOWN,RIGHT|LEFT,0,0,1,0,LEFT,none,none,none,Q-value,9.6079,3.5984,8.2254,9.6079,1.3826,9180.0,2,62,4,87,122,25,4,0,0,0,"chose a wall, so she keeps going RIGHT; danger registered elsewhere, none in the direction taken"
+682,UP,stops,DOWN,UP,RIGHT|LEFT,0,0,1,0,LEFT,none,none,none,Q-value,7.2574,6.4889,5.2761,-0.717,0.7686,9180.0,2,62,4,88,125,30,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken"
+683,DOWN,stops,UP,DOWN,RIGHT|LEFT,0,0,1,0,LEFT,none,none,none,Q-value,-0.717,6.4889,5.2761,7.2574,0.7686,9180.0,2,62,4,88,122,29,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken"
+684,UP,stops,DOWN,UP,RIGHT|LEFT,0,0,1,0,LEFT,none,none,none,Q-value,7.2574,6.4889,5.2761,-0.717,0.7686,9180.0,2,62,4,88,124,34,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken"
+685,DOWN,stops,UP,DOWN,RIGHT|LEFT,0,0,1,0,LEFT,none,none,none,Q-value,-0.717,6.4889,5.2761,7.2574,0.7686,9180.0,2,62,4,88,122,35,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken"
+686,UP,stops,DOWN,UP,RIGHT|LEFT,0,0,1,0,LEFT,none,none,none,Q-value,7.2574,6.4889,5.2761,-0.717,0.7686,9180.0,2,62,4,88,126,42,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken"
+687,DOWN,stops,UP,DOWN,RIGHT|LEFT,0,0,1,0,LEFT,none,none,none,Q-value,-0.717,6.4889,5.2761,7.2574,0.7686,9180.0,2,62,4,88,122,35,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); danger registered elsewhere, none in the direction taken"
+688,LEFT,LEFT,DOWN,DOWN,RIGHT|LEFT,0,0,2,0,LEFT,none,none,none,Q-value,7.2574,6.4889,9.1511,-0.717,1.8937,9180.0,2,62,4,88,126,35,4,0,0,0,moved in a direction marked dangerous (2); turn delayed
+689,LEFT,LEFT,DOWN,DOWN,RIGHT|LEFT,0,0,2,0,LEFT,none,none,none,Q-value,7.2574,6.4889,9.1511,-0.717,1.8937,9180.0,2,62,4,88,130,37,4,0,0,0,moved in a direction marked dangerous (2); turn delayed
+690,LEFT,LEFT,DOWN,DOWN,RIGHT|LEFT,0,0,2,0,LEFT,none,none,none,Q-value,7.2574,6.4889,9.1511,-0.717,1.8937,9180.0,2,62,4,88,134,37,4,0,0,0,moved in a direction marked dangerous (2); turn delayed
+691,LEFT,LEFT,DOWN,DOWN,RIGHT|LEFT,0,0,2,0,LEFT,none,none,none,Q-value,7.2574,6.4889,9.1511,-0.717,1.8937,9180.0,2,62,4,88,138,38,4,0,0,0,moved in a direction marked dangerous (2); turn delayed
+692,LEFT,LEFT,DOWN,DOWN,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,16.5792,23.8287,24.288,21.3829,0.4593,9180.0,2,62,4,88,142,38,4,0,0,0,turn delayed
+693,LEFT,LEFT,DOWN,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,16.5792,23.8287,24.288,21.3829,0.4593,9180.0,2,62,4,88,146,38,4,0,0,0,
+694,DOWN,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,24.4661,17.3394,15.1554,24.4661,7.1267,9190.0,2,62,4,85,146,32,4,0,10,0,"chose a wall, so she keeps going LEFT"
+695,UP,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,24.4661,17.3394,15.1554,24.4661,7.1267,9190.0,2,61,4,82,146,27,4,0,0,0,"chose a wall, so she keeps going LEFT"
+696,DOWN,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,24.4661,17.3394,15.1554,24.4661,7.1267,9190.0,2,61,4,80,146,26,4,0,0,0,"chose a wall, so she keeps going LEFT"
+697,DOWN,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,24.4661,17.3394,15.1554,24.4661,7.1267,9200.0,2,61,4,78,146,30,4,0,10,0,"chose a wall, so she keeps going LEFT"
+698,UP,stops,LEFT,LEFT,RIGHT|DOWN,0,0,0,0,DOWN,none,none,none,Q-value,24.4661,17.3394,21.3829,24.288,0.1782,9200.0,2,60,4,75,146,36,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+699,UP,stops,LEFT,LEFT,RIGHT|DOWN,0,0,0,0,DOWN,none,none,none,Q-value,24.4661,17.3394,21.3829,24.288,0.1782,9200.0,2,60,4,74,146,36,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+700,UP,stops,LEFT,LEFT,RIGHT|DOWN,0,0,0,0,DOWN,none,none,none,Q-value,24.4661,17.3394,21.3829,24.288,0.1782,9200.0,2,60,4,74,146,32,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+701,UP,stops,LEFT,LEFT,RIGHT|DOWN,0,0,0,0,DOWN,none,none,none,Q-value,24.4661,17.3394,21.3829,24.288,0.1782,9200.0,2,60,4,74,146,28,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); uncertain decision"
+702,UP,stops,LEFT,LEFT,RIGHT|DOWN,0,0,0,0,DOWN,none,none,none,Q-value,24.4661,17.3394,21.3829,24.288,0.1782,9200.0,2,60,4,74,146,24,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); dangerous ghost 24 px away but no danger registered; uncertain decision"
+703,UP,stops,LEFT,LEFT,RIGHT|DOWN,0,0,0,0,DOWN,none,none,none,Q-value,24.4661,17.3394,21.3829,24.288,0.1782,9200.0,2,60,4,74,146,21,4,0,0,0,"chose a wall, so she keeps going nowhere (stops); dangerous ghost 21 px away but no danger registered; uncertain decision"
+704,DOWN,DOWN,LEFT,DOWN,RIGHT|DOWN,0,2,0,0,DOWN,none,none,none,Q-value,9.6079,4.1693,-0.717,12.5017,2.8938,9200.0,2,60,4,74,146,17,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+705,DOWN,DOWN,DOWN,DOWN,RIGHT|DOWN,0,2,0,0,DOWN,none,none,none,Q-value,7.2574,4.14,9.6079,21.3003,17.1603,9210.0,2,60,4,74,150,19,4,0,10,0,"danger registered elsewhere, none in the direction taken"
+706,LEFT,LEFT,DOWN,DOWN,UP|LEFT,2,0,0,0,LEFT,none,none,none,Q-value,4.1693,9.6079,12.5017,-0.717,2.8938,9210.0,2,59,4,74,154,20,4,0,0,0,"danger registered elsewhere, none in the direction taken; turn delayed"
+707,LEFT,LEFT,DOWN,LEFT,UP|LEFT,2,0,0,0,LEFT,none,none,none,Q-value,4.1693,9.6079,12.5017,-0.717,2.8938,9210.0,2,59,4,74,157,21,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+708,LEFT,LEFT,LEFT,LEFT,UP|LEFT,2,0,0,0,LEFT,none,none,none,Q-value,4.14,7.2574,21.3003,9.6079,17.1603,9210.0,2,59,4,73,158,20,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+709,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,2,0,0,LEFT,none,none,none,Q-value,9.6079,4.1693,21.3003,9.6079,17.131,9220.0,2,59,4,70,158,20,4,0,10,0,"danger registered elsewhere, none in the direction taken"
+710,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,2,0,0,LEFT,none,none,none,Q-value,9.6079,4.1693,21.3003,9.6079,17.131,9220.0,2,58,4,67,158,20,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+711,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,2,0,0,LEFT,none,none,none,Q-value,9.6079,4.1693,21.3003,9.6079,17.131,9220.0,2,58,4,65,158,19,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+712,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,2,0,0,LEFT,none,none,none,Q-value,9.6079,4.1693,21.3003,9.6079,17.131,9220.0,2,58,4,63,158,17,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+713,UP,UP,LEFT,UP,UP|RIGHT|LEFT,0,2,0,0,UP,none,none,none,Q-value,12.5017,4.1693,3.5984,9.6079,2.8938,9230.0,2,58,4,60,158,18,4,0,10,0,"danger registered elsewhere, none in the direction taken"
+714,UP,UP,UP,UP,UP|RIGHT|LEFT,0,2,0,0,UP,none,none,none,Q-value,21.3003,4.14,6.4889,7.2574,14.8114,9230.0,2,57,4,58,156,18,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+715,UP,UP,UP,UP,UP|RIGHT|LEFT,0,2,0,0,UP,none,none,none,Q-value,21.3003,4.14,6.4889,7.2574,14.8114,9230.0,2,57,4,58,153,19,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+716,UP,UP,UP,UP,UP|DOWN,0,0,0,2,UP,none,none,none,Q-value,21.3003,9.6079,9.6079,4.1693,17.131,9240.0,2,57,4,58,150,19,4,0,10,0,"danger registered elsewhere, none in the direction taken"
+717,UP,UP,UP,UP,UP|DOWN,0,0,0,2,UP,none,none,none,Q-value,21.3003,9.6079,9.6079,4.1693,17.131,9240.0,2,56,4,58,146,20,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+718,UP,UP,UP,UP,UP|DOWN,0,0,0,2,UP,none,none,none,Q-value,21.3003,9.6079,9.6079,4.1693,17.131,9240.0,2,56,4,58,143,20,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+719,UP,UP,UP,UP,UP|DOWN,0,0,0,2,UP,none,none,none,Q-value,21.3003,9.6079,9.6079,4.1693,17.131,9240.0,2,56,4,58,140,21,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+720,UP,UP,UP,UP,UP|DOWN,0,0,0,2,UP,none,none,none,Q-value,21.3003,9.6079,9.6079,4.1693,17.131,9250.0,2,56,4,58,136,22,4,0,10,0,"danger registered elsewhere, none in the direction taken"
+721,LEFT,UP,UP,UP,UP|DOWN,0,0,0,2,DOWN,none,none,none,Q-value,3.5984,9.6079,9.6079,5.436,4.1719,9250.0,2,55,4,58,132,24,4,0,0,0,"chose a wall, so she keeps going UP; danger registered elsewhere, none in the direction taken"
+722,RIGHT,UP,UP,UP,UP|DOWN,0,0,0,2,DOWN,none,none,none,Q-value,3.5984,9.6079,9.6079,5.436,4.1719,9250.0,2,55,4,58,129,23,4,0,0,0,"chose a wall, so she keeps going UP; danger registered elsewhere, none in the direction taken"
+723,LEFT,LEFT,UP,UP,UP|LEFT|DOWN,0,0,0,2,LEFT,none,none,none,Q-value,3.5984,9.6079,12.5017,4.1693,2.8938,9250.0,2,55,4,58,126,23,4,0,0,0,"danger registered elsewhere, none in the direction taken; turn delayed"
+724,LEFT,LEFT,UP,LEFT,UP|LEFT|DOWN,0,0,0,2,LEFT,none,none,none,Q-value,3.5984,9.6079,12.5017,4.1693,2.8938,9250.0,2,55,4,58,122,23,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+725,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,2,0,0,LEFT,none,none,none,Q-value,9.6079,4.1693,21.3003,9.6079,17.131,9250.0,2,55,4,55,122,22,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+726,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,2,0,0,LEFT,none,none,none,Q-value,9.6079,4.1693,21.3003,9.6079,17.131,9250.0,2,55,4,52,122,21,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+727,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,2,0,0,LEFT,none,none,none,Q-value,9.6079,4.1693,21.3003,9.6079,17.131,9250.0,2,55,4,49,122,21,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+728,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,2,0,0,LEFT,none,none,none,Q-value,9.6079,4.1693,21.3003,9.6079,17.131,9250.0,2,55,4,46,122,20,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+729,UP,UP,LEFT,UP,UP|RIGHT|LEFT,0,2,0,0,UP,none,none,none,Q-value,12.5017,4.1693,3.5984,9.6079,2.8938,9250.0,2,55,4,43,122,21,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+730,UP,UP,UP,UP,UP|RIGHT|LEFT,0,2,0,0,UP,none,none,none,Q-value,21.3003,4.14,6.4889,7.2574,14.8114,9250.0,2,55,4,42,119,21,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+731,UP,UP,UP,UP,UP|DOWN,1,0,0,2,UP,none,none,none,Q-value,12.7242,9.6079,9.6079,4.1693,8.5549,9250.0,2,55,4,42,115,22,4,0,0,0,moved in a direction marked dangerous (1)
+732,UP,UP,UP,UP,UP|DOWN,1,0,0,2,UP,none,none,none,Q-value,12.7242,9.6079,9.6079,4.1693,8.5549,9260.0,2,55,4,42,111,23,4,0,10,0,moved in a direction marked dangerous (1)
+733,UP,UP,UP,none,UP|DOWN,1,0,0,2,UP,none,none,none,Q-value,12.7242,9.6079,9.6079,4.1693,8.5549,9260.0,2,54,4,42,107,24,4,0,0,0,moved in a direction marked dangerous (1)
+734,UP,UP,none,none,UP|DOWN,1,0,0,2,UP,none,none,DOWN,Q-value,50.8247,40.388,40.388,39.815,10.4367,9260.0,2,54,4,42,104,24,4,0,0,0,moved in a direction marked dangerous (1)
+735,UP,UP,none,none,UP|DOWN,1,0,0,2,UP,none,none,DOWN,Q-value,50.8247,40.388,40.388,39.815,10.4367,9270.0,2,54,4,42,101,25,4,0,10,0,moved in a direction marked dangerous (1)
+736,UP,UP,none,none,UP|DOWN,1,0,0,2,UP,none,none,DOWN,Q-value,50.8247,40.388,40.388,39.815,10.4367,9270.0,2,53,4,42,97,26,4,0,0,0,moved in a direction marked dangerous (1)
+737,UP,UP,none,none,UP|DOWN,1,0,0,2,UP,none,none,DOWN,Q-value,50.8247,40.388,40.388,39.815,10.4367,9270.0,2,53,4,42,94,27,4,0,0,0,moved in a direction marked dangerous (1)
+738,UP,UP,none,none,UP|DOWN,1,0,0,2,UP,none,none,DOWN,Q-value,50.8247,40.388,40.388,39.815,10.4367,9270.0,2,53,4,42,91,26,4,0,0,0,moved in a direction marked dangerous (1)
+739,UP,UP,none,none,UP|DOWN,2,0,0,2,UP,none,none,DOWN,Q-value,48.4766,40.388,40.388,39.815,8.0886,9280.0,2,53,4,42,87,27,4,0,10,0,moved in a direction marked dangerous (2)
+740,UP,UP,none,none,UP|DOWN,2,0,0,2,UP,none,none,DOWN,Q-value,48.4766,40.388,40.388,39.815,8.0886,9280.0,2,52,4,42,83,27,4,0,0,0,moved in a direction marked dangerous (2)
+741,UP,UP,none,UP,UP|RIGHT|DOWN,2,1,0,2,UP,none,none,DOWN,Q-value,48.4766,44.515,40.388,39.815,3.9616,9280.0,2,52,4,42,80,26,4,0,0,0,moved in a direction marked dangerous (2)
+742,DOWN,DOWN,UP,none,UP|RIGHT|DOWN,2,1,0,2,UP,none,none,DOWN,Q-value,4.0315,2.6896,9.6079,38.0644,28.4564,9280.0,2,52,4,42,77,20,4,0,0,0,moved in a direction marked dangerous (2); turn delayed
+743,UP,UP,none,UP,UP|DOWN,2,0,0,2,UP,none,none,DOWN,Q-value,48.4766,40.388,40.388,39.815,8.0886,9280.0,2,52,4,42,81,18,4,0,0,0,moved in a direction marked dangerous (2)
+744,DOWN,DOWN,UP,none,UP|RIGHT|DOWN,2,1,0,2,UP,none,none,DOWN,Q-value,4.0315,2.6896,9.6079,38.0644,28.4564,9280.0,2,52,4,42,77,14,4,0,0,0,before life lost at t=748; moved in a direction marked dangerous (2); turn delayed
+745,UP,UP,none,UP,UP|DOWN,2,0,0,2,UP,none,none,DOWN,Q-value,48.4766,40.388,40.388,39.815,8.0886,9280.0,2,52,4,42,81,12,4,0,0,0,before life lost at t=748; moved in a direction marked dangerous (2)
+746,DOWN,DOWN,UP,none,UP|RIGHT|DOWN,0,1,0,2,UP,none,none,DOWN,Q-value,21.3003,2.6896,9.6079,38.0644,16.7641,9280.0,2,52,4,42,77,9,4,0,0,0,before life lost at t=748; moved in a direction marked dangerous (2); turn delayed
+747,DOWN,DOWN,none,none,UP|DOWN,2,0,0,0,UP,none,none,DOWN,Q-value,48.4766,40.388,40.388,50.0374,1.5608,9280.0,2,52,4,42,81,5,4,0,0,0,"before life lost at t=748; danger registered elsewhere, none in the direction taken"
+748,DOWN,DOWN,none,LEFT,UP|DOWN,2,0,0,0,UP,none,none,DOWN,Q-value,48.4766,40.388,40.388,50.0374,1.5608,9280.0,2,52,4,42,83,3,4,0,0,1,"before life lost at t=748; life lost in this decision; danger registered elsewhere, none in the direction taken"
+749,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,11.6405,12.1664,14.6692,11.6405,2.5028,9280.0,1,52,4,88,98,18,4,0,0,0,dangerous ghost 18 px away but no danger registered
+750,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,11.6405,12.1664,14.6692,11.6405,2.5028,9280.0,1,52,4,85,98,24,4,0,0,0,dangerous ghost 24 px away but no danger registered
+751,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,11.6405,12.1664,14.6692,11.6405,2.5028,9280.0,1,52,4,82,98,29,4,0,0,0,
+752,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,11.6405,12.1664,14.6692,11.6405,2.5028,9280.0,1,52,4,79,98,35,4,0,0,0,
+753,RIGHT,RIGHT,LEFT,RIGHT,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,none,none,none,Q-value,11.6405,12.1664,11.6345,4.9138,0.5259,9280.0,1,52,4,76,98,39,4,0,0,0,
+754,LEFT,LEFT,RIGHT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,11.6405,11.6345,11.6785,11.6405,0.038,9280.0,1,52,4,79,98,39,4,0,0,0,uncertain decision
+755,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,11.6405,12.1664,14.6692,11.6405,2.5028,9280.0,1,52,4,80,98,40,4,0,0,0,
+756,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,11.6405,12.1664,14.6692,11.6405,2.5028,9280.0,1,52,4,77,98,46,4,0,0,0,
+757,RIGHT,RIGHT,LEFT,RIGHT,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,none,none,none,Q-value,11.6405,12.1664,11.6345,4.9138,0.5259,9280.0,1,52,4,74,98,47,4,0,0,0,
+758,LEFT,LEFT,RIGHT,LEFT,RIGHT|LEFT|DOWN,0,0,0,0,DOWN,none,none,none,Q-value,11.6405,11.6345,12.1664,4.9138,0.5259,9280.0,1,52,4,73,98,45,4,0,0,0,
+759,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,1,0,RIGHT,none,none,none,Q-value,-4.259,4.799,8.9158,-4.259,4.1168,9280.0,1,52,4,70,98,45,4,0,0,0,moved in a direction marked dangerous (1)
+760,UP,UP,LEFT,LEFT,UP|RIGHT|LEFT,1,0,0,0,UP,none,none,none,Q-value,15.7691,4.5645,10.203,-4.259,5.5662,9280.0,1,52,4,67,98,46,4,0,0,0,moved in a direction marked dangerous (1); missed junction: turn not carried out and the way is gone (possibly sticky)
+761,RIGHT,RIGHT,LEFT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,none,none,none,Q-value,11.6405,11.6785,11.6345,11.6405,0.038,9280.0,1,52,4,64,98,48,4,0,0,0,uncertain decision
+762,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,1,0,0,RIGHT,none,none,none,Q-value,-4.259,12.6373,4.5645,-4.259,8.0728,9280.0,1,52,4,63,98,47,4,0,0,0,moved in a direction marked dangerous (1)
+763,UP,UP,RIGHT,UP,UP|RIGHT|LEFT,1,0,0,0,UP,none,none,none,Q-value,15.7691,10.203,4.5645,-4.259,5.5662,9280.0,1,52,4,66,98,41,4,0,0,0,moved in a direction marked dangerous (1)
+764,UP,UP,UP,UP,UP|RIGHT|LEFT,1,0,0,0,UP,none,none,none,Q-value,12.6373,7.8581,7.8581,7.2864,4.7792,9280.0,1,52,4,66,94,35,4,0,0,0,moved in a direction marked dangerous (1)
+765,UP,UP,UP,UP,UP|DOWN,1,0,0,0,UP,none,none,none,Q-value,12.6373,-4.259,-4.259,4.5645,8.0728,9290.0,1,52,4,66,90,29,4,0,10,0,moved in a direction marked dangerous (1)
+766,UP,UP,UP,UP,UP|DOWN,1,0,0,0,DOWN,none,none,none,Q-value,8.9158,-4.259,-4.259,4.799,4.1168,9290.0,1,51,4,66,86,23,4,0,0,0,moved in a direction marked dangerous (1)
+767,UP,UP,UP,UP,UP|DOWN,1,0,0,0,DOWN,none,none,none,Q-value,8.9158,-4.259,-4.259,4.799,4.1168,9290.0,1,51,4,66,83,21,4,0,0,0,moved in a direction marked dangerous (1)
+768,UP,UP,UP,UP,UP|LEFT|DOWN,1,0,0,0,UP,none,none,none,Q-value,12.6373,-4.259,7.8581,4.5645,4.7792,9290.0,1,51,4,66,80,20,4,0,0,0,moved in a direction marked dangerous (1)
+769,LEFT,LEFT,UP,LEFT,UP|LEFT|DOWN,2,0,0,0,UP,none,none,none,Q-value,3.0843,-4.259,7.8581,4.5645,3.2937,9290.0,1,51,4,66,76,25,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+770,UP,UP,LEFT,LEFT,UP|LEFT|DOWN,2,0,0,0,UP,none,none,none,Q-value,12.5994,7.2864,10.203,7.8581,2.3964,9290.0,1,51,4,65,74,30,4,0,0,0,moved in a direction marked dangerous (2); missed junction: turn not carried out and the way is gone (possibly sticky)
+771,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,RIGHT,none,none,none,Q-value,-4.259,9.386,10.203,-4.259,0.8169,9290.0,1,51,4,62,74,33,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+772,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,RIGHT,none,none,none,Q-value,-4.259,9.386,10.203,-4.259,0.8169,9290.0,1,51,4,59,74,38,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+773,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,none,none,none,Q-value,-4.259,5.7644,17.1735,-4.259,11.4092,9290.0,1,51,4,56,74,40,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+774,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,none,none,none,Q-value,-4.259,5.7644,17.1735,-4.259,11.4092,9290.0,1,51,4,53,74,41,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+775,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,none,none,none,Q-value,-4.259,5.7644,17.1735,-4.259,11.4092,9290.0,1,51,4,50,74,42,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+776,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,none,none,none,Q-value,-4.259,5.7644,17.1735,-4.259,11.4092,9290.0,1,51,4,47,74,43,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+777,UP,UP,LEFT,UP,UP|RIGHT|DOWN,0,1,0,0,UP,none,none,none,Q-value,13.2427,5.7644,-0.6396,7.8581,5.3845,9290.0,1,51,4,44,74,46,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+778,UP,UP,UP,UP,UP|RIGHT|DOWN,0,1,0,0,UP,none,none,none,Q-value,17.1735,9.6768,-4.259,4.5645,7.4968,9290.0,1,51,4,42,72,44,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+779,UP,UP,UP,UP,UP|DOWN,0,0,0,1,UP,none,none,none,Q-value,17.1735,-4.259,-4.259,5.7644,11.4092,9290.0,1,51,4,42,68,38,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+780,UP,UP,UP,UP,UP|DOWN,1,0,0,1,UP,none,none,none,Q-value,12.6373,-4.259,-4.259,5.7644,6.873,9290.0,1,51,4,42,64,32,4,0,0,0,moved in a direction marked dangerous (1)
+781,UP,UP,UP,UP,UP|DOWN,1,0,0,1,UP,none,none,none,Q-value,12.6373,-4.259,-4.259,5.7644,6.873,9290.0,1,51,4,42,60,26,4,0,0,0,moved in a direction marked dangerous (1)
+782,UP,UP,UP,UP,UP|LEFT|DOWN,1,0,0,0,UP,none,none,none,Q-value,12.6373,-4.259,7.8581,4.5645,4.7792,9290.0,1,51,4,42,56,25,4,0,0,0,moved in a direction marked dangerous (1)
+783,UP,UP,UP,UP,UP|LEFT|DOWN,1,0,0,0,UP,none,none,none,Q-value,12.6373,-4.259,7.8581,4.5645,4.7792,9290.0,1,51,4,42,52,24,4,0,0,0,moved in a direction marked dangerous (1)
+784,UP,UP,UP,UP,UP|LEFT|DOWN,1,0,0,0,UP,none,none,none,Q-value,12.6373,-4.259,7.8581,4.5645,4.7792,9290.0,1,51,4,42,48,23,4,0,0,0,moved in a direction marked dangerous (1)
+785,UP,UP,UP,UP,UP|DOWN,1,0,0,0,UP,none,none,none,Q-value,12.6373,-4.259,-4.259,4.5645,8.0728,9290.0,1,51,4,42,44,20,4,0,0,0,moved in a direction marked dangerous (1)
+786,UP,UP,UP,UP,UP|DOWN,1,0,0,0,UP,none,none,none,Q-value,12.6373,-4.259,-4.259,4.5645,8.0728,9300.0,1,51,4,42,40,19,4,0,10,0,moved in a direction marked dangerous (1)
+787,UP,UP,UP,UP,UP|DOWN,1,0,0,0,UP,none,none,none,Q-value,3.0383,-19.6031,-19.6031,-1.6829,4.7212,9300.0,1,50,4,42,36,18,4,0,0,0,moved in a direction marked dangerous (1)
+788,DOWN,DOWN,UP,DOWN,UP|DOWN,2,0,0,0,UP,none,none,none,Q-value,-32.2415,-19.6031,-19.6031,-1.6829,17.9202,9300.0,1,50,4,42,33,18,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+789,DOWN,DOWN,DOWN,DOWN,UP|DOWN,2,0,0,0,UP,none,none,none,Q-value,-27.4001,-19.6031,-19.6031,2.7555,30.1556,9300.0,1,50,4,42,36,24,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+790,DOWN,DOWN,DOWN,DOWN,UP|DOWN,2,0,0,0,UP,none,none,none,Q-value,-27.4001,-19.6031,-19.6031,2.7555,30.1556,9300.0,1,50,4,42,40,29,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+791,DOWN,DOWN,DOWN,DOWN,UP|DOWN,2,0,0,0,UP,none,none,none,Q-value,-27.4001,-19.6031,-19.6031,2.7555,30.1556,9300.0,1,50,4,42,44,31,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+792,LEFT,LEFT,DOWN,LEFT,UP|LEFT|DOWN,2,0,0,0,LEFT,none,none,none,Q-value,-37.7731,-19.6031,21.1345,2.7555,18.379,9300.0,1,50,4,42,48,33,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+793,LEFT,LEFT,LEFT,LEFT,UP|LEFT|DOWN,2,0,0,0,LEFT,none,none,none,Q-value,-20.1113,-15.6191,18.0675,-7.8494,25.9169,9300.0,1,50,4,41,50,35,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+794,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,none,none,none,Q-value,-19.6031,-7.4591,18.0675,-19.6031,25.5265,9300.0,1,50,4,38,50,36,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+795,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,none,none,none,Q-value,-19.6031,-7.4591,18.0675,-19.6031,25.5265,9300.0,1,50,4,35,50,37,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+796,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,none,none,none,Q-value,-19.6031,-7.4591,18.0675,-19.6031,25.5265,9300.0,1,50,4,32,50,38,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+797,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,none,none,none,Q-value,-19.6031,-7.4591,18.0675,-19.6031,25.5265,9300.0,1,50,4,29,50,39,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+798,DOWN,DOWN,LEFT,DOWN,RIGHT|LEFT|DOWN,0,1,0,0,DOWN,none,none,none,Q-value,-19.6031,-7.4591,2.7555,21.1345,18.379,9300.0,1,50,4,26,50,40,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+799,DOWN,DOWN,DOWN,DOWN,RIGHT|LEFT|DOWN,0,1,0,0,DOWN,none,none,none,Q-value,-15.6191,-16.6926,-7.8494,18.0675,25.9169,9310.0,1,50,4,26,54,42,4,0,10,0,"danger registered elsewhere, none in the direction taken"
+800,DOWN,DOWN,DOWN,DOWN,UP|DOWN,1,0,0,0,DOWN,none,none,none,Q-value,-7.4591,-19.6031,-19.6031,18.0675,25.5265,9310.0,1,49,4,26,58,44,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+801,DOWN,DOWN,DOWN,DOWN,UP|DOWN,1,0,0,0,DOWN,none,none,none,Q-value,-7.4591,-19.6031,-19.6031,18.0675,25.5265,9310.0,1,49,4,26,61,46,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+802,DOWN,DOWN,DOWN,DOWN,UP|DOWN,1,0,0,0,DOWN,none,none,none,Q-value,-7.4591,-19.6031,-19.6031,18.0675,25.5265,9310.0,1,49,4,26,64,47,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+803,DOWN,DOWN,DOWN,DOWN,UP|DOWN,1,0,0,0,DOWN,none,none,none,Q-value,-7.4591,-19.6031,-19.6031,18.0675,25.5265,9320.0,1,49,4,26,68,52,4,0,10,0,"danger registered elsewhere, none in the direction taken"
+804,LEFT,LEFT,DOWN,LEFT,UP|LEFT,1,0,1,0,LEFT,none,none,none,Q-value,-7.4591,-19.6031,2.732,-22.4105,10.191,9320.0,1,48,4,26,72,59,4,0,0,0,moved in a direction marked dangerous (1)
+805,LEFT,LEFT,LEFT,LEFT,UP|LEFT,0,0,1,0,LEFT,none,none,none,Q-value,-7.8494,-15.6191,3.0383,-19.6031,10.8877,9320.0,1,48,4,25,74,65,4,0,0,0,moved in a direction marked dangerous (1)
+806,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,1,0,LEFT,none,none,none,Q-value,-19.6031,-1.6829,3.0383,-19.6031,4.7212,9320.0,1,48,4,23,74,70,4,0,0,0,moved in a direction marked dangerous (1)
+807,RIGHT,RIGHT,LEFT,RIGHT,RIGHT|LEFT,0,0,1,0,RIGHT,none,none,none,Q-value,-19.6031,4.5261,-0.9801,-19.6031,5.5062,9320.0,1,48,4,20,74,76,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+808,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,1,0,LEFT,none,none,none,Q-value,-19.6031,2.7555,-1.2054,-19.6031,3.9609,9320.0,1,48,4,23,74,71,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+809,LEFT,LEFT,RIGHT,LEFT,UP|LEFT,0,0,1,0,LEFT,none,none,none,Q-value,-7.8494,-22.4105,-1.2054,-19.6031,6.644,9320.0,1,48,4,26,74,70,4,0,0,0,moved in a direction marked dangerous (1)
+810,LEFT,LEFT,LEFT,LEFT,UP|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,5.444,4.2689,10.2691,6.8114,4.8251,9320.0,1,48,4,25,74,75,4,0,0,0,
+811,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,1,0,LEFT,none,none,none,Q-value,-19.6031,-1.6829,3.0383,-19.6031,4.7212,9330.0,1,48,4,22,74,79,4,0,10,0,moved in a direction marked dangerous (1)
+812,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,1,0,LEFT,none,none,none,Q-value,-19.6031,-1.6829,3.0383,-19.6031,4.7212,9330.0,1,47,4,19,74,78,4,0,0,0,moved in a direction marked dangerous (1)
+813,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,1,0,LEFT,none,none,none,Q-value,-19.6031,-1.6829,3.0383,-19.6031,4.7212,9330.0,1,47,4,17,74,81,4,0,0,0,moved in a direction marked dangerous (1)
+814,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,6.8114,4.9371,10.2691,6.8114,5.332,9330.0,1,47,4,15,74,85,4,0,0,0,
+815,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,6.8114,4.9371,10.2691,6.8114,5.332,9330.0,1,47,4,12,74,86,4,0,0,0,
+816,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,6.8114,4.9371,10.2691,6.8114,5.332,9330.0,1,47,4,169,74,73,4,0,0,0,
+817,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,1,0,LEFT,none,none,none,Q-value,-19.6031,-1.6829,3.0383,-19.6031,4.7212,9330.0,1,47,4,166,74,70,4,0,0,0,moved in a direction marked dangerous (1)
+818,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,6.8114,4.9371,10.2691,6.8114,5.332,9330.0,1,47,4,163,74,64,4,0,0,0,
+819,UP,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,RIGHT,none,none,none,Q-value,6.8114,4.0736,3.8238,6.8114,2.7378,9340.0,1,47,4,160,74,57,4,0,10,0,"chose a wall, so she keeps going LEFT"
+820,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,6.8114,4.9371,10.2691,6.8114,5.332,9340.0,1,46,4,157,74,51,4,0,0,0,
+821,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,6.8114,4.9371,10.2691,6.8114,5.332,9340.0,1,46,4,155,74,46,4,0,0,0,
+822,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,6.8114,4.9371,10.2691,6.8114,5.332,9350.0,1,46,4,153,74,45,4,0,10,0,
+823,UP,UP,LEFT,UP,UP|RIGHT,1,0,0,0,UP,none,none,none,Q-value,2.732,-1.6829,-22.4105,-19.6031,4.4149,9350.0,1,45,4,150,74,46,4,0,0,0,moved in a direction marked dangerous (1)
+824,UP,UP,UP,UP,UP|RIGHT,0,0,0,0,UP,none,none,none,Q-value,10.2691,5.444,6.8114,4.2689,4.8251,9350.0,1,45,4,150,71,52,4,0,0,0,
+825,UP,UP,UP,UP,UP|DOWN,1,0,0,0,UP,none,none,none,Q-value,3.0383,-19.6031,-19.6031,-1.6829,4.7212,9350.0,1,45,4,150,68,57,4,0,0,0,moved in a direction marked dangerous (1)
+826,UP,UP,UP,UP,UP|DOWN,1,0,0,0,UP,none,none,none,Q-value,3.0383,-19.6031,-19.6031,-1.6829,4.7212,9360.0,1,45,4,150,64,54,4,0,10,0,moved in a direction marked dangerous (1)
+827,UP,UP,UP,UP,UP|DOWN,1,0,0,0,UP,none,none,none,Q-value,3.0383,-19.6031,-19.6031,-1.6829,4.7212,9360.0,1,44,4,150,60,48,4,0,0,0,moved in a direction marked dangerous (1)
+828,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,none,none,none,Q-value,10.2691,6.8114,6.8114,4.9371,5.332,9360.0,1,44,4,150,57,42,4,0,0,0,
+829,LEFT,LEFT,UP,UP,RIGHT|LEFT|DOWN,0,0,0,0,LEFT,none,none,none,Q-value,4.0761,5.444,6.8867,4.9371,1.4428,9360.0,1,44,4,150,54,37,4,0,0,0,turn delayed
+830,LEFT,LEFT,UP,LEFT,RIGHT|LEFT|DOWN,0,1,0,0,LEFT,none,none,none,Q-value,-22.4105,-16.6926,21.1345,-1.6829,22.8174,9360.0,1,44,4,150,50,34,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+831,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,6.8114,4.9371,10.2691,6.8114,5.332,9360.0,1,44,4,147,50,34,4,0,0,0,
+832,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,1,0,LEFT,none,none,none,Q-value,-19.6031,-1.6829,3.0383,-19.6031,4.7212,9360.0,1,44,4,144,50,35,4,0,0,0,moved in a direction marked dangerous (1)
+833,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,1,0,LEFT,none,none,none,Q-value,-19.6031,-1.6829,3.0383,-19.6031,4.7212,9360.0,1,44,4,141,50,34,4,0,0,0,moved in a direction marked dangerous (1)
+834,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,1,0,LEFT,none,none,none,Q-value,-19.6031,-1.6829,3.0383,-19.6031,4.7212,9360.0,1,44,4,138,50,35,4,0,0,0,moved in a direction marked dangerous (1)
+835,UP,UP,LEFT,UP,UP|RIGHT|DOWN,1,0,0,0,UP,none,none,none,Q-value,2.732,-1.6829,-22.4105,-7.8494,4.4149,9360.0,1,44,4,135,50,35,4,0,0,0,moved in a direction marked dangerous (1)
+836,UP,UP,UP,UP,UP|RIGHT|DOWN,1,0,0,0,UP,none,none,none,Q-value,3.0383,-7.8494,-19.6031,-1.6829,4.7212,9360.0,1,44,4,134,48,36,4,0,0,0,moved in a direction marked dangerous (1)
+837,DOWN,DOWN,UP,DOWN,UP|DOWN,2,0,0,1,UP,none,none,none,Q-value,-32.2415,-19.6031,-19.6031,-7.4591,12.144,9360.0,1,44,4,134,44,33,4,0,0,0,moved in a direction marked dangerous (1)
+838,DOWN,DOWN,DOWN,DOWN,UP|RIGHT|DOWN,2,1,0,0,UP,none,none,none,Q-value,-27.4001,-16.6926,-19.6031,2.7555,19.4481,9360.0,1,44,4,134,48,34,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+839,DOWN,DOWN,DOWN,DOWN,UP|RIGHT|DOWN,2,1,0,0,UP,none,none,none,Q-value,-27.4001,-16.6926,-19.6031,2.7555,19.4481,9360.0,1,44,4,134,52,36,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+840,DOWN,DOWN,DOWN,DOWN,UP|RIGHT|DOWN,2,1,0,0,UP,none,none,none,Q-value,-27.4001,-16.6926,-19.6031,2.7555,19.4481,9360.0,1,44,4,134,56,37,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+841,DOWN,DOWN,DOWN,DOWN,UP|DOWN,1,0,0,1,UP,none,none,none,Q-value,-1.2054,-19.6031,-19.6031,-0.9801,0.2253,9360.0,1,44,4,134,60,40,4,0,0,0,moved in a direction marked dangerous (1)
+842,DOWN,DOWN,DOWN,DOWN,UP|DOWN,1,0,0,1,UP,none,none,none,Q-value,-1.2054,-19.6031,-19.6031,-0.9801,0.2253,9360.0,1,44,4,134,64,41,4,0,0,0,moved in a direction marked dangerous (1)
+843,DOWN,DOWN,DOWN,DOWN,UP|DOWN,2,0,0,1,UP,none,none,none,Q-value,-27.4001,-19.6031,-19.6031,-0.9801,26.4199,9360.0,1,44,4,134,68,43,4,0,0,0,moved in a direction marked dangerous (1)
+844,DOWN,DOWN,DOWN,DOWN,UP|LEFT|DOWN,1,0,0,1,UP,none,none,none,Q-value,-1.2054,-19.6031,-7.8494,-0.9801,0.2253,9360.0,1,44,4,134,72,48,4,0,0,0,moved in a direction marked dangerous (1)
+845,DOWN,DOWN,DOWN,DOWN,UP|LEFT|DOWN,1,0,0,1,UP,none,none,none,Q-value,-1.2054,-19.6031,-7.8494,-0.9801,0.2253,9360.0,1,44,4,134,76,54,4,0,0,0,moved in a direction marked dangerous (1)
+846,DOWN,DOWN,DOWN,DOWN,UP|LEFT|DOWN,1,0,0,1,UP,none,none,none,Q-value,-1.2054,-19.6031,-7.8494,-0.9801,0.2253,9360.0,1,44,4,134,80,49,4,0,0,0,moved in a direction marked dangerous (1)
+847,DOWN,DOWN,DOWN,DOWN,UP|DOWN,1,0,0,1,UP,none,none,none,Q-value,-1.2054,-19.6031,-19.6031,-0.9801,0.2253,9360.0,1,44,4,134,84,42,4,0,0,0,moved in a direction marked dangerous (1)
+848,DOWN,DOWN,DOWN,DOWN,UP|DOWN,1,0,0,1,UP,none,none,none,Q-value,-1.2054,-19.6031,-19.6031,-0.9801,0.2253,9360.0,1,44,4,134,88,36,4,0,0,0,moved in a direction marked dangerous (1)
+849,UP,UP,DOWN,UP,UP|DOWN,1,0,0,2,UP,none,none,none,Q-value,-1.2054,-19.6031,-19.6031,-33.2054,18.3977,9360.0,1,44,4,134,92,31,4,0,0,0,moved in a direction marked dangerous (1)
+850,UP,UP,UP,UP,UP|DOWN,1,0,0,2,UP,none,none,none,Q-value,3.0383,-19.6031,-19.6031,-37.7731,40.8114,9360.0,1,44,4,134,88,35,4,0,0,0,moved in a direction marked dangerous (1)
+851,UP,UP,UP,UP,UP|DOWN,1,0,0,1,UP,none,none,none,Q-value,3.0383,-19.6031,-19.6031,-7.4591,10.4974,9360.0,1,44,4,134,84,42,4,0,0,0,moved in a direction marked dangerous (1)
+852,UP,UP,UP,UP,UP|LEFT|DOWN,1,0,0,1,UP,none,none,none,Q-value,3.0383,-19.6031,-7.8494,-7.4591,10.4974,9360.0,1,44,4,134,80,46,4,0,0,0,moved in a direction marked dangerous (1)
+853,UP,UP,UP,UP,UP|LEFT|DOWN,1,0,0,1,UP,none,none,none,Q-value,3.0383,-19.6031,-7.8494,-7.4591,10.4974,9360.0,1,44,4,134,76,38,4,0,0,0,moved in a direction marked dangerous (1)
+854,UP,UP,UP,UP,UP|LEFT|DOWN,1,0,0,1,UP,none,none,none,Q-value,3.0383,-19.6031,-7.8494,-7.4591,10.4974,9360.0,1,44,4,134,72,30,4,0,0,0,moved in a direction marked dangerous (1)
+855,UP,UP,UP,UP,UP|DOWN,1,0,0,0,UP,none,none,none,Q-value,3.0383,-19.6031,-19.6031,-1.6829,4.7212,9360.0,1,44,4,134,68,23,4,0,0,0,moved in a direction marked dangerous (1)
+856,UP,UP,UP,UP,UP|DOWN,1,0,0,0,UP,none,none,none,Q-value,3.0383,-19.6031,-19.6031,-1.6829,4.7212,9360.0,1,44,4,134,64,17,4,0,0,0,moved in a direction marked dangerous (1)
+857,UP,UP,UP,UP,UP|DOWN,1,0,0,0,UP,none,none,none,Q-value,3.0383,-19.6031,-19.6031,-1.6829,4.7212,9360.0,1,44,4,134,60,23,4,0,0,0,moved in a direction marked dangerous (1)
+858,UP,UP,UP,UP,UP|RIGHT|DOWN,1,1,0,0,UP,none,none,none,Q-value,3.0383,-16.6926,-19.6031,-1.6829,4.7212,9360.0,1,44,4,134,56,31,4,0,0,0,moved in a direction marked dangerous (1)
+859,UP,UP,UP,UP,UP|RIGHT|DOWN,1,1,0,0,UP,none,none,none,Q-value,3.0383,-16.6926,-19.6031,-1.6829,4.7212,9360.0,1,44,4,134,52,38,4,0,0,0,moved in a direction marked dangerous (1)
+860,UP,UP,UP,UP,UP|RIGHT|DOWN,1,1,0,0,UP,none,none,none,Q-value,3.0383,-16.6926,-19.6031,-1.6829,4.7212,9360.0,1,44,4,134,48,45,4,0,0,0,moved in a direction marked dangerous (1)
+861,UP,UP,UP,UP,UP|DOWN,1,0,0,1,UP,none,none,none,Q-value,3.0383,-19.6031,-19.6031,-7.4591,10.4974,9360.0,1,44,4,134,44,52,4,0,0,0,moved in a direction marked dangerous (1)
+862,UP,UP,UP,UP,UP|DOWN,1,0,0,1,UP,none,none,none,Q-value,3.0383,-19.6031,-19.6031,-7.4591,10.4974,9370.0,1,44,4,134,40,57,4,0,10,0,moved in a direction marked dangerous (1)
+863,UP,UP,UP,UP,UP|DOWN,1,0,0,1,UP,none,none,none,Q-value,3.0383,-19.6031,-19.6031,-7.4591,10.4974,9370.0,1,43,4,134,36,50,4,0,0,0,moved in a direction marked dangerous (1)
+864,UP,UP,UP,UP,UP|DOWN,1,0,0,1,UP,none,none,none,Q-value,3.0383,-19.6031,-19.6031,-7.4591,10.4974,9370.0,1,43,4,134,33,43,4,0,0,0,moved in a direction marked dangerous (1)
+865,LEFT,LEFT,UP,UP,RIGHT|LEFT|DOWN,0,1,0,0,LEFT,none,none,none,Q-value,-22.4105,-16.6926,21.1345,-1.6829,22.8174,9370.0,1,43,4,134,30,38,4,0,0,0,"danger registered elsewhere, none in the direction taken; turn delayed"
+866,LEFT,LEFT,UP,LEFT,RIGHT|LEFT|DOWN,0,0,0,1,LEFT,none,none,none,Q-value,-22.4105,-7.8494,21.1345,-7.4591,28.5935,9370.0,1,43,4,134,26,30,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+867,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,6.8114,4.9371,10.2691,6.8114,5.332,9370.0,1,43,4,131,26,30,4,0,0,0,
+868,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,6.8114,4.9371,10.2691,6.8114,5.332,9370.0,1,43,4,128,26,31,4,0,0,0,
+869,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,6.8114,4.9371,10.2691,6.8114,5.332,9370.0,1,43,4,125,26,37,4,0,0,0,
+870,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,6.8114,4.9371,10.2691,6.8114,5.332,9370.0,1,43,4,122,26,44,4,0,0,0,
+871,UP,UP,LEFT,UP,UP|RIGHT|DOWN,0,0,0,0,UP,none,none,none,Q-value,6.8867,4.9371,4.0761,5.444,1.4428,9370.0,1,43,4,119,26,50,4,0,0,0,
+872,UP,UP,UP,UP,UP|RIGHT|DOWN,0,0,0,0,UP,none,none,none,Q-value,10.2691,5.444,6.8114,4.9371,4.8251,9370.0,1,43,4,118,23,58,4,0,0,0,
+873,UP,UP,UP,UP,UP|DOWN,0,0,0,0,UP,none,none,none,Q-value,10.2691,6.8114,6.8114,4.9371,5.332,9370.0,1,43,4,118,19,64,4,0,0,0,
+874,UP,UP,UP,UP,UP|DOWN,0,0,0,1,UP,none,none,none,Q-value,18.0675,-19.6031,-19.6031,-7.4591,25.5265,9380.0,1,43,4,118,15,72,4,0,10,0,"danger registered elsewhere, none in the direction taken"
+875,UP,UP,UP,UP,UP|DOWN,0,0,0,1,UP,none,none,none,Q-value,18.0675,-19.6031,-19.6031,-7.4591,25.5265,9380.0,1,42,4,118,11,79,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+876,RIGHT,RIGHT,UP,UP,RIGHT|LEFT|DOWN,0,0,0,0,RIGHT,none,none,none,Q-value,4.0761,6.8867,5.444,4.9371,1.4428,9380.0,1,42,4,118,8,80,4,0,0,0,turn delayed
+877,RIGHT,RIGHT,UP,RIGHT,RIGHT|LEFT|DOWN,0,0,0,0,RIGHT,none,none,none,Q-value,4.0761,6.8867,5.444,4.9371,1.4428,9390.0,1,42,4,118,5,81,4,0,10,0,
+878,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT|DOWN,0,0,0,0,RIGHT,none,none,none,Q-value,6.8114,10.2691,4.9371,5.444,4.8251,9390.0,1,41,4,119,2,80,4,0,0,0,
+879,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,none,none,none,Q-value,6.8114,10.2691,4.9371,6.8114,5.332,9390.0,1,41,4,121,2,77,4,0,0,0,
+880,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,none,none,none,Q-value,6.8114,10.2691,4.9371,6.8114,5.332,9400.0,1,41,4,123,2,72,4,0,10,0,
+881,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,none,none,none,Q-value,6.8114,10.2691,4.9371,6.8114,5.332,9400.0,1,40,4,126,2,68,4,0,0,0,
+882,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,none,none,none,Q-value,6.8114,10.2691,4.9371,6.8114,5.332,9400.0,1,40,4,128,2,63,4,0,0,0,
+883,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,0,0,0,RIGHT,none,none,none,Q-value,6.8114,10.2691,4.9371,6.8114,5.332,9410.0,1,40,4,130,2,59,4,0,10,0,
+884,LEFT,LEFT,RIGHT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,none,none,none,Q-value,-19.6031,-0.9801,4.5261,-19.6031,5.5062,9410.0,1,39,4,133,2,53,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+885,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,none,none,none,Q-value,-19.6031,-7.4591,18.0675,-19.6031,25.5265,9410.0,1,39,4,133,2,51,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+886,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,none,none,none,Q-value,-19.6031,-7.4591,18.0675,-19.6031,25.5265,9410.0,1,39,4,131,2,50,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+887,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,0,0,LEFT,none,none,none,Q-value,6.8114,4.9371,10.2691,6.8114,5.332,9410.0,1,39,4,128,2,50,4,0,0,0,
+888,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,1,0,LEFT,none,none,none,Q-value,-19.6031,-7.4591,3.0383,-19.6031,10.4974,9410.0,1,39,4,125,2,49,4,0,0,0,moved in a direction marked dangerous (1)
+889,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,0,1,0,LEFT,none,none,none,Q-value,-19.6031,-1.6829,3.0383,-19.6031,4.7212,9410.0,1,39,4,122,2,50,4,0,0,0,moved in a direction marked dangerous (1)
+890,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT|DOWN,0,0,0,1,LEFT,none,none,none,Q-value,-19.6031,-1.6829,18.0675,-16.6926,19.7504,9410.0,1,39,4,119,2,49,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+891,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,none,none,none,Q-value,-19.6031,-7.4591,18.0675,-19.6031,25.5265,9410.0,1,39,4,116,2,49,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+892,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,none,none,none,Q-value,-19.6031,-7.4591,18.0675,-19.6031,25.5265,9420.0,1,39,4,113,2,48,4,0,10,0,"danger registered elsewhere, none in the direction taken"
+893,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,none,none,none,Q-value,-19.6031,-7.4591,18.0675,-19.6031,25.5265,9420.0,1,38,4,110,2,48,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+894,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,none,none,none,Q-value,-19.6031,-7.4591,18.0675,-19.6031,25.5265,9420.0,1,38,4,108,2,47,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+895,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,none,none,none,Q-value,-19.6031,-7.4591,18.0675,-19.6031,25.5265,9430.0,1,38,4,106,2,47,4,0,10,0,"danger registered elsewhere, none in the direction taken"
+896,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,none,none,none,Q-value,-19.6031,-7.4591,18.0675,-19.6031,25.5265,9430.0,1,37,4,103,2,47,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+897,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,none,none,none,Q-value,-19.6031,-7.4591,18.0675,-19.6031,25.5265,9430.0,1,37,4,101,2,48,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+898,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,0,0,LEFT,none,none,none,Q-value,-19.6031,-7.4591,18.0675,-19.6031,25.5265,9430.0,1,37,4,99,2,47,4,0,0,0,"danger registered elsewhere, none in the direction taken"
+899,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,1,0,RIGHT,none,none,none,Q-value,-19.6031,-1.2054,-0.9801,-19.6031,0.2253,9440.0,1,37,4,96,2,48,4,0,10,0,moved in a direction marked dangerous (1)
+900,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,1,0,LEFT,none,none,none,Q-value,-19.6031,-7.4591,3.0383,-19.6031,10.4974,9440.0,1,36,4,93,2,48,4,0,0,0,moved in a direction marked dangerous (1)
+901,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,1,0,LEFT,none,none,none,Q-value,-19.6031,-7.4591,3.0383,-19.6031,10.4974,9440.0,1,36,4,91,2,47,4,0,0,0,moved in a direction marked dangerous (1)
+902,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,1,0,LEFT,none,none,none,Q-value,-19.6031,-7.4591,3.0383,-19.6031,10.4974,9440.0,1,36,4,89,2,45,4,0,0,0,moved in a direction marked dangerous (1)
+903,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,1,0,LEFT,none,none,none,Q-value,-19.6031,-7.4591,3.0383,-19.6031,10.4974,9450.0,1,36,4,86,2,45,4,0,10,0,moved in a direction marked dangerous (1)
+904,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,1,0,LEFT,none,none,none,Q-value,-19.6031,-7.4591,3.0383,-19.6031,10.4974,9450.0,1,35,4,83,2,38,4,0,0,0,moved in a direction marked dangerous (1)
+905,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,1,0,LEFT,none,none,none,Q-value,-19.6031,-7.4591,3.0383,-19.6031,10.4974,9450.0,1,35,4,81,2,34,4,0,0,0,moved in a direction marked dangerous (1)
+906,LEFT,LEFT,LEFT,LEFT,RIGHT|LEFT,0,1,1,0,LEFT,none,none,none,Q-value,-19.6031,-7.4591,3.0383,-19.6031,10.4974,9450.0,1,35,4,79,2,28,4,0,0,0,moved in a direction marked dangerous (1)
+907,RIGHT,RIGHT,LEFT,RIGHT,RIGHT|LEFT,0,1,2,0,RIGHT,none,none,none,Q-value,-19.6031,-1.2054,-33.2054,-19.6031,18.3977,9450.0,1,35,4,76,2,22,4,0,0,0,moved in a direction marked dangerous (1)
+908,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,1,2,0,LEFT,none,none,none,Q-value,-19.6031,-0.9801,-27.4001,-19.6031,26.4199,9450.0,1,35,4,79,2,21,4,0,0,0,moved in a direction marked dangerous (1)
+909,RIGHT,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,1,2,0,LEFT,none,none,none,Q-value,-19.6031,-0.9801,-27.4001,-19.6031,26.4199,9450.0,1,35,4,82,2,21,4,0,0,0,moved in a direction marked dangerous (1)
+910,DOWN,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,2,2,0,LEFT,none,none,none,Q-value,-19.6031,-33.2054,-27.4001,-19.6031,7.797,9450.0,1,35,4,85,2,21,4,0,0,0,"chose a wall, so she keeps going RIGHT; moved in a direction marked dangerous (2)"
+911,DOWN,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,2,2,0,LEFT,none,none,none,Q-value,-19.6031,-33.2054,-27.4001,-19.6031,7.797,9450.0,1,35,4,88,2,20,4,0,0,0,"before life lost at t=915; chose a wall, so she keeps going RIGHT; moved in a direction marked dangerous (2)"
+912,UP,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,2,2,0,LEFT,none,none,none,Q-value,-19.6031,-33.2054,-27.4001,-19.6031,7.797,9450.0,1,35,4,91,2,14,4,0,0,0,"before life lost at t=915; chose a wall, so she keeps going RIGHT; moved in a direction marked dangerous (2)"
+913,DOWN,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,2,2,0,LEFT,none,none,none,Q-value,-19.6031,-33.2054,-27.4001,-19.6031,7.797,9450.0,1,35,4,94,2,10,4,0,0,0,"before life lost at t=915; chose a wall, so she keeps going RIGHT; moved in a direction marked dangerous (2)"
+914,UP,RIGHT,RIGHT,RIGHT,RIGHT|LEFT,0,2,2,0,LEFT,none,none,none,Q-value,-19.6031,-33.2054,-27.4001,-19.6031,7.797,9450.0,1,35,4,97,2,4,4,0,0,0,"before life lost at t=915; chose a wall, so she keeps going RIGHT; moved in a direction marked dangerous (2)"
+915,DOWN,RIGHT,RIGHT,none,RIGHT|LEFT,0,2,2,0,LEFT,none,none,none,Q-value,-19.6031,-33.2054,-27.4001,-19.6031,7.797,9450.0,1,35,4,99,2,2,4,0,0,1,"before life lost at t=915; life lost in this decision; chose a wall, so she keeps going RIGHT; moved in a direction marked dangerous (2)"
