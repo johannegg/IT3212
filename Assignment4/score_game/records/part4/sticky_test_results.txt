@@ -1,0 +1,14 @@
+E01 t=87 input UP (logged input UP), sticky actions off: turn frame 1, headings ['UP', 'UP', 'UP', 'UP', 'UP', 'UP', 'UP', 'UP']
+E01 t=88 input UP (logged input UP), sticky actions off: turn frame None, headings ['RIGHT', 'RIGHT', 'RIGHT', 'RIGHT', 'RIGHT', 'RIGHT', 'RIGHT', 'RIGHT']
+E01 positions and headings matched the step file through t=89
+E04 t=1240 input LEFT (logged input LEFT), sticky actions off: turn frame None, headings ['UP', 'UP', 'UP', 'UP', 'UP', 'UP', 'UP', 'UP']
+E04 positions and headings matched the step file through t=1241
+E06 t=536 input LEFT (logged input LEFT), sticky actions off: turn frame None, headings ['DOWN', 'DOWN', 'DOWN', 'DOWN', 'DOWN', 'DOWN', 'DOWN', 'DOWN']
+E06 positions and headings matched the step file through t=537
+E08 t=539 input LEFT (logged input LEFT), sticky actions off: turn frame None, headings ['UP', 'UP', 'UP', 'UP', 'UP', 'UP', 'UP', 'UP']
+E08 t=539 input RIGHT (logged input LEFT), sticky actions off: turn frame None, headings ['UP', 'UP', 'UP', 'UP', 'UP', 'UP', 'UP', 'UP']
+E08 positions and headings matched the step file through t=540
+E09 t=768 input DOWN (logged input DOWN), sticky actions off: turn frame 1, headings ['DOWN', 'DOWN', 'DOWN', 'DOWN', 'DOWN', 'DOWN', 'DOWN', 'DOWN']
+E09 positions and headings matched the step file through t=769
+E10 t=83 input LEFT (logged input LEFT), sticky actions off: turn frame 5, headings ['UP', 'UP', 'UP', 'UP', 'LEFT', 'LEFT', 'LEFT', 'LEFT']
+E10 positions and headings matched the step file through t=84
