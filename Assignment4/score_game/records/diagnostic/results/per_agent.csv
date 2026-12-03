@@ -29,6 +29,21 @@ Q-learning (network),11,0.0001,4581.315,0.115,0.885,14.71663902203242,records/di
 Q-learning (network),12,0.0001,8696.54,0.575,0.425,14.479062227408091,records/diagnostic/runs/B/q_net/seed12
 Q-learning (network),13,0.0001,7337.415,0.465,0.535,14.548402591546376,records/diagnostic/runs/B/q_net/seed13
 Q-learning (network),14,0.0001,11212.16,0.76,0.24,14.487985412279764,records/diagnostic/runs/B/q_net/seed14
+"Q-learning (network, no replay)",0,0.0003,4450.335,0.155,0.845,6.635391648610433,records/diagnostic/runs/B/q_net_noreplay/seed0
+"Q-learning (network, no replay)",1,0.0003,4954.41,0.155,0.845,6.539624412854512,records/diagnostic/runs/B/q_net_noreplay/seed1
+"Q-learning (network, no replay)",2,0.0003,4338.515,0.09,0.91,6.628659673531851,records/diagnostic/runs/B/q_net_noreplay/seed2
+"Q-learning (network, no replay)",3,0.0003,2106.25,0.0,1.0,6.589718985557556,records/diagnostic/runs/B/q_net_noreplay/seed3
+"Q-learning (network, no replay)",4,0.0003,6760.69,0.35,0.65,6.627326385180155,records/diagnostic/runs/B/q_net_noreplay/seed4
+"Q-learning (network, no replay)",5,0.0003,2061.5,0.0,1.0,11.583353169759114,records/diagnostic/runs/B/q_net_noreplay/seed5
+"Q-learning (network, no replay)",6,0.0003,3614.715,0.06,0.94,11.672966667016347,records/diagnostic/runs/B/q_net_noreplay/seed6
+"Q-learning (network, no replay)",7,0.0003,6189.53,0.335,0.665,11.569591422875723,records/diagnostic/runs/B/q_net_noreplay/seed7
+"Q-learning (network, no replay)",8,0.0003,6993.845,0.37,0.63,11.683049440383911,records/diagnostic/runs/B/q_net_noreplay/seed8
+"Q-learning (network, no replay)",9,0.0003,2502.8,0.0,1.0,11.701754784584045,records/diagnostic/runs/B/q_net_noreplay/seed9
+"Q-learning (network, no replay)",10,0.0003,2218.0,0.0,1.0,11.855999926726023,records/diagnostic/runs/B/q_net_noreplay/seed10
+"Q-learning (network, no replay)",11,0.0003,5763.31,0.245,0.755,11.74180456797282,records/diagnostic/runs/B/q_net_noreplay/seed11
+"Q-learning (network, no replay)",12,0.0003,2688.9,0.005,0.995,11.569988588492075,records/diagnostic/runs/B/q_net_noreplay/seed12
+"Q-learning (network, no replay)",13,0.0003,4747.66,0.155,0.845,11.768817969163258,records/diagnostic/runs/B/q_net_noreplay/seed13
+"Q-learning (network, no replay)",14,0.0003,7884.125,0.555,0.445,11.727209218343098,records/diagnostic/runs/B/q_net_noreplay/seed14
 PPO (table),0,0.031858392767548156,2882.5,0.0,1.0,23.846270791689555,records/diagnostic/runs/B/ppo_table/seed0
 PPO (table),1,0.031858392767548156,3809.15,0.03,0.97,22.972482160727182,records/diagnostic/runs/B/ppo_table/seed1
 PPO (table),2,0.031858392767548156,2910.2,0.0,1.0,23.47007448275884,records/diagnostic/runs/B/ppo_table/seed2

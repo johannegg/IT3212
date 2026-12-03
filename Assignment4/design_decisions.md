@@ -17,7 +17,7 @@ The choices behind the game, the agents and the tuning in `score_game/`, with th
 | 1.3 | Cleared maze | Continue in the next maze | Same as default | Decided |
 | 1.4 | Side tunnels | Yes | Yes | Fact |
 | 1.5 | Steps per choice | 4 frames, which is 15 choices per second of game time | Same as default. The game does not run faster, and the speed is an advantage a machine may have | Decided |
-| 1.6 | Actions | 9 (standing still and diagonals included) | 4 directions. A normal player does not use diagonals, and more actions would need more training | Decided |
+| 1.6 | Actions | 9 (no input and diagonals included) | 4 directions. A normal player does not use diagonals, and more actions would need more training | Decided |
 | 1.7 | Walls | Can be pressed into, and she then mostly keeps going | Same as default. No rule blocks any action | Decided |
 | 1.8 | Start of a game | Always the same | 0–30 random moves, each in one of the 4 directions, in training and testing. All settings in a round get the same list of starts, and points from these moves count. Gives 335 different starts in 400 games, against 31 for waiting | Decided |
 | 1.9 | Randomness during a game | Sticky actions all the time | Setting A: none after the start. Settings B, C and D: sticky actions at the same strength through the whole game, as in the default game | Decided |
@@ -188,7 +188,7 @@ Not needed if the results are good enough. Each can be added later if it is done
 | 9.9 | Keeping the best moment of a run instead of the last | Hides that a run is unstable |
 | 9.10 | Rules that block actions, such as no turning round | Gives the agent the solution and is not the default game |
 | 9.11 | Exploration that rises later in a game, or starting from saved places (Go-Explore) | Complex, and the second changes the game |
-| 9.12 | Nine actions (diagonals, standing still) | More training needed, and a normal player does not use them |
+| 9.12 | Nine actions (diagonals, no input) | More training needed, and a normal player does not use them |
 | 9.13 | Separate, better search methods (for example Bayesian) | Not needed for this size |
 | 9.14 | Step penalty in the tuning | It conflicts with C, and such rewards can change which play is best (8.14). Gamma already makes early points worth more |
 

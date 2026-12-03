@@ -6,6 +6,11 @@ network PPO's actor uses (one network for each direction's inputs), so what is l
 similar ones. Plain Q-learning with a network is known to be unstable (Sutton & Barto 2018, section 11.3, the "deadly
 triad"), so the two standard DQN parts are added (Mnih et al. 2015): a replay memory and a target network. Watkins'
 eligibility traces (lambda) are left out, because they do not combine with a replay memory.
+
+replay=False is the control for the replay memory: every 4 steps the network learns from the 4 newest steps only, so each
+step is used once, as in table Q-learning, instead of about 16 times (64 samples every 4 steps). Learning starts at once,
+because without a memory the first 1,000 steps would otherwise never be used. The target network, Huber loss and reward
+scaling are kept, so the replay memory is the only part that changes.
 """
 from __future__ import annotations
 
@@ -25,8 +30,9 @@ class NetQAgent:
     for a network; a ghost is up to 1,600)."""
     REPLAY, BATCH, TRAIN_EVERY, START, TARGET_EVERY, HIDDEN, REWARD_SCALE, MAXNORM = 50_000, 64, 4, 1_000, 2_000, 64, 0.01, 10.0
 
-    def __init__(self, hp, seed, budget):
+    def __init__(self, hp, seed, budget, replay=True):
         self.h, self.budget, self.rng, self.steps, self.seen = hp, budget, np.random.default_rng(seed), 0, 0
+        if not replay: self.REPLAY, self.BATCH, self.START = self.TRAIN_EVERY, self.TRAIN_EVERY, self.TRAIN_EVERY   # memory = the 4 newest steps
         torch.manual_seed(seed); self.net = mlp(OBS_DIR, self.HIDDEN, 1, 1.0); self.target = copy.deepcopy(self.net)
         self.opt = torch.optim.Adam(self.net.parameters(), lr=hp["lr"])
         N = self.REPLAY; self.o, self.o2 = np.zeros((N, 4, OBS_DIR), np.float32), np.zeros((N, 4, OBS_DIR), np.float32)
@@ -56,7 +62,7 @@ class NetQAgent:
         if self.seen % self.TARGET_EVERY == 0: self.target.load_state_dict(self.net.state_dict())
 
     def _learn(self):
-        j = self.rng.integers(min(self.seen, self.REPLAY), size=self.BATCH)
+        j = np.arange(self.REPLAY) if self.BATCH == self.REPLAY else self.rng.integers(min(self.seen, self.REPLAY), size=self.BATCH)
         O, O2 = torch.from_numpy(self.o[j]), torch.from_numpy(self.o2[j]); A, R, D = torch.from_numpy(self.a[j]), torch.from_numpy(self.r[j]), torch.from_numpy(self.d[j])
         q = self.net(O).squeeze(-1).gather(1, A[:, None]).squeeze(1)
         with torch.no_grad(): y = R + self.h["gamma"] * (1 - D) * self.target(O2).squeeze(-1).max(1).values

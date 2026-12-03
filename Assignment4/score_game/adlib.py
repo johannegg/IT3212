@@ -60,15 +60,15 @@ def new_agent(algo, hp, seed, budget):
     if algo == "ppo_table":                    # Part 3 diagnostic: PPO with a table instead of a network (game/table_ppo.py)
         from game.table_ppo import TablePPOAgent
         return TablePPOAgent({k: hp[k] for k in PPO_HP}, seed)
-    if algo == "q_net":                        # Part 3 diagnostic: Q-learning with a network instead of a table (game/net_q.py)
+    if algo in ("q_net", "q_net_noreplay"):    # Part 3 diagnostic: Q-learning with a network instead of a table (game/net_q.py)
         from game.net_q import NetQAgent
-        return NetQAgent({k: hp[k] for k in ("lr", "gamma", "eps_end", "eps_frac")}, seed, budget)
+        return NetQAgent({k: hp[k] for k in ("lr", "gamma", "eps_end", "eps_frac")}, seed, budget, replay=algo == "q_net")
     return QAgent({k: hp[k] for k in Q_HP}, seed, budget) if algo == "q" else PPOAgent({k: hp[k] for k in PPO_HP}, seed)
 
 
 def is_q(algo):
-    """Q-learning with a table ("q") or a network ("q_net"): epsilon-greedy in training, greedy in tests."""
-    return algo in ("q", "q_net")
+    """Q-learning with a table ("q") or a network ("q_net", "q_net_noreplay"): epsilon-greedy in training, greedy in tests."""
+    return algo in ("q", "q_net", "q_net_noreplay")
 
 
 def values_of(agent, algo, game): return agent.values(game) if is_q(algo) else agent.probs(game)
