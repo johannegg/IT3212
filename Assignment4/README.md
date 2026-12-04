@@ -59,6 +59,7 @@ python analyze_part4.py             # one step file per episode -> records/part4
 python choose_decisions.py          # three decisions per episode, chosen by a fixed rule -> records/part4/decisions.md
 python episode_viewer.py all        # a frame-by-frame page per episode -> records/part4/viewer/
 python sticky_test.py               # replays a decision with sticky actions turned off (default: E01, t = 87 and 88)
+python sticky_test.py --report      # every tested decision -> records/part4/sticky_test_results.txt
 ```
 
 The scripts propose the decisions. We then inspected them in the viewer and moved six of them by hand (Table 9 in the report). `sticky_test.py` takes the run, setting, test seed and decisions as arguments (`python sticky_test.py --help`), and the results for every tested decision are in `records/part4/sticky_test_results.txt`.

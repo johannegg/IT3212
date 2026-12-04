@@ -21,7 +21,6 @@ python baseline.py                                # records/ad/results/baseline.
 
 # Part 3: one setting at a time (Sections 3.1-3.2, Tables 4-5, Figure 3)
 python run_part3.py --workers "$W"                # records/part3/
-python part3_tests.py                             # records/part3/results/tests.csv
 python part3_behaviour.py                         # records/part3/results/behaviour.csv
 python plot_part3.py                              # Figure 3
 
@@ -30,3 +29,6 @@ for algo in ppo_table q_net q_net_noreplay; do
   python run_diagnostic.py --algo "$algo" --workers "$W"
 done
 python run_diagnostic.py --summarize-only         # records/diagnostic/results/
+
+# Part 3: statistical tests for the sweep and the diagnostic (Tables 5 and 7)
+python part3_tests.py                             # records/part3/results/tests.csv (needs behaviour_per_agent.csv and the diagnostic results)
