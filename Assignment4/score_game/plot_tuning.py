@@ -1,7 +1,7 @@
 """Part 2: how the tuning progressed, round by round.   python plot_tuning.py
 
 One panel per model. Each dot is one setting's mean score over its 5 seeds in that round (20 test games per agent, the
-tuning games, not the held-out test games). The lines are the median and the best setting of each round. A vertical line marks round 4, where the search switched from fixed step sizes to CMA-ES (design_decisions.md 6.19).
+tuning games, not the held-out test games). The lines are the median and the best setting of each round. A vertical line marks round 4, where the search switched from fixed step sizes to CMA-ES.
 The source runs are named in the report's caption. Writes tuning/tuning_progress.png.
 """
 import json
