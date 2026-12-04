@@ -1,2 +1,0 @@
-{"q_default":{}, "q_nofreeze":{"nofreeze":true}, "q_gamma0.9":{"gamma":0.9}, "q_alpha0.02":{"alpha":0.02}, "q_gamma0.9_alpha0.02":{"gamma":0.9,"alpha":0.02},
- "q_lambda0.9":{"lam":0.9}, "q_lambda0.9_alpha0.02":{"lam":0.9,"alpha":0.02}, "q_lastdir":{"lastdir":true}}

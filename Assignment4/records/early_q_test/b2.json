@@ -1,1 +1,0 @@
-{"q_lambda0.9_fasteps":{"lam":0.9,"eps_decay_frac":0.1},"q_lambda0.9_gamma0.95":{"lam":0.9,"gamma":0.95},"q_lambda0.9_lastdir":{"lam":0.9,"lastdir":true}}
