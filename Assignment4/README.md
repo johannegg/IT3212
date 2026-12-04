@@ -12,7 +12,7 @@ Python 3.13. From this folder:
 pip install -r requirements.txt
 ```
 
-The versions used for the report are in `requirements.txt`. The Atari game file comes with `ale-py`.
+The exact versions used for the report (Python 3.13.11, PyTorch 2.14.1, NumPy 2.5.3, Gymnasium 1.4.0, ale-py 0.12.1) are saved in each run's `config.json`.
 
 ## Reproduce the results
 
